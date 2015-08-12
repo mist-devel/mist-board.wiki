@@ -19,9 +19,6 @@ Using the OSD menu (F12), do select a dsk.
 You can enter **cat** instruction to list dsk content. Executables are files in **.bas** or **.bin**.
 You can then enter **run"file.bas** to run the choosen executable.
 
-## Note about installation : known bug ##
-If you find somes, do please contact me.
-
 # Controls #
 
   * _F1_ _F2_ _F3_ at the top are mapped correctly.
