@@ -6,6 +6,6 @@
 
 # The pcb #
 
-![http://mist-board.googlecode.com/svn/wiki/mist13_pcb.png](http://mist-board.googlecode.com/svn/wiki/mist13_pcb.png)
+![http://mist-board.googlecode.com/svn/wiki/mist13_pcb.png](mist13_pcb.png)
 
-[Board V1.3 pcb PDF](http://mist-board.googlecode.com/svn/wiki/mist13_pcb.pdf)
+[Board V1.3 pcb PDF](mist13_pcb.pdf)
