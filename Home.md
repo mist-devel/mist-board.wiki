@@ -1,5 +1,3 @@
-**Since Google Code will close the migration to https://github.com/harbaum/mist-board/ has been started.**
-
 # One Chip to Rule them All #
 
 Get your own MIST board [here](http://lotharek.pl/product.php?pid=96)!
