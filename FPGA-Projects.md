@@ -26,44 +26,44 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 |               |          |                              |             |
 | **Apple II**  |          |                              |             |
 | Apple2FPGA    | [Link](http://www.cs.columbia.edu/~sedwards/apple2fpga/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
-| AppleFPGA     | http://www.applefritter.com/node/19543 | yes                          | has more memory and mass storage |
+| AppleFPGA     | [Link](http://www.applefritter.com/node/19543) | yes                          | has more memory and mass storage |
 |               |          |                              |             |
 | **Apple Macintosh** |          |                              |             |
-| Plus Too      | http://www.bigmessowires.com/category/plustoo/ | yes                          | discontinued |
+| Plus Too      | [Link](http://www.bigmessowires.com/category/plustoo/) | yes                          | discontinued |
 |               |          |                              |             |
 | **BBC Micro** |          |                              |             |
-| BBC Micro on FPGA | http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/ | yes                          |             |
+| BBC Micro on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/) | yes                          |             |
 |               |          |                              |             |
 | **Commodore 64** |          |                              |             |
-| Syntiac's FPGA-64 | http://www.syntiac.com/fpga64.html | yes/non-commercial           | <font color='green'>Has been ported to the MIST</font>  |
-| Sabbi's FPGA64 | http://fpga64.blogspot.de/ | no                           |             |
+| Syntiac's FPGA-64 | [Link](http://www.syntiac.com/fpga64.html) | yes/non-commercial           | <font color='green'>Has been ported to the MIST</font>  |
+| Sabbi's FPGA64 | [Link](http://fpga64.blogspot.de/) | no                           |             |
 |               |          |                              |             |
 | **Commodore Amiga** |          |                              |             |
-| Minimig for DE1 | https://github.com/rkrajnc/minimig-de1#readme | yes                          | <font color='green'>This is the basis of the MIST minimig AGA</font> |
-| Minimig       | http://en.wikipedia.org/wiki/Minimig | yes                          | The original Minimig |
-| Minimig TG68  | http://gamesource.groups.yahoo.com/group/minimigtg68/ | yes                          |             |
-| FPGA Arcade Minimig AGA | http://www.youtube.com/watch?v=vn4ZzLH6MpE | no                           |             |
+| Minimig for DE1 | [Link](https://github.com/rkrajnc/minimig-de1#readme) | yes                          | <font color='green'>This is the basis of the MIST minimig AGA</font> |
+| Minimig       | [Link](http://en.wikipedia.org/wiki/Minimig) | yes                          | The original Minimig |
+| Minimig TG68  | [Link](http://gamesource.groups.yahoo.com/group/minimigtg68/) | yes                          |             |
+| FPGA Arcade Minimig AGA | [Link](http://www.youtube.com/watch?v=vn4ZzLH6MpE) | no                           |             |
 |               |          |                              |             |
 | **Commodore PET** |          |                              |             |
-| PET2001FPGA   | http://www.stepinfusion.com/projects/pet2001fpga/ | yes                          |             |
+| PET2001FPGA   | [Link](http://www.stepinfusion.com/projects/pet2001fpga/) | yes                          |             |
 |               |          |                              |             |
 | **IBM PC**    |          |                              |             |
-| Zet SoC       | http://zet.aluzina.org/index.php/Zet_processor | yes                          |             |
-| Next186 SoC   | http://opencores.org/project,next186_soc_pc | <a href='http://opencores.org/websvn,listing,next186_soc_pc'>yes</a> |             |
+| Zet SoC       | [Link](http://zet.aluzina.org/index.php/Zet_processor) | yes                          |             |
+| Next186 SoC   | [Link](http://opencores.org/project,next186_soc_pc) | <a href='http://opencores.org/websvn,listing,next186_soc_pc'>yes</a> |             |
 |               |          |                              |             |
 | **MSX**       |          |                              |             |
-| OneChipMSX    | http://de.wikipedia.org/wiki/1chipMSX | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| OneChipMSX    | [Link](http://de.wikipedia.org/wiki/1chipMSX) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |               |          |                              |             |
 | **Sun SPARCStation** |          |                              |             |
-| TEMLib        | http://temlib.org/site/ | <a href='http://temlib.org/site/?page_id=10'>yes</a> |             |
+| TEMLib        |[Link]( http://temlib.org/site/) | <a href='http://temlib.org/site/?page_id=10'>yes</a> |             |
 |               |          |                              |             |
 | **ZX Spectrum** |          |                              |             |
-| ZX Spectrum on FPGA | http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
-| Speccy 2010   | http://code.google.com/p/speccy2010/ | yes                          |             |
-| ZX Uno        | http://zxuno.speccy.org/ | <a href='http://www.atc.us.es/svn/zxuno/cores/'>yes</a> |             |
+| ZX Spectrum on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Speccy 2010   | [Link](http://code.google.com/p/speccy2010/) | yes                          |             |
+| ZX Uno        | [Link](http://zxuno.speccy.org/) | <a href='http://www.atc.us.es/svn/zxuno/cores/'>yes</a> |             |
 |               |          |                              |             |
 | **ZX81**      |          |                              |             |
-| ZXGATE        | http://zxgate.sourceforge.net/index.html | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| ZXGATE        | [Link](http://zxgate.sourceforge.net/index.html) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 
 # Game Consoles #
 
