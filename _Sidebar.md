@@ -50,7 +50,7 @@
     * [How to compile cores](HowToCompileTheCore)
     * [Porting cores](PortingCores)
     * [SDRAM details](TG68SDRAM)
-    * [FPGA projects list](List Of FPGA Projects)
+    * [FPGA projects list](FPGA Projects)
   * **Hardware Development**
     * [Compiling firmware](HowToCompileTheFirmware)
     * [Pin usage on the FPGA](Pins)
