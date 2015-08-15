@@ -1,4 +1,4 @@
-# List of displays tested with the MiST board #
+# Displays tested with the MiST #
 
 Since the MiST FPGA cores have a video timing thats closely derived from the
 video timing of the original machines the resulting modes are not 100% VGA
