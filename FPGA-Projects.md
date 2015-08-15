@@ -7,25 +7,25 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 |:--------------|:---------|:-----------------------------|:------------|
 |               |          |                              |             |
 | **Atari ST**  |          |                              |             |
-| SLeary's FPGA ST | http://www.youtube.com/user/sleary7878 | yes, on request              | <font color='green'>Has been ported to MIST</font> |
-| Suska         | http://experiment-s.de | yes/GPL                      | Probably won't fit into the MIST FPGA|
-| FPGA Arcade   | http://www.fpgaarcade.com/atari_amiga.htm | no                           |             |
-| Mini ST       | http://stlabs.free.fr/ | no                           | Looks like a minimig |
-| Unknown       | http://www.youtube.com/watch?v=bsp5dlPwHHk | unknown                      | Probably a Suska clone |
+| SLeary's FPGA ST | [Link](http://www.youtube.com/user/sleary7878) | yes, on request              | <font color='green'>Has been ported to MIST</font> |
+| Suska         | [Link](http://experiment-s.de) | yes/GPL                      | Probably won't fit into the MIST FPGA|
+| FPGA Arcade   | [Link](http://www.fpgaarcade.com/atari_amiga.htm) | no                           |             |
+| Mini ST       | [Link](http://stlabs.free.fr/) | no                           | Looks like a minimig |
+| Unknown       | [Link](http://www.youtube.com/watch?v=bsp5dlPwHHk) | unknown                      | Probably a Suska clone |
 |               |          |                              |             |
 | **Atari XL**  |          |                              |             |
-| AtariXL       | http://www.scrameta.net/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| AtariXL       | [Link](http://www.scrameta.net/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |               |          |                              |             |
 | **Acorn Archimedes** |          |                              |             |
-| Amber core    | http://opencores.org/project,amber |  yes                         | <font color='orange'>Porting in progress</font> |
+| Amber core    | [Link](http://opencores.org/project,amber) |  yes                         | <font color='orange'>Porting in progress</font> |
 |               |          |                              |             |
 | **Amstrad CPC** |          |                              |             |
-| CPC2013       | http://ralferoo.blogspot.de/ | no                           |             |
-| FPGAmstrad    | http://cpcwiki.eu/index.php/FPGAmstrad | yes                          | <font color='green'>Has been ported to MIST</font> |
-| CPC-Trex      | http://www.symbos.de/trex.htm | yes                          |             |
+| CPC2013       | [Link](http://ralferoo.blogspot.de/) | no                           |             |
+| FPGAmstrad    | [Link](http://cpcwiki.eu/index.php/FPGAmstrad) | yes                          | <font color='green'>Has been ported to MIST</font> |
+| CPC-Trex      | [Link](http://www.symbos.de/trex.htm) | yes                          |             |
 |               |          |                              |             |
 | **Apple II**  |          |                              |             |
-| Apple2FPGA    | http://www.cs.columbia.edu/~sedwards/apple2fpga/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Apple2FPGA    | [Link](http://www.cs.columbia.edu/~sedwards/apple2fpga/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 | AppleFPGA     | http://www.applefritter.com/node/19543 | yes                          | has more memory and mass storage |
 |               |          |                              |             |
 | **Apple Macintosh** |          |                              |             |
