@@ -8,10 +8,10 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 
 ### Latest news ###
-| 16-Jul-2015 | [The C64 core](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/fpga64/) now includes a c1541 floppy |
+| 16-Jul-2015 | [The C64 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) now includes a c1541 floppy |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
 | 23-Jun-2015 | **Minimig AGA** core has reached version 1.0! Find it at [Rok's website](http://somuch.guru/minimig/minimig-mist/)    |
-| 14-Apr-2015 | MikeJ's [Bally Astrocade](https://code.google.com/p/mist-board/source/browse/trunk/bin/cores/astrocade) core ported   |
+| 14-Apr-2015 | MikeJ's [Bally Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) core ported   |
 | 11-Apr-2015 | Green/Amber screen modes and second floppy added to [Apple II+ core](CoreDocApple2)                                |
 | 7-Apr-2015  | [Basic floppy support for the Archimedes](CoreDocArchimedes)                                                       |
 | 30-Mar-2015 |[DIVMMC/ESXDOS support for the ZX Spectrum core](CoreDocSpectrum)                                                   |
@@ -37,7 +37,7 @@ Start with these; more pages and details are available inside the wiki.
   * [Visit the MIST section of the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101)
 
 ## Available cores ##
-[Current Status](https://code.google.com/p/mist-board/wiki/CoreStatus)
+[Current Status](CoreStatus)
   * 11 Computers
   * 9 Consoles
   * 6 Arcade games
