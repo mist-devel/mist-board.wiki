@@ -38,17 +38,19 @@
 # Arcade #
 
 Single-game arcade boards
+
 | **System** | **Docs** | **Binary URL** |
 |:-----------|:---------|:---------------|
 | Frogger    | [documentation](CoreDocArcade) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
-| Galaxian   | [documentation](CoreDocArcade) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
-|Moon Patrol | [documentation](CoreDocArcade) |  [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
-| Pacman     | [documentation](CoreDocArcade) |  [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
-| Pengo      | [documentation](CoreDocArcade) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
-| Space Invaders | [documentation](CoreDocArcade) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
+| Galaxian   | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/galaxian) |
+|Moon Patrol | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/mpatrol) |
+| Pacman     | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pacman) |
+| Pengo      | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pengo) |
+| Space Invaders | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/invaders) |
 
 # Other stuff #
 New HDL designs that don't re-implement or emulate an existing machine
+
 | **Platform** | **Source** | **Link** |
 |:-------------|:-----------|:---------|
 | Multicomp    | https://github.com/wsoltys/multicomp | http://searle.hostei.com/grant/Multicomp/index.html |
