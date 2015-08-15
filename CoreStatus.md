@@ -41,7 +41,7 @@ Single-game arcade boards
 
 | **System** | **Docs** | **Binary URL** |
 |:-----------|:---------|:---------------|
-| Frogger    | [documentation](CoreDocArcade) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Farcade) |
+| Frogger    | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade) |
 | Galaxian   | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/galaxian) |
 |Moon Patrol | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/mpatrol) |
 | Pacman     | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pacman) |
@@ -53,6 +53,6 @@ New HDL designs that don't re-implement or emulate an existing machine
 
 | **Platform** | **Source** | **Link** |
 |:-------------|:-----------|:---------|
-| Multicomp    | https://github.com/wsoltys/multicomp | http://searle.hostei.com/grant/Multicomp/index.html |
-| TG68MiniSOC  |            | https://github.com/robinsonb5/TG68_MiniSOC |
-| ZPUFlex      |            | http://retroramblings.net/?page_id=832 |
+| Multicomp    | https://github.com/wsoltys/multicomp | [link](http://searle.hostei.com/grant/Multicomp/index.html) |
+| TG68MiniSOC  |            | [link](https://github.com/robinsonb5/TG68_MiniSOC) |
+| ZPUFlex      |            | [link](http://retroramblings.net/?page_id=832) |
