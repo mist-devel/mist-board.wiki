@@ -9,9 +9,9 @@
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
 | Acorn Archimedes | [documentation](CoreDocArchimedes)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) |                  |
-| Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fminimig) | Minimig          |
-| Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Famstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
-| Apple II+  | [documentation](CoreDocApple2) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fappleii%2B) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
+| Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | Minimig          |
+| Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
+| Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn/trunk/bin/cores/mist)| MiST             |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Ffpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
