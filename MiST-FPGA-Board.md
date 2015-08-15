@@ -1,4 +1,4 @@
-# One Chip to Rule them All #
+## One Chip to Rule them All ##
 
 Get your own MIST board [here](http://lotharek.pl/product.php?pid=96)!
 
