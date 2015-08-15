@@ -1,3 +1,4 @@
+[Home](https://github.com/mist-devel/mist-board/wiki)
   * **MiST User Guide**
     * [What is it?](WhatIsThis)
     * [Board overview](TheBoard)
