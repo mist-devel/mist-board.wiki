@@ -24,15 +24,15 @@
 
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
-| Atari 2600 | [documentation](CoreDocAtari2600)  | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fa2600) | [A2601](http://retromaster.wordpress.com/a2601/) |
+| Atari 2600 | [documentation](CoreDocAtari2600)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) | [A2601](http://retromaster.wordpress.com/a2601/) |
 | Atari 5200 | [documentation](CoreDocAtari5200) | [binaries](http://www.scrameta.net/autobuild/)| [foft's thread in AtariAge](http://atariage.com/forums/topic/216991-5200-in-fpga/) |
-| Bally Astrocade | (tba)    | [binaries](https://code.google.com/p/mist-board/source/browse/trunk/bin/cores/astrocade) | [Arcade Replay](http://fpgaarcade.com/?q=node/20) |
+| Bally Astrocade | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](http://fpgaarcade.com/?q=node/20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
-| Colecovision | [documentation](CoreDocColeco) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fcolecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
-| Master System | [documentation](CoreDocSMS) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fsms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
-| NES        | [documentation](CoreDocNES) | [binaries](http://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fnes) | [FPGANES](http://fpganes.blogspot.de/) |
+| Colecovision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
+| Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
+| NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/) |
 | PC Engine  | [documentation](CoreDocPCE) | [binaries](http://retroramblings.net/?page_id=965) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
-| Videopac   | (tba)    | [binaries](https://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fbin%2Fcores%2Fvideopac) | (tba)            |
+| Videopac   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | (tba)            |
 
 
 # Arcade #
