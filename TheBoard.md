@@ -1,4 +1,4 @@
-![http://mist-board.googlecode.com/svn/wiki/mist12.png](http://mist-board.googlecode.com/svn/wiki/mist12.png)
+![](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_board.jpg)
 
 # Main Components #
 
