@@ -1,1 +1,1 @@
-**MiST FPGA - One Chip to Rule Them All**
+[MiST FPGA](https://github.com/mist-devel/mist-board/wiki) - One Chip to Rule Them All
