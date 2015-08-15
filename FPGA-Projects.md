@@ -71,42 +71,42 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 |:-------------|:---------|:-----------------------------|:------------|
 |              |          |                              |             |
 | **Atari 2600** |          |                              |             |
-| A2601        | http://retromaster.wordpress.com/a2601/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| A2601        | [Link](http://retromaster.wordpress.com/a2601/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Atari 5200** |          |                              |             |
-| Atari 5200 FPGA | http://atariage.com/forums/topic/216991-5200-in-fpga/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Atari 5200 FPGA | [Link](http://atariage.com/forums/topic/216991-5200-in-fpga/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Atari 7800** |          |                              |             |
-| FPGA Atari 7800 | https://www.youtube.com/watch?v=OAqYxMCQDrM | no                           | Youtube video only |
+| FPGA Atari 7800 | [Link](https://www.youtube.com/watch?v=OAqYxMCQDrM) | no                           | Youtube video only |
 |              |          |                              |             |
 | **Colecovision** |          |                              |             |
-| Coleco       | https://svn.pacedev.net/repos/pace/sw/synth/platform/colecovision/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Coleco       | [Link](https://svn.pacedev.net/repos/pace/sw/synth/platform/colecovision/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Nintendo Entertainment System** |          |                              |             |
-| Ludde's FPGA NES | https://github.com/strigeus/fpganes | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Ludde's FPGA NES | [Link](https://github.com/strigeus/fpganes) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 | NES on Pipistrello | [Pipistrello project examples](http://pipistrello.saanlima.com/index.php?title=Welcome_to_Pipistrello#Complete_Xilinx_ISE_project_examples) | yes                          |             |
-| fpga\_nes    | https://github.com/brianbennett/fpga_nes | yes                          |             |
-| Kevtris' FPGA NES | http://www.youtube.com/watch?v=xiEZIma5FI0 | no                           |             |
-| NES on FPGA  | http://www.youtube.com/watch?v=NyhbJ-KhHaM | no                           |             |
-| Danstrother's FPGA NES | http://danstrother.com/fpga-nes/ | no                           |             |
+| fpga\_nes    | [Link](https://github.com/brianbennett/fpga_nes) | yes                          |             |
+| Kevtris' FPGA NES | [Link](http://www.youtube.com/watch?v=xiEZIma5FI0) | no                           |             |
+| NES on FPGA  | [Link](http://www.youtube.com/watch?v=NyhbJ-KhHaM) | no                           |             |
+| Danstrother's FPGA NES | [Link](http://danstrother.com/fpga-nes/) | no                           |             |
 |              |          |                              |             |
 | **Nintendo Gameboy** |          |                              |             |
-| PACEDEV Gameboy | https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/gameboy | yes                          | has been ported but lacks fundamental features like sprites |
-| Gameboy on DE1 | https://code.google.com/p/gbfpga/ | yes                          |             |
-| FPGABoy      | http://fpgb.org/ | no                           |             |
+| PACEDEV Gameboy | [Link](https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/gameboy) | yes                          | has been ported but lacks fundamental features like sprites |
+| Gameboy on DE1 | [Link](https://code.google.com/p/gbfpga/) | yes                          |             |
+| FPGABoy      | [Link](http://fpgb.org/) | no                           |             |
 |              |          |                              |             |
 | **PC Engine / Turbographx16** |          |                              |             |
-| FPGAPCE      | https://github.com/Torlus/FPGAPCE | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| FPGAPCE      | [Link](https://github.com/Torlus/FPGAPCE) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Sega Genesis** |          |                              |             |
-| FPGAGen      | http://code.google.com/p/fpgagen/ | yes                          | Uses all three memory chips of the DE board, hard to port to the single SDRAM of the MiST |
+| FPGAGen      | [Link](http://code.google.com/p/fpgagen/) | yes                          | Uses all three memory chips of the DE board, hard to port to the single SDRAM of the MiST |
 |              |          |                              |             |
 | **Sega Master System** |          |                              |             |
-| SMS on FPGA  | http://fpga-hacks.blogspot.de/ | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| SMS on FPGA  | [Link](http://fpga-hacks.blogspot.de/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Super Nintendo Entertainment System** |          |                              |             |
-| SNES on FPGA |  http://pgate1.at-ninja.jp/SNES_on_FPGA | no                           | Doesn't want to publish code |
-| SNES on an FPGA |  http://ece545.com/S15/reports/F10_SNES.pdf | no                           | Unfinished student project |
+| SNES on FPGA |  [Link](http://pgate1.at-ninja.jp/SNES_on_FPGA) | no                           | Doesn't want to publish code |
+| SNES on an FPGA |  [Link](http://ece545.com/S15/reports/F10_SNES.pdf) | no                           | Unfinished student project |
 
 # Other stuff #
 
@@ -114,7 +114,7 @@ These are new HDL designs that don't re-implement or emulate an existing machine
 
 | **Platform** | **Link** | **Source Available/License** | **Remarks** |
 |:-------------|:---------|:-----------------------------|:------------|
-| ZPUFlex      | http://retroramblings.net/?page_id=832 | yes                          | <font color='green'>Has been ported to the MIST</font> |
-| TG68MiniSOC  | https://github.com/robinsonb5/TG68_MiniSOC | yes                          | <font color='green'>Has been ported to the MIST</font> |
-| Multicomp    | http://searle.hostei.com/grant/Multicomp/index.html | yes                          | <font color='green'>Has been ported to the MIST</font> |
-| Parallelogram | http://www.linusakesson.net/scene/parallelogram/index.php | no                           |             |
+| ZPUFlex      | [Link](http://retroramblings.net/?page_id=832) | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| TG68MiniSOC  | [Link](https://github.com/robinsonb5/TG68_MiniSOC) | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Multicomp    | [Link](http://searle.hostei.com/grant/Multicomp/index.html) | yes                          | <font color='green'>Has been ported to the MIST</font> |
+| Parallelogram | [Link](http://www.linusakesson.net/scene/parallelogram/index.php) | no                           |             |
