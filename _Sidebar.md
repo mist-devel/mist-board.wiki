@@ -1,4 +1,4 @@
-  * MiST User Guide
+  * **MiST User Guide**
     * [What is it?](WhatIsThis)
     * [Board overview](TheBoard)
     * [Peripherals](Peripherals)
@@ -12,7 +12,7 @@
     * [Videos](VideoLinks)
     * [User Videos](UserVideos)
     * [Projects it is based on](ContriButions)
-  * User Guides of MiST cores
+  * **User Guides of MiST cores**
     * [Current status](CoreStatus)
     * [Joy/Keyboard Shortcuts](JoystickShortcuts)
     * [ST core / Getting Started](GettingStarted)
@@ -39,18 +39,18 @@
     * [PC Engine core](CoreDocPCE)
     * [ZX Spectrum core](CoreDocSpectrum)
     * [Arcade cores](CoreDocArcade)
-  * Hardware add-ons
+  * **Hardware add-ons**
     * [MIDI add-on board](MidiAddon)
     * [USB real-time clock](UsbRtc)
     * [Adding a power DC jack](PwrDcJack)
-  * For Core Developers
+  * **For Core Developers**
     * [Bounty program](BountyProgram)
     * [Developing for MiST](HowToDevelopForTheMist)
     * [How to compile cores](HowToCompileTheCore)
     * [Porting cores](PortingCores)
     * [SDRAM details](TG68SDRAM)
     * [FPGA projects list](ListOfFPGAProjects)
-  * Hardware Development
+  * **Hardware Development**
     * [Compiling firmware](HowToCompileTheFirmware)
     * [Pin usage on the FPGA](Pins)
     * [Schematics and PCB](Board13)
