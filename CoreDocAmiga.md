@@ -30,7 +30,7 @@ You can optionally copy files `minimig.art`, `minimig.cop`, and `minimig.bal` to
 If the Kickstart ROM is recognized you should see the familiar "insert disk" logo.
 Press F12 to open the OSD menu.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/amiga_start.jpg' title='OSD Menu' width='320px' />
+<img src='https://github.com/mist-devel/mist-board/wiki/amiga_start.jpg' title='OSD Menu' width='320px' />
 
   * df0: select first floppy disk (.adf)
   * df1: select second floppy disk (.adf)
@@ -40,14 +40,14 @@ Press F12 to open the OSD menu.
 
 You can move to other pages of settings by pressing the right arrow key:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/amiga_osd2.jpg' title='OSD Menu 2' width='320px' />
+<img src='https://github.com/mist-devel/mist-board/wiki/amiga_osd2.jpg' title='OSD Menu 2' width='320px' />
 
   * **Load/Save config**: store up to 5 different configuration (and define startup config)
   * **Chipset settings**: configure CPU and Amiga type (ECS/AGA)
   * **Memory settings**: configure RAM and ROM file
   * **Video settngs**: scanline and smoothing options
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/amiga_osd3.jpg' title='OSD Menu 3' /> <img src='http://mist-board.googlecode.com/svn/wiki/img_docs/amiga_osd4.jpg' title='OSD Menu 3' />
+<img src='https://github.com/mist-devel/mist-board/wiki/amiga_osd3.jpg' title='OSD Menu 3' /> <img src='https://github.com/mist-devel/mist-board/wiki/amiga_osd4.jpg' title='OSD Menu 3' />
 
 
 
