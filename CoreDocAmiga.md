@@ -4,9 +4,9 @@ This page has operating instructions for the Amiga core, which is a version of _
 
 # Links #
 
-  * [Core Binaries](http://code.google.com/p/mist-board/source/browse/#svn/trunk/bin/cores/minimig-aga)
+  * [Core Binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga)
   * [Minimig AGA Source Code](https://github.com/rkrajnc/minimig-mist)
-  * [INI file to disable scandoubler](http://mist-board.googlecode.com/svn/wiki/core_aga/mist.ini)
+  * [INI file to disable scandoubler](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist.ini)
 
 # Installation #
 

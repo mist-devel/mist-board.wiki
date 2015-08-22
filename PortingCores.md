@@ -47,7 +47,7 @@ core provides an example for that.
 
 Many 8 bit cores come with various variants of SDRAM
 controllers. Examples can be found in the SVN repository under
-https://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fcores
+https://github.com/mist-devel/mist-board/tree/master/cores
 
 # Input peripherals - SPI / IO Controller #
 
@@ -314,7 +314,7 @@ ega Master System.
 
 Various variants of the HDL model for the legacy device wrappers can
 be found in the ported projects in the MIST SVN at
-https://code.google.com/p/mist-board/source/browse/#svn%2Ftrunk%2Fcores.
+https://github.com/mist-devel/mist-board/tree/master/cores.
 Examples are the ZX01 and ZX spectrum cores which use the PS/2
 keyboard emulation.
 
