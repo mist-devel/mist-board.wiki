@@ -24,12 +24,12 @@ If you still want to modify your board, here's how ...
 
 You need a soldering iron, some basic SMD soldering skills and a matching DC plug like [this one](http://www.reichelt.de/Hohlstecker/HEBW-21/3/index.html?;ACTION=3;LA=446;ARTICLE=35273;GROUPID=3258;artnr=HEBW+21).
 
-First you need to move the 0-ohms resistor from position [R2](https://code.google.com/p/mist-board/source/detail?r=2) to position [R1](https://code.google.com/p/mist-board/source/detail?r=1). This cuts the power connection to the micro USB port and connects the DC jack.
+First you need to move the 0-ohms resistor from position R2 to position R1. This cuts the power connection to the micro USB port and connects the DC jack.
 
-![http://mist-board.googlecode.com/svn/wiki/pwr_dcjack_1.jpg](http://mist-board.googlecode.com/svn/wiki/pwr_dcjack_1.jpg)
+![](pwr_dcjack_1.jpg)
 
 Then add the connector.
 
-![http://mist-board.googlecode.com/svn/wiki/pwr_dcjack_2.jpg](http://mist-board.googlecode.com/svn/wiki/pwr_dcjack_2.jpg)
+![](pwr_dcjack_2.jpg)
 
 # Enjoy! #
