@@ -1,4 +1,4 @@
-# Gamepad/Joystick keyboard shortcuts #
+# Gamepad keyboard shortcuts #
 
 Pressing certain button combinations with a USB joystick or gamepad will send specific keyboard keys to a core. This is useful for certain games that require a key press to continue.
 
