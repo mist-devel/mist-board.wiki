@@ -2,7 +2,7 @@
 
 Pressing certain button combinations with a USB joystick or gamepad will send specific keyboard keys to a core. This is useful for certain games that require a key press to continue.
 
-The keyboard commands are made from the _virtual gamepad_ [as defined in this page](http://code.google.com/p/mist-board/wiki/USBJoystickMapping). You can use mist.ini to change how hardware buttons map to the virtual gamepad, allowing to change which buttons trigger the below.
+The keyboard commands are made from the _virtual gamepad_ [as defined in this page](USBJoystickMapping). You can use mist.ini to change how hardware buttons map to the virtual gamepad, allowing to change which buttons trigger the below.
 
 ## Command mappings (START) ##
 
