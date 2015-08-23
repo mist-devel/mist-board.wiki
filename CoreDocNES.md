@@ -4,7 +4,7 @@ This page has operating instructions for the NES/Famicom core.
 
 
 # Links #
-  * [Core binaries](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/nes)
+  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/nes)
   * [FPGANES](http://fpganes.blogspot.de/)
   * [Original source code](https://github.com/strigeus/fpganes)
 
@@ -38,7 +38,7 @@ MiST front panel buttons:
 
 The core will start with a blank screen. Press F12 to enter the OSD menu:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/nes_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/nes_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
 
   * **Load `*`.NES**: load a ROM from the SD card
   * **HQ2X**: active hq2x image enhancement, smoothing pixels (good for large screens)
@@ -67,7 +67,7 @@ This table shows the memory mappers that the core supports; a large amount of co
 
 One major limitation is that we cannot save to the SD card.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/nes_mappers.jpg' title='mapper supprot' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/nes_mappers.jpg' title='mapper supprot' />
 
 
 ---

@@ -1,6 +1,6 @@
 # Introduction #
 
-This page will tell you how to do the initial setup of your MiST FPGA board. It explains how to setup a SD card to boot into an Atari ST or Amiga setup for the first time. Afterwards you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware.md) or start using other cores.
+This page will tell you how to do the initial setup of your MiST FPGA board. It explains how to setup a SD card to boot into an Atari ST or Amiga setup for the first time. Afterwards you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
 
 # What you need #
 
@@ -29,9 +29,9 @@ First you have to prepare the SD card. Place the following files in the root dir
 ## Atari ST ##
 
   * [The early Atari ST FPGA core (core.rbf) for boards purchased before May 2015](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/mist/core.rbf) or
-  * [The Atari ST FPGA core for boards purchased May 2015 or later](http://mist-board.googlecode.com/svn/trunk/bin/cores/mist/core_150413_r1017.rbf)
-  * [A (Emu-)TOS rom image (tos.img)](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/mist/tos.img)
-  * [A default floppy disk image for drive A:](http://mist-board.googlecode.com/svn/wiki/disk_a.st)
+  * [The Atari ST FPGA core for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_150708_r1202.rbf)
+  * [A (Emu-)TOS rom image (tos.img)](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/tos.img)
+  * [A default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st)
 
 ## The pre-installed firmware version ##
 
@@ -39,25 +39,21 @@ The MIST board uses a permanently installed firmware in on-board flash as well a
 
 Up to now two firmware versions have been installed in MIST boards before shipment.
 
-If you purchased your board before May 2015 or if you got an older board from the third party you need to use the [early core](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/mist/core.rbf) mentioned for your first tests.
+If you purchased your board before May 2015 or if you got an older board from the third party you need to use the [early core](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) mentioned for your first tests.
 
 
-Since May 2015 Lotharek started to flash boards with a firmware from April 2015. That version requires a [more recent core](http://mist-board.googlecode.com/svn/trunk/bin/cores/mist/core_150413_r1017.rbf). You need to rename this core to `core.rbf` before placing it on the SD card.
+Since May 2015 Lotharek started to flash boards with a firmware from April 2015. That version requires a [more recent core](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_150708_r1202.rbf). You need to rename this core to `core.rbf` before placing it on the SD card.
 
 It doesn't cause any harm if you confuse the core versions. They'll just not boot and you'll probably get a messed video output. Replace the wrong core with the correct version and you'll be fine again. Technically all boards are the same and once you are successful with your initial tests you may update any board to the latest firmware and latest core. You can always check the firmware version by opening the OSD (by pressing F12) and then selecting "Firmware & Core". This will show the installed firmware version under "ARM s/w ver." as depiced below.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/osd_fw_ver.jpg' title='OSD Firmware version' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/osd_fw_ver.jpg' title='OSD Firmware version' />
 
-The Atari [system.fnt](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/mist/system.fnt) can optionally be placed on the SD card and will then be used for initial boot messages (otherwise the same font as for the OSD is being used).
+The Atari [system.fnt](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt) can optionally be placed on the SD card and will then be used for initial boot messages (otherwise the same font as for the OSD is being used).
 
 You may also replace the EmuTOS image with a real TOS image. Any language of version TOS 1.00, TOS 1.02, TOS 1.04 or TOS 2.06 should work. Please be aware that copyright still applies to these.
 
-Booting may be very slow with no floppy disk enabled/inserted. This you should put http://mist-board.googlecode.com/svn/wiki/disk_a.st also onto the SD card. TOS will automatically pick this up and boot times will be much faster.
+Booting may be very slow with no floppy disk enabled/inserted. This you should put https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st also onto the SD card. TOS will automatically pick this up and boot times will be much faster.
 
-## Amiga/Minimig ##
-
-  * [The Minimig FPGA core (core.rbf)](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/minimig/core.rbf)
-  * A kickstart ROM image named kick.rom (Kickstart 1.2, 1.3 and 3.1 have been tested).
 
 # Setup #
 
@@ -75,13 +71,13 @@ The board doesn't boot? Please read about [Troubleshooting](Troubleshooting.md)
 
 Now that you veryfied that the board is working and the Atari ST boots it's time to upgrade your board to the latest firmware and core. The latest firmware is the one with the highest revision number found at
 
-http://code.google.com/p/mist-board/source/browse/trunk/bin/firmware
+https://github.com/mist-devel/mist-binaries/tree/master/firmware
 
 To update the firmware rename the latest version to `firmware.upg` and put it onto your sd card. Boot into your Atari ST or Amiga setup and go to the `Firmware & Core` submenu, select `Update` and follow the instructions. For details can be found at HowToInstallTheFirmware.
 
 To use e.g. the latest Atari ST core is the one with the highest revision number found at
 
-http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/mist.
+https://github.com/mist-devel/mist-binaries/tree/master/cores/mist
 
 To replace the core simply rename the new version to `core.rbf` and replace the old version already on your SD card.
 

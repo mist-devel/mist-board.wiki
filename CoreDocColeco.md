@@ -6,7 +6,7 @@ This page has operating instructions for the `ColecoVision` core.
 # Links #
 
   * [Port homepage](http://ws0.org/tag/colecovision/)
-  * [Core binaries](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/colecovision)
+  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision)
   * [Source code](https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/colecovision/mist)
 
 

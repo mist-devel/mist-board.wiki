@@ -5,7 +5,7 @@ This page has operating instructions for the Sega Master System core.
 
 # Links #
 
-  * [binary download](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/sms)
+  * [binary download](https://github.com/mist-devel/mist-binaries/tree/master/cores/sms)
   * [homepage of the core](http://fpga-hacks.blogspot.de/)
 
 # Installation #
@@ -24,7 +24,7 @@ If you have many files you might want to store them into alphabetized sub-folder
 
 The core will start with a screen showing the SMS bootloader. Press F12 to enter the OSD menu:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/sms_osd1.jpg' title='OSD Menu' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/sms_osd1.jpg' title='OSD Menu' width='320px' />
 
   * Load `*`.SMS: load a ROM from SD card
   * Video: switch from NTSC (60hz) to PAL (50hz)
@@ -34,7 +34,7 @@ The core will start with a screen showing the SMS bootloader. Press F12 to enter
 
 A second tab allows to change the firmware:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/sms_osd2.jpg' title='OSD Menu 2' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/sms_osd2.jpg' title='OSD Menu 2' width='320px' />
 
 
 ---
