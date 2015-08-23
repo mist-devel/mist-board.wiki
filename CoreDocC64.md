@@ -4,7 +4,7 @@ This page has operating instructions for the C64 core.
 
 # Links #
   * [Peter Wendrich's FPGA64](http://www.syntiac.com/fpga64.html)
-  * [Core binaries (with Peter's permission)](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/fpga64)
+  * [Core binaries (with Peter's permission)](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64)
 
 
 # Installation #
@@ -18,7 +18,7 @@ The core defaults to PAL (50hz) video; to start on NTSC video (60hz) you can cop
 
 Press F12 to enter the OSD menu:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/c64osd1.jpg' title='OSD Menu - Page 1' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/c64osd1.jpg' title='OSD Menu - Page 1' width='320px' />
 
   * **Load `*`.PRG**: read from SD card into memory
   * **Video Standard**: switch between PAL (50hz) and NTSC (60hz) video mode.
@@ -26,7 +26,7 @@ Press F12 to enter the OSD menu:
   * **Reset**: restart the C64 core, e.g. to change to another game/program.
 
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/c64osd2.jpg' title='OSD Menu - Page 2' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/c64osd2.jpg' title='OSD Menu - Page 2' width='320px' />
 
   * **Firmware & core**: allows to switch to another core or upgrade the MiST firmware
   * **Save settings**: save the current settins to the SD card for next startup

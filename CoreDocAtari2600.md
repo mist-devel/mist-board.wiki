@@ -5,7 +5,7 @@ This page has operating instructions for the Atari 2600 (VCS) core.
 # Links #
   * [Retromasters A2601](http://retromaster.wordpress.com/a2601/)
   * [Atari 2600 core for MIST on github](http://github.com/wsoltys/TCA2601)
-  * [Local copies of core binaries](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/a2600)
+  * [Local copies of core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600)
 
 # Installation #
 

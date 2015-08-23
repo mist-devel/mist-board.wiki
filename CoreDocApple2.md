@@ -46,7 +46,9 @@ Here is a comparison of the four video choices. Color monitor shows either Apple
 
 This image uses scanlines, the result is a little brighter if scanlines are switched off.
 
-<a href="https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg"><img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg' title='screen mode comparison' width='640px' /></a>
+<a href="https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg">
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg' title='screen mode comparison' width='640px' />
+</a>
 
 ## Notes ##
 
