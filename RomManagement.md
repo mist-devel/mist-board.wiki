@@ -33,4 +33,4 @@ Dats are already avaiable for:
   * Sega Master System
   * Videopac / Magnavox
 
-A step by Step Instruction PDF and the Dats can be found here: http://mist-board.googlecode.com/svn/trunk/rom_manager
+A step by Step Instruction PDF and the Dats can be found here: https://github.com/mist-devel/mist-board/tree/master/rom_manager

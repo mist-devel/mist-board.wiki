@@ -27,7 +27,7 @@ Copy PCE roms in the same root folder.
 
 Press F12 to enter the OSD menu. Move with arrow keys and select with Enter:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/pce_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/pce_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
 
   * **Reset**: restart the PC Engine with current rom
   * **Save Settings**: save current core settings for next session

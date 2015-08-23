@@ -2,7 +2,7 @@
 
 The USB2Serial debugging board allows you to watch the debug output of the ARM IO Controller. This is useful mainly for development and debugging, but may also help to trace problems.
 
-![http://mist-board.googlecode.com/svn/wiki/serial_connected.jpg](http://mist-board.googlecode.com/svn/wiki/serial_connected.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board//serial_connected.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/serial_connected.jpg)
 
 The USB2Serial board connected to a V1.2 pre-production board.
 
@@ -10,23 +10,23 @@ The USB2Serial board connected to a V1.2 pre-production board.
 
 The board connects via SV3 to the ARM IO Controller debug connector of the MIST board V1.2 or V1.3.
 
-![http://mist-board.googlecode.com/svn/wiki/usb2serial_schematic.png](http://mist-board.googlecode.com/svn/wiki/usb2serial_schematic.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_schematic.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_schematic.png)
 
-[Schematic(PDF)](http://mist-board.googlecode.com/svn/wiki/usb2serial_schematic.pdf)
+[Schematic(PDF)](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_schematic.pdf)
 
 # Printed Circuit Board #
 
 The board plugs directly into the MIST V1.2 or V1.3 (the first series board) board. Previous development boards came with rs232 transceivers and don't need this addon.
 
-![http://mist-board.googlecode.com/svn/wiki/usb2serial_pcb.png](http://mist-board.googlecode.com/svn/wiki/usb2serial_pcb.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_pcb.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_pcb.png)
 
-[Board(PDF)](http://mist-board.googlecode.com/svn/wiki/usb2serial_pcb.pdf)
+[Board(PDF)](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usb2serial_pcb.pdf)
 
 # Debugging #
 
 The communication parameters are 115200 bit/s 8N1.
 
-![http://mist-board.googlecode.com/svn/wiki/serial_pcb.jpg](http://mist-board.googlecode.com/svn/wiki/serial_pcb.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/serial_pcb.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/serial_pcb.jpg)
 
 An example debug output will look like this:
 

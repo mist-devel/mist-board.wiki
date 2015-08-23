@@ -29,7 +29,7 @@ Copy games into the `/atari800/user/` folder. Supported file formats are CAR, AT
 
 If everything is setup correctly you should see this screen at startup:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/atari800_start.jpg' title='startup' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/atari800_start.jpg' title='startup' width='320px' />
 
 
 
@@ -63,7 +63,7 @@ You can use any gamepad / joystick for games, although some games will require t
 
 Press F12 to enter the OSD Menu.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/atari800_menu1.jpg' title='menu1' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/atari800_menu1.jpg' title='menu1' width='320px' />
 
 In this menu you need to move around with the keyboard arrow keys, and select with Enter.
 
@@ -79,7 +79,7 @@ It is possible to change the Rom path through this menu, but not necessary.
 
 You can press F11 instead of F12 to directly go into the Load Disk option.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/atari800_menu2.jpg' title='menu2' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/atari800_menu2.jpg' title='menu2' width='320px' />
 
 **Note**: When selecting a game, keep **F8** press to load disabling the BASIC bios, this improves compatibility with games (this "quirk" is from the real machine, and happens when you try to run machine language games from BASIC).
 

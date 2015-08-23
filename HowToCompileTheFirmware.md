@@ -6,7 +6,7 @@ The firmware is written in C. Thus a matching C compiler is needed. The current 
 
 ## Installing GCC on Linux ##
 
-Installation is described in [this blog posting](http://retroramblings.net/?p=315). A [shell script](http://mist-board.googlecode.com/svn/trunk/tools/install_arm-none-eabi-gcc.sh) is available to automate the setup.
+Installation is described in [this blog posting](http://retroramblings.net/?p=315). A [shell script](https://github.com/mist-devel/mist-board/blob/master/tools/install_arm-none-eabi-gcc.sh) is available to automate the setup.
 
 ## Installing GCC on Windows ##
 

@@ -50,12 +50,12 @@ The following steps are necessary to update the MIST firmware under Windows:
   1. Power the board on. The PC should recognize the board and install install a COM port for it (it will display the COM port number)
   1. Start SAM.BA on the PC. Select the COM device and set board type to _at91sam7s256-ek_ as depicted below
 
-![http://mist-board.googlecode.com/svn/wiki/mist_samba1.jpg](http://mist-board.googlecode.com/svn/wiki/mist_samba1.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba1.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba1.jpg)
 
   1. Select _Connect_
   1. In the SAM-BA main screen under Scripts select _Erase_ _all_ _flash_ and hit the _Execute_ button
 
-![http://mist-board.googlecode.com/svn/wiki/mist_samba2.jpg](http://mist-board.googlecode.com/svn/wiki/mist_samba2.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba2.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba2.jpg)
 
   1. Select _yes_ when being asked if you want to unlock the flash regions
   1. Select the MIST firmware file _firmware.bin_ under _Send_ _File_ _Name_ and hit the _Send_ _File_ button
@@ -77,7 +77,7 @@ This is primarily intended for developers or for bulk flashing several devices.
 
 Two types of arm jtag adapters have so far been tested. The [Olimex arm-usb-tiny-h](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-TINY-H/) and the [busblaster](http://dangerousprototypes.com/docs/Bus_Blaster), both depicted below.
 
-![http://mist-board.googlecode.com/svn/wiki/arm_jtag.jpg](http://mist-board.googlecode.com/svn/wiki/arm_jtag.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/arm_jtag.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/arm_jtag.jpg)
 
 The arm-usb-tiny-h (in the grey db25 case) worked out of the box. The busblaster (the red pcb in the front) needed some tweaking as explained in the [dangerous prototypes forum](http://dangerousprototypes.com/forum/viewtopic.php?f=37&t=5598). Once successfully setup both devices perform equally well. The busblaster is a little cheaper but doesn't come with a case and without the 20 pin ribbon cable required to connect to the MIST.
 

@@ -60,11 +60,11 @@ The above corresponds to this in the Atari pad:
 
 On startup you will see an Atari logo with no ROM loaded:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/a5200_start.jpg' title='Atari 5200 start' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_start.jpg' title='Atari 5200 start' width='320px' />
 
 Press F12 to enter the OSD Menu.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/a5200_settings.jpg' title='Atari5200 menu' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_settings.jpg' title='Atari5200 menu' width='320px' />
 
 In this menu you need to move around with the keyboard arrow keys, and select with Enter.
 
@@ -79,12 +79,12 @@ You can press F11 instead of F12 to directly go into the **Cart** option.
 
 When selecting a cart, the core may not recognize the cart type so it may ask you to choose what cart type to load.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/a5200_cart_type.jpg' title='mapper supprot' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_cart_type.jpg' title='mapper supprot' width='320px' />
 
 If you don't know which type it is, select one and see if the game loads.
 If not, press F12 then load the ROM again as the other cart type.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/a5200_splash.jpg' title='mapper supprot' width='320px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_splash.jpg' title='mapper supprot' width='320px' />
 
 If the ROM loads, you can start the game with F1.
 

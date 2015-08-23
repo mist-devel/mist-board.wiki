@@ -14,7 +14,7 @@ Some additional hardware may be handy during development:
 
 For more information on using a Byte Blaster see UsingAByteBlaster.
 
-![http://mist-board.googlecode.com/svn/wiki/adapters.jpg](http://mist-board.googlecode.com/svn/wiki/adapters.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/adapters.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/adapters.jpg)
 
 # IO controller vs. FPGA development #
 
@@ -46,7 +46,7 @@ And there are things that affect both componentes equally. Examples are:
 
 # Firmware development #
 
-![http://mist-board.googlecode.com/svn/wiki/firmware.png](http://mist-board.googlecode.com/svn/wiki/firmware.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png)
 
 # Core development #
 
@@ -54,6 +54,6 @@ And there are things that affect both componentes equally. Examples are:
 
 Signaltap:
 
-![http://mist-board.googlecode.com/svn/wiki/signaltap_1.jpg](http://mist-board.googlecode.com/svn/wiki/signaltap_1.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/signaltap_1.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/signaltap_1.jpg)
 
-![http://mist-board.googlecode.com/svn/wiki/signaltap_2.jpg](http://mist-board.googlecode.com/svn/wiki/signaltap_2.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/signaltap_2.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/signaltap_2.jpg)

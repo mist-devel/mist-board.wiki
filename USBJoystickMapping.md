@@ -56,7 +56,7 @@ In the mapping string from the example above we've used these values:
 
 This will result in the following mapping:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/gamepad_.jpg' title='OSD Menu' width='480px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/gamepad_.jpg' title='OSD Menu' width='480px' />
 
 This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
 
@@ -75,7 +75,7 @@ The first step is to find out if your controller is at all recognized by the MiS
 The next step is to work out the hardware IDs that the MiST will use to apply the mapping (VID/PID).
 For this you can plug the controller in Windows, then open the Device Manager and right click on the icon for the controller and select "Properties" (do not confuse it with "Game Controller settings"). Then go to the "Hardware" tab, select "HID-compliant game controller" then click the `Properties` button. In the windows that pops up select the "Details" tab and choose "Hardware IDs" in the drop down selection. You should have something like the below where you can read a VID and PID numbers:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/gamepad_windows_vid.jpg' title='OSD Menu' width='640px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/gamepad_windows_vid.jpg' title='OSD Menu' width='640px' />
 
 These are used in the first part of the mapping. As an example let's assume we do not want to remap directions, so we'll keep the first set of mappings as the default. This string will map only the directions and disable all buttons:
 
@@ -91,7 +91,7 @@ Go back to the Device Manager but select "Game Controller settings" this time. T
 
 In the example below we press the START button on the gamepad, and can see it maps to USB button number 8:
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/gamepad_windows_buttons.jpg' title='OSD Menu' width='640px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/gamepad_windows_buttons.jpg' title='OSD Menu' width='640px' />
 
 This means that in order to map the physical START button to the START of the virtual joystick we must apply mapping to the 8th USB button. We know (from table above) that virtual gamepad START mapping is `0x80`, so to assing this button we would use this string (assuming no other buttons are mapped):
 

@@ -12,7 +12,7 @@ The Minimig MIST core supports raw floppy disk images usually using the .ADF fil
 
 To use such flpppy disk images simply copy them onto the SD card used in your MIST board. Once booted into Kickstart press F12 to open the main menu. Images for floppy drives DF0: and DF1: can directly be selected on the main menu page. Floppy drives DF2: and DF3: have to be activated using the + key on the keypad.
 
-![http://mist-board.googlecode.com/svn/wiki/menu_minimig_main.jpg](http://mist-board.googlecode.com/svn/wiki/menu_minimig_main.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_minimig_main.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_minimig_main.jpg)
 
 # Hard disk #
 
@@ -38,7 +38,7 @@ Insert the SD card and power up your MIST board. Open the OSD (hit F12) and sele
 
 Go to the hard disk settings submenu and enable A600 IDE emulation and select the hd64m.hdf file as the Master Hardfile (disk img). Set the Slave to be Disabled.
 
-![http://mist-board.googlecode.com/svn/wiki/menu_minimig_harddisk.jpg](http://mist-board.googlecode.com/svn/wiki/menu_minimig_harddisk.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_minimig_harddisk.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_minimig_harddisk.jpg)
 
 You are now done doing the MIST specific stuff. In the next steps will format and partition the harddisk as if it was a real harddisk on a real Amiga.
 

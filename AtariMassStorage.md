@@ -14,13 +14,13 @@ The Atari MIST core supports raw floppy disk images usually using the .ST file e
 
 To use such flpppy disk images simply copy them onto the SD card used in your MIST board. Once booted into TOS press F12 to open the main menu. A image for floppy drive A: can conveniently be selected on the main menu page. Floppy drive B: as well as the write protection switch can be found in the "storage" submenu.
 
-![http://mist-board.googlecode.com/svn/wiki/menu_storage.jpg](http://mist-board.googlecode.com/svn/wiki/menu_storage.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_storage.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/menu_storage.jpg)
 
 ## Default floppy images ##
 
 At boot time the firmware of the MIST board checks for floppy disk images named disk\_a.st and disk\_b.st. If these are found they are inserted automatically at boot time.
 
-A ready to run floppy disk image can be found at http://mist-board.googlecode.com/svn/wiki/disk_a.st
+A ready to run floppy disk image can be found at https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st
 
 ## Copy protections ##
 
@@ -44,7 +44,7 @@ The most convenient way to create disk images is to use an emulator like hatari.
 
 In hatari press F12 to open the menu. Then select the "Floppy disks" button to open the Floppy disks submenu. Click the "Create blank image" button and to create a disk image of any size you want. The default settings with give you a 720kBytes disk image which was the most common format used on the ST. Click "create" and choose a file name for your new image. You can now insert this into a virtual disk drive inside hatari to e.g. fill your fresh image with data or you can simply copy the new empty disk image to the SD card and use it with the MIST board.
 
-![http://mist-board.googlecode.com/svn/wiki/hatari_floppy.png](http://mist-board.googlecode.com/svn/wiki/hatari_floppy.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/hatari_floppy.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/hatari_floppy.png)
 
 ## Importing single files into the MIST ##
 
@@ -136,13 +136,13 @@ The Atari ST will now boot from the harddisk image as if it was a real harddisk.
 
 If you want your Atari ST to boot from harddisk automatically whenever you switch on your MIST board (or press the reset button on the front) you can name the harddisk image **harddisk.hd**. It will then be selected automatically on system powerup and the embedded Atari ST will boot immediately from the harddisk image.
 
-A ready to run hard disk image can be found at http://mist-board.googlecode.com/svn/wiki/harddisk.zip
+A ready to run hard disk image can be found at https://raw.githubusercontent.com/wiki/mist-devel/mist-board/harddisk.zip
 
 ## Direct SD card access (not using a harddisk image) ##
 
 Firmware\_141121\_r512.upg introduced a new feature called "direct SD" for ACSI0 in the Storage submenu. With this option enabled TOS is granted direct access to the first partition of the SD card avoiding the need to use hardisk images.
 
-This features can be quite difficult to use since the first partition on the card has tp be formatted in a way that the MIST board itself understands to be able to load the core and the tos image from it. Furthermore the embedded ST must be able to use it and finally a PC may also need to access it to be able to exchange data with the MIST/ST. The following instructions assume you are using Uwe Seimets HDDriver. AHDI is not suited for this, other harddisk drivers may be. More information regarding this can be found in the [Atari HD File System Reference Guide](http://mist-board.googlecode.com/svn/wiki/Atari_HD_File_Sytem_Reference_Guide.pdf).
+This features can be quite difficult to use since the first partition on the card has tp be formatted in a way that the MIST board itself understands to be able to load the core and the tos image from it. Furthermore the embedded ST must be able to use it and finally a PC may also need to access it to be able to exchange data with the MIST/ST. The following instructions assume you are using Uwe Seimets HDDriver. AHDI is not suited for this, other harddisk drivers may be. More information regarding this can be found in the [Atari HD File System Reference Guide](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/Atari_HD_File_Sytem_Reference_Guide.pdf).
 
 The most useful setup i've found so far is this:
 
@@ -162,4 +162,4 @@ Step 6: Boot the MIST. Again select "ACSI0 direct SD". You may save this setting
 
 Step 7: Swap the card between the MIST and your Windows PC to exchange files.
 
-Very useful information regarding this can be found in the [Atari HD File System Reference Guide](http://mist-board.googlecode.com/svn/wiki/Atari_HD_File_Sytem_Reference_Guide.pdf).
+Very useful information regarding this can be found in the [Atari HD File System Reference Guide](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/Atari_HD_File_Sytem_Reference_Guide.pdf).

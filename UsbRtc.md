@@ -6,7 +6,7 @@ Unfortunately something like a USB RTC doesn't seem to exist, so i had
 to build my own. This is a rather easy task given the fact that many
 years ago i built a usb to i2c converter named  [I2C-Tiny-USB](http://www.harbaum.org/till/i2c_tiny_usb/). This device can easily be combined with one of those cheap DS1307 based i2c RTCs available from EBay. The resulting device looks like this:
 
-![http://mist-board.googlecode.com/svn/wiki/usbrtc_foto.jpg](http://mist-board.googlecode.com/svn/wiki/usbrtc_foto.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usbrtc_foto.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/usbrtc_foto.jpg)
 
 ### Using the device on the MiST ###
 

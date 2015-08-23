@@ -7,7 +7,7 @@ FPGA without using the SD card. Furthermore it allows direct
 monitoring and debugging of signals inside the FPGA. Cheap Byte
 Blaster Cables can be found on EBay.
 
-![http://mist-board.googlecode.com/svn/wiki/adapters.jpg](http://mist-board.googlecode.com/svn/wiki/adapters.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/adapters.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/adapters.jpg)
 
 # Adding the connector #
 
