@@ -48,8 +48,6 @@ This image uses scanlines, the result is a little brighter if scanlines are swit
 
 <a href="https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg"><img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg' title='screen mode comparison' width='640px' /></a>
 
-![](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/apple2_monitors.jpg)
-
 ## Notes ##
 
   * Video mode is 720x481p at 60hz.
