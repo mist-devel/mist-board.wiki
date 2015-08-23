@@ -15,7 +15,7 @@ Refer to this page: [How to compile the firmware under Windows](http://ws0.org/c
 
 # Compiling the source code #
 
-The firmware source code is available from the [MIST svn repository](http://code.google.com/p/mist-board/source/checkout).
+The firmware source code is available from the [MIST svn repository](https://github.com/mist-devel/mist-firmware).
 
 Once the compiler is installed a simple `make` in the firmware subdirectory will build the latest firmware.
 

@@ -6,7 +6,7 @@ This document is not for you if you don't know what the minimig is or how to use
 
 # System overview #
 
-![http://mist-board.googlecode.com/svn/wiki/minimig.png](http://mist-board.googlecode.com/svn/wiki/minimig.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/minimig.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/minimig.png)
 
 The original Minimig consists of very few components as depicted above. These are:
 
@@ -41,7 +41,7 @@ The microcontroller has direct access to the SD card. This is the only component
 
 ## Stage 3: Preparing kickstart ##
 
-The FPGA configuration also includes [a minimal 68k code block (bootrom)](http://code.google.com/p/minimig/source/browse/trunk/BOOT68K/boot.asm). The bootrom is overlayed over some of the RAM after FPGA configuration and is executed by the 68k immediately after the FPGA is configured.
+The FPGA configuration also includes [a minimal 68k code block (bootrom)](https://github.com/mist-devel/mist-board/blob/master/cores/minimig/fw/amiga_boot/amiga_boot.asm). The bootrom is overlayed over some of the RAM after FPGA configuration and is executed by the 68k immediately after the FPGA is configured.
 
 The bootrom has a counterpart in the microcontrollers code. Both parts are communicating via messages sent through the floppy disk read buffer. The bootrom issues disk read accesses for floppy 1. The microcontroller responds with some magic command pattern which it returns instead of actual floppy disk data. These command messages are used to upload the kickstart rom code from sd card into RAM, to display text on the boot screen, to clear memory or to leave the boot
 state and to disable the bootrom.

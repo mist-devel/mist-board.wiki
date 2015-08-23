@@ -2,33 +2,33 @@
 
 The MIDI expansion board board adds a physical Atari ST compatible MIDI port to the MIST board.
 
-![http://mist-board.googlecode.com/svn/wiki/midi_addon.jpg](http://mist-board.googlecode.com/svn/wiki/midi_addon.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon.jpg)
 
 The MIDI expansion board connected to a series V1.2 MIST board.
 
 # Schematic #
 
-The board implements a simple MIDI compliant current loop. The MIST runs at 3.3V unlike the orifinal Atari ST which ran on 5V. The values of resistors [R1](https://code.google.com/p/mist-board/source/detail?r=1), [R2](https://code.google.com/p/mist-board/source/detail?r=2), [R5](https://code.google.com/p/mist-board/source/detail?r=5) and [R6](https://code.google.com/p/mist-board/source/detail?r=6) reflect this as well as the fact that IC1 is a low voltagle variant.
+The board implements a simple MIDI compliant current loop. The MIST runs at 3.3V unlike the orifinal Atari ST which ran on 5V. The values of resistors R1, R2, R5 and R6 reflect this as well as the fact that IC1 is a low voltagle variant.
 
 The MIDI expansion board implements MIDI through exactly like the original Atari ST did on Pin 1 and 3 of the MIDI out connector.
 
 The board connects directly via SV2 to the FPGA expansion connector of the MIST board V1.2 or V1.3.
 
-![http://mist-board.googlecode.com/svn/wiki/midi_schematic.png](http://mist-board.googlecode.com/svn/wiki/midi_schematic.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_schematic.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board//midi_schematic.png)
 
-[Schematic(PDF)](http://mist-board.googlecode.com/svn/wiki/midi_schematic.pdf)
+[Schematic(PDF)](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_schematic.pdf)
 
 # Printed Circuit Board #
 
 The board fits exactly at the left side of a MIST V1.2 or V1.3 (the first series board) board. Previous development boards may also be connected but need some extra wires.
 
-![http://mist-board.googlecode.com/svn/wiki/midi_pcb.png](http://mist-board.googlecode.com/svn/wiki/midi_pcb.png)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_pcb.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_pcb.png)
 
-[Board(PDF)](http://mist-board.googlecode.com/svn/wiki/midi_pcb.pdf)
+[Board(PDF)](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_pcb.pdf)
 
 The resulting board looks like this:
 
-![http://mist-board.googlecode.com/svn/wiki/midi_addon_series.jpg](http://mist-board.googlecode.com/svn/wiki/midi_addon_series.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon_series.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon_series.jpg)
 
 # Case mounting #
 
@@ -36,7 +36,7 @@ Mounting the MIDI expansion board in the case your MIST came in requires some mi
 
 Then you need to drill two big holes in the left side of the top case so the MIDI plugs fit nicely and deep enough into the case to make secure contact.
 
-![http://mist-board.googlecode.com/svn/wiki/midi_addon_in_case.jpg](http://mist-board.googlecode.com/svn/wiki/midi_addon_in_case.jpg)
+![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon_in_case.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/midi_addon_in_case.jpg)
 
 The resulting setup is very small yet robust.
 
@@ -44,17 +44,17 @@ The resulting setup is very small yet robust.
 
 MIDI was designed when 5V was the voltage being used in computers. Today it's 3.3V and less what most computers use internally. MIDI implementations struggle with this.
 
-If we have a look at the schematic on this page you'll see the resistors [R1](https://code.google.com/p/mist-board/source/detail?r=1) and [R5](https://code.google.com/p/mist-board/source/detail?r=5) each being 56 ohms and both limiting the current that flows over pins 1 and 3 on connector X1 (MIDI OUT). That's where the board drives external gear.
+If we have a look at the schematic on this page you'll see the resistors R1 and R5 each being 56 ohms and both limiting the current that flows over pins 1 and 3 on connector X1 (MIDI OUT). That's where the board drives external gear.
 
-The Atari ST was a 5V device and according to http://dev-docs.atariforge.org/files/520ST_Schematic.pdf used 220 Ohms in the same place ([R77](https://code.google.com/p/mist-board/source/detail?r=77) and [R80](https://code.google.com/p/mist-board/source/detail?r=80)).
+The Atari ST was a 5V device and according to http://dev-docs.atariforge.org/files/520ST_Schematic.pdf used 220 Ohms in the same place (R77 and R80).
 
-On the receiving side there's always a 220 ohms resistor ([R3](https://code.google.com/p/mist-board/source/detail?r=3) on the MIST and [R76](https://code.google.com/p/mist-board/source/detail?r=76) in the Atari ST)
+On the receiving side there's always a 220 ohms resistor (R3 on the MIST and R76 in the Atari ST)
 
 This limits the current to 5V/3\*220ohms = 7.5mA in short circuit or 5mA if the opto couplers LED on the receiver side drops 1.7V as (5V-1.7V)/3\*220ohms = 5mA. This is what the MIDI standard assumes.
 
 A diode with a voltage drop of 1.7V is driven by the MIST with (3.3V-1.7V)/(2\*56 + 220) = 4.8mA. This is a difference of 0.2mA and is actually pretty close and should work. But what if your device has a LED with e.g. 2V voltage drop? Then you have 4.5mA with the 5V circuit and 3.9mA on the 3.3V cicruit. The difference is now 0.6mA. So the influence of the voltage drop of receiver LED becomes bigger in the 3.3V circuit.
 
-It is possible to lower the values of [R1](https://code.google.com/p/mist-board/source/detail?r=1) and [R5](https://code.google.com/p/mist-board/source/detail?r=5) on a MiSTs MIDI add-on board. It's possible to add 100ohms on top of [R1](https://code.google.com/p/mist-board/source/detail?r=1) and [R3](https://code.google.com/p/mist-board/source/detail?r=3). This will effectively lower both resistors to 35 ohms and increase the current to (3.3-1.7)/(2\*35 +220) = 5.5mA with a 1.7V LED or (3.3-2)/(2\*35+220)=4.5mA with a 2V LED.
+It is possible to lower the values of R1 and R5 on a MiSTs MIDI add-on board. It's possible to add 100ohms on top of R1 and R3. This will effectively lower both resistors to 35 ohms and increase the current to (3.3-1.7)/(2\*35 +220) = 5.5mA with a 1.7V LED or (3.3-2)/(2\*35+220)=4.5mA with a 2V LED.
 
 The additional current shouldn't hurt any device and may help those of your devices that have difficulties with the MIST. It also doesn't hurt the MiST. It can drive that current (a complete MiST draws about 300-400mA). But be aware that this exceed the MIDI specifications!
 

@@ -6,7 +6,7 @@ The cores are written in a combination of Verilog and VHDL. A synthesis tool is 
 
 # Compiling #
 
-The core source code is available from the [MIST svn repository](http://code.google.com/p/mist-board/source/checkout).
+The core source code is available from the [MIST svn repository](https://github.com/mist-devel/mist-board/tree/master/cores).
 
 To load the project simple open the project file (**.qpf, e.g. core/mist/mist.qpf) in quartus. On the left side under "Flow" select "Compilation". and double click "Compile Design". Depending in the speed of your computer this may take from some minutes up to an hour.**
 

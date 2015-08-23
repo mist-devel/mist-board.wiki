@@ -20,7 +20,7 @@ A video of a synthesizer connected to the MIDI addon board:
 
 # Redirected MIDI via USB #
 
-The MIST board has a USB device port (the Micro USB one also used the power the board) which implements a CDC ACM interface. Under windows this shows up as a COM port ([windows driver inf](http://code.google.com/p/mist-board/source/browse/trunk/bin/firmware/mist.inf)).  Under Linux or MacOS X similar device file entries are created under /dev without any special driver being required.
+The MIST board has a USB device port (the Micro USB one also used the power the board) which implements a CDC ACM interface. Under windows this shows up as a COM port ([windows driver inf](https://github.com/mist-devel/mist-binaries/blob/master/firmware/mist.inf)).  Under Linux or MacOS X similar device file entries are created under /dev without any special driver being required.
 
 This virtual COM port can be used for various purposes (e.g. debugging or redirecting printer or serial output). This can be selected using the "USB I/O" entry in the System submenu of the OSD. Select "midi" to redirect MIDI output to the CDC ACM interface.
 
