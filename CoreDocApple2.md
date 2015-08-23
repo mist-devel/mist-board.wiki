@@ -5,7 +5,7 @@ This page has operating instructions for the Apple II+ core.
 
 # Links #
   * [Winfried's blog about the apple2 core for the MIST](http://ws0.org/tag/apple2/)
-  * [Core binaries](http://code.google.com/p/mist-board/source/browse/trunk/bin/cores/appleii%2b)
+  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleii%2B)
   * [Source code repository](https://github.com/wsoltys/mist-cores/tree/master/apple2fpga)
   * [Homepage of the Apple2FPGA project](http://www1.cs.columbia.edu/~sedwards/apple2fpga/)
 
@@ -46,7 +46,7 @@ Here is a comparison of the four video choices. Color monitor shows either Apple
 
 This image uses scanlines, the result is a little brighter if scanlines are switched off.
 
-<img src='http://mist-board.googlecode.com/svn/wiki/img_docs/apple2_monitors.jpg' title='screen mode comparison' width='640px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/wiki/img_docs/apple2_monitors.jpg' title='screen mode comparison' width='640px' />
 
 
 ## Notes ##

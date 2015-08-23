@@ -9,9 +9,9 @@ This is a deployment of FPGAmstrad into MiST-board.
 # Installation #
 
 You need :
-  * MiST-board platform, with firmware updated [>= firmware\_150315\_r841.upg](https://code.google.com/p/mist-board/source/browse/trunk/bin/firmware/)
-  * [amstrad core rbf file](http://code.google.com/p/mist-board/source/browse/#svn/trunk/bin/cores/amstrad)
-  * [amstrad ROMs and a dsk](http://code.google.com/p/mist-board/source/browse/#svn/trunk/bin/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM) (OS6128.ROM, BASIC1-1.e00, AMSDOS.e07, AST-Equinox.dsk)
+  * MiST-board platform, with firmware updated [>= firmware\_150315\_r841.upg](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
+  * [amstrad core rbf file](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
+  * [amstrad ROMs and a dsk](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM) (OS6128.ROM, BASIC1-1.e00, AMSDOS.e07, AST-Equinox.dsk)
 
 
 
@@ -28,7 +28,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 # Compatibility #
 
-Please take a look at [MiST-board RomManagement](http://code.google.com/p/mist-board/wiki/RomManagement) project : about 2000 games were tested ok !
+Please take a look at [MiST-board RomManagement](RomManagement) project : about 2000 games were tested ok !
 
 Known running [games](http://www.cpc-power.com) : Asphalt, **Bruce Lee**, **Buggy Boy**, Dan Dare 1 & 2, Exolon, **Donkey Kong**, **Fruity Frank**, **Hold-up**, Impossible Mission, **Macadam Bumper**, **Prince of Percia**, RAID (?), Rick Dangerous 1 & 2, **Sapiens**, Spin Dizzy, **Super Ski**, **Trail Blazer**, Wizard's Lair, 1942 1943, Classic Axiens, Classic Invaders,  Ghost'n'Goblins, Ghould'n'Ghosts, **Tempest**, Xevious, Salamander, Arkanoid, **Arkanoid Revenge of Doh**, **ChaseHQ**, **Bomb Jack**, Bomb Jack 2, 3D grand prix, Hyper bowl, Sorcery, Spherica, A view to a kill, Shinobi, Rygar, Realm, Bully's Sporting Darts, animated strip poker, Dizzy 7, Barbarian MH, Barbarian PA, Barbarian 2, **the sacred armor of Antiriad**, **Ikari warrior** (commando like), Bubble Ghost, Lode Runner, The Empire strikes back, Star wars, Gryzor (from romnation), **Boulder Dash**, Mange-Cailloux, Tetris 95, Maze Mania (Pacman variant), Locomotion, Express, **Light Force** (from RomManagement), Superkid In Space (from RomManagement), **Crazy Snake** (from RomManagement), **Prohibition** (from RomManagement).
 
