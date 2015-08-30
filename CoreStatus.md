@@ -16,7 +16,8 @@
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
-| MSX        | [documentation](CoreDocMSX) | [binaries](http://retroramblings.net/?page_id=935) | [OneChipMSX](http://www.caro.su/msx/ocm_de1.htm) |
+| MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
+| Sinclair QL| tba | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
 | ZX Spectrum| [documentation](CoreDocSpectrum) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
 | ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
 
