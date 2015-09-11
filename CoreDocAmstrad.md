@@ -21,7 +21,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 # Known issues #
 
-Since r004, sdcard have to be defrag in order to insert dsk correctly.
+Since r004, sdcard has to be defrag in order to insert dsk correctly.
 
 # Controls #
 
