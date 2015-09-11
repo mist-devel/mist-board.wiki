@@ -23,6 +23,8 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 Since r004, sdcard has to be defrag in order to insert dsk correctly.
 
+You can try experimental amstrad_150729_r003.10.crc16.firmware.upg (sdcard read/write robustness, using CRC16)
+
 # Controls #
 
   * _F1_ _F2_ _F3_ at the top are mapped correctly.
