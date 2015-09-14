@@ -11,7 +11,8 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-| 20-Aug-2015 | A [Sinclair QL core](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) has been developed |
+| 9-Sep-2015 | Another 8 bit classic, the Nintendo [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy), has been implemented |
+| 20-Aug-2015 | A [Sinclair QL core](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) has been released |
 | 16-Jul-2015 | [The C64 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) now includes a c1541 floppy and .dsk images |
 | 23-Jun-2015 | Minimig AGA core has reached version 1.0! Find it at [Rok's website](http://somuch.guru/minimig/minimig-mist/)    |
 | 14-Apr-2015 | MikeJ's [Bally Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) core ported   |
