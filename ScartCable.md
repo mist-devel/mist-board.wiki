@@ -11,8 +11,10 @@ the TV to correctly pick up the signal. The video signal must be a
 SVART TV (15khz) is typically enabled by the following line in the MIST.INI (see the [INI file documentation](DocIni)):
 
 ```
-scandoubler_disable=0
+scandoubler_disable=1
 ```
+
+The scandoubler is the component inside the Core that converts the standard TV signal the original machines generated into a VGA compliant signal. Disabling this component makes cores supporting this to output a signal similar to the one delivered by the original machine.
 
 ## Supported cores ##
 
