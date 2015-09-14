@@ -28,6 +28,8 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade cores. All other cores will ignore the setting.
 
+For more details see ScartCable.
+
 ## mouse\_boot\_mode ##
 
 Set to 1 to revert back to an old mouse handler which may solve compatibility issues with some mice (the default handler is much more compatible with keyboard/mouse wireless devices, though).

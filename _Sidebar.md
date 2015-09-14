@@ -44,6 +44,7 @@
     * [MIDI add-on board](MidiAddon)
     * [USB real-time clock](UsbRtc)
     * [Adding a power DC jack](PwrDcJack)
+    * [SCART TV cable](ScartCable)
   * **For Core Developers**
     * [Bounty program](BountyProgram)
     * [Developing for MiST](HowToDevelopForTheMist)
