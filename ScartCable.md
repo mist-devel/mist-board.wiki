@@ -37,6 +37,8 @@ Please refer to the core documentation for details (see the links on the right).
 
 ## The cable ##
 
+Matching cables can be bought e.g. [here](http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART).
+
 SCART TVs expect at least five signals: The three analogue colour
 signals, a composite sync signal and a signal telling the TV to switch
 into RGB mode. The colour signals are directly taken from the VGA
@@ -77,6 +79,7 @@ Fortunately these cables **can be fixed**. SCART connectors can usually easily b
 
 # Links #
 
+- http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART
 - http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html
 - https://en.wikipedia.org/wiki/SCART
 - https://en.wikipedia.org/wiki/VGA_connector
