@@ -2,13 +2,13 @@
 
 The MIST can be connected to a SCART TV via a VGA to SCART cable. This must
 be supported by the running core and the core must generate a TV compliant 
-RGB signal with the appropriate composite sync signal in order to enable
+RGB signal with the appropriate composite sync signal in order to allow
 the TV to correctly pick up the signal. The video signal must be a 
 15kHz/50Hz PAL signal.
 
 ## Core support ##
 
-SVART TV (15khz) is typically enabled by the following line in the MIST.INI (see the [INI file documentation](DocIni)):
+The generation of a SCART TV (15khz) compliant signal is typically enabled by the following line in the MIST.INI (see the [INI file documentation](DocIni)):
 
 ```
 scandoubler_disable=1
@@ -33,31 +33,34 @@ an OSD option (so you need to connect a VGA screen first to be able to use
 the OSD and change mode). Or simply by using a certain core version as the
 Atari XL and Atari 5200 cores do.
 
-Please refer to the core documentation fo details.
+Please refer to the core documentation for details (see the links on the right).
 
 ## The cable ##
 
-SCART TVs expect at least five signals: The three analog color
+SCART TVs expect at least five signals: The three analogue colour
 signals, a composite sync signal and a signal telling the TV to switch
-into RGB mode. The color signals are directly taken from the VGA
+into RGB mode. The colour signals are directly taken from the VGA
 connector and have a similar function as in VGA mode. The composite
 sync signal (a combination of the H- and VSYNC signals) required by
 SCART TVs has to be delivered via the VGA connectors HSYNC pin and the
 RGB switch signal (permanent high) is being taken from the VGA
 connectors VSYNC signal.
 
+The cable being used for this on the MIST is the same one that was
+used on the original Minimig. Any "Minimig SCART" cable will thus work.
+
 ### Audio ###
 
-The MIST provides analog audio signals on the 3.5mm audio plug. These signals
+The MIST provides analogue audio signals on the 3.5mm audio plug. These signals
 can optionally also be connected to the SCART connector on a TV.
 
 ### Ground connections ###
 
 There are various ground connections on the VGA as well as the SCART
-connector. Some of them are usually being used to shield the color
+connector. Some of them are usually being used to shield the colour
 signals as well as he audio signals. At least the connection between
 VGA pin 10 and SCART pin 18 is required. But it is recommended to
-connect the shield connections as well to protect the analog signals
+connect the shield connections as well to protect the analogue signals
 from noise.
 
 ### Diagram ###
@@ -66,3 +69,14 @@ from noise.
 
 [PDF](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.pdf)
 
+## Converting similar cables ##
+
+Various similar SCART-to-VGA cables can be found on auction and shopping sites using the "SCART VGA cable" search phrase. Most of these cables are configured to allow to connect equipment like DVD players with SCART output to devices with VGA input (e.g. projectors). These cables are **not compatible** with the MIST SCAR T use case since SCART uses separate pins for input and output and a SCART-to-VGA cable differs in direction from a VGA-to-SCART cable. Also the usage of the composite sync and RGB detect signals differ.
+
+Fortunately these cables **can be fixed**. SCART connectors can usually easily be opened. The pins inside the SCART connector can then carefully be extracted using a pair of telephone pliers and then be reinserted to form the required cable. Unfortunately there are usually no audio connections prepared in these cables.
+
+# Links #
+
+- http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html
+- https://en.wikipedia.org/wiki/SCART
+- https://en.wikipedia.org/wiki/VGA_connector
