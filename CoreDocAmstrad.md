@@ -25,6 +25,8 @@ Since r004, sdcard has to be defrag in order to insert dsk correctly.
 
 You can try experimental amstrad_150729_r003.10.crc16.firmware.upg (sdcard read/write robustness, using CRC16)
 
+A cup of coffee can cut wireless keyboard transfert, like locking a key pressed down, slowing reactivity... in this case do use a wired keyboard
+
 # Controls #
 
   * _F1_ _F2_ _F3_ at the top are mapped correctly.
