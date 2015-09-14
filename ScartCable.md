@@ -8,7 +8,7 @@ the TV to correctly pick up the signal. The video signal must be a
 
 ## Core support ##
 
-SVART TV (15khz) is typically enabled by the following line in the MIST.INI (see the [INI file documentation](DocIni) file:
+SVART TV (15khz) is typically enabled by the following line in the MIST.INI (see the [INI file documentation](DocIni):
 
 ```
 scandoubler_disable=0
