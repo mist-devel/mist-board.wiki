@@ -30,6 +30,7 @@
 | Bally Astrocade | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](http://fpgaarcade.com/?q=node/20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
 | Colecovision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
+| Game boy | TBA | TBA | MiST Original |
 | Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/) |
 | PC Engine  | [documentation](CoreDocPCE) | [binaries](http://retroramblings.net/?page_id=965) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
