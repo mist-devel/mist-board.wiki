@@ -17,7 +17,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | AtariXL       | [Link](http://www.scrameta.net/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |               |          |                              |             |
 | **Acorn Archimedes** |          |                              |             |
-| Amber core    | [Link](http://opencores.org/project,amber) |  yes                         | <font color='orange'>Porting in progress</font> |
+| Amber core    | [Link](http://opencores.org/project,amber) |  yes                         | <font color='green'>Has been ported to the MIST</font> |
 |               |          |                              |             |
 | **Amstrad CPC** |          |                              |             |
 | CPC2013       | [Link](http://ralferoo.blogspot.de/) | no                           |             |
@@ -32,7 +32,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | Plus Too      | [Link](http://www.bigmessowires.com/category/plustoo/) | yes                          | discontinued |
 |               |          |                              |             |
 | **BBC Micro** |          |                              |             |
-| BBC Micro on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/) | yes                          |             |
+| BBC Micro on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/) | yes                          | <font color='green'>Has been ported to MIST</font> |
 |               |          |                              |             |
 | **Commodore 64** |          |                              |             |
 | Syntiac's FPGA-64 | [Link](http://www.syntiac.com/fpga64.html) | yes/non-commercial           | <font color='green'>Has been ported to the MIST</font>  |
@@ -91,7 +91,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | Danstrother's FPGA NES | [Link](http://danstrother.com/fpga-nes/) | no                           |             |
 |              |          |                              |             |
 | **Nintendo Gameboy** |          |                              |             |
-| PACEDEV Gameboy | [Link](https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/gameboy) | yes                          | has been ported but lacks fundamental features like sprites |
+| PACEDEV Gameboy | [Link](https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/gameboy) | yes                          | <font color='green'>Partly reused for the MIST</font> |
 | Gameboy on DE1 | [Link](https://code.google.com/p/gbfpga/) | yes                          |             |
 | FPGABoy      | [Link](http://fpgb.org/) | no                           |             |
 |              |          |                              |             |
@@ -105,7 +105,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | SMS on FPGA  | [Link](http://fpga-hacks.blogspot.de/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Super Nintendo Entertainment System** |          |                              |             |
-| SNES on FPGA |  [Link](http://pgate1.at-ninja.jp/SNES_on_FPGA) | no                           | Doesn't want to publish code |
+| SNES on FPGA |  [Link](http://pgate1.at-ninja.jp/SNES_on_FPGA) | no                           |  |
 | SNES on an FPGA |  [Link](http://ece545.com/S15/reports/F10_SNES.pdf) | no                           | Unfinished student project |
 
 # Other stuff #
