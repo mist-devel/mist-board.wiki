@@ -9,7 +9,7 @@ This is a deployment of FPGAmstrad into MiST-board.
 # Installation #
 
 You need :
-  * MiST-board platform, with firmware updated [>= firmware\_150315\_r841.upg](http://github.com/mist-devel/mist-binaries/tree/master/firmware)
+  * MiST-board platform, with [firmware updated](http://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware) >= firmware\_150315\_r841.upg
   * [amstrad core rbf file](http://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
   * [amstrad OS6128_BASIC1-1_AMSDOS_MAXAM.zip minimum ROM/dsk pack](http://github.com/mist-devel/mist-binaries/blob/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM.zip)
 
