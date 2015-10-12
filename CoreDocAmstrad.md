@@ -13,7 +13,7 @@ You need :
   * [amstrad core rbf file](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
   * [amstrad OS6128_BASIC1-1_AMSDOS_MAXAM.zip minimum ROM/dsk pack](https://github.com/mist-devel/mist-binaries/blob/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM.zip)
 
-**Important note :** only dsk files can be selected from folders. All other files (core.rbf/OS6128.eZZ/BASIC1-1.e00/AMSDOS.e07) has to be accessible in root of sdcard.
+**Important note :** only dsk files can be selected from folders. All other files (core.rbf/OS6128.eZZ/BASIC1-1.e00/AMSDOS.e07) has to be accessible in **root of sdcard**.
 
 Using the OSD menu (F12), do select a dsk.
 You can enter **cat** instruction to list dsk content. Executables are files in **.bas** or **.bin**.
