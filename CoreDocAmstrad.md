@@ -11,7 +11,7 @@ This is a deployment of FPGAmstrad into MiST-board.
 You need :
   * MiST-board platform, with firmware updated [>= firmware\_150315\_r841.upg](https://github.com/mist-devel/mist-binaries/tree/master/firmware)
   * [amstrad core rbf file](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
-  * [amstrad ROMs and a dsk](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM) (OS6128.eZZ, BASIC1-1.e00, AMSDOS.e07, AST-Equinox.dsk)
+  * [amstrad ROMs and a dsk](https://github.com/mist-devel/mist-binaries/blob/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM.zip) (does contain OS6128.eZZ, BASIC1-1.e00, AMSDOS.e07, AST-Equinox.dsk files to put at root of sdcard with previous core.rbf file...)
 
 
 
