@@ -29,7 +29,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | AppleFPGA     | [Link](http://www.applefritter.com/node/19543) | yes                          | has more memory and mass storage |
 |               |          |                              |             |
 | **Apple Macintosh** |          |                              |             |
-| Plus Too      | [Link](http://www.bigmessowires.com/category/plustoo/) | yes                          | discontinued |
+| Plus Too      | [Link](http://www.bigmessowires.com/category/plustoo/) | yes                          | <font color='green'>Has been ported to MIST</font> |
 |               |          |                              |             |
 | **BBC Micro** |          |                              |             |
 | BBC Micro on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/) | yes                          | <font color='green'>Has been ported to MIST</font> |
