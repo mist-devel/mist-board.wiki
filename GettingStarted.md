@@ -30,7 +30,8 @@ First you have to prepare the SD card. Place the following files in the root dir
 
   * [The early Atari ST FPGA core (core.rbf) for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or
   * [The Atari ST FPGA core for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_150708_r1202.rbf)
-  * [A (Emu-)TOS rom image (tos.img)](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/tos.img)
+  * ~~[A (Emu-)TOS rom image (tos.img)](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/tos.img)~~
+  * A TOS image, preferably TOS 2.06 e.g. from [here](http://www.atariworld.org/tos-rom/). You need to rename it to `tos.img`
   * [A default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st)
 
 ## The pre-installed firmware version ##
@@ -50,7 +51,7 @@ It doesn't cause any harm if you confuse the core versions. They'll just not boo
 
 The Atari [system.fnt](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt) can optionally be placed on the SD card and will then be used for initial boot messages (otherwise the same font as for the OSD is being used).
 
-You may also replace the EmuTOS image with a real TOS image. Any language of version TOS 1.00, TOS 1.02, TOS 1.04 or TOS 2.06 should work. Please be aware that copyright still applies to these.
+You may also replace the EmuTOS image with a real TOS image. Any language of version [TOS 1.00, TOS 1.02, TOS 1.04 or TOS 2.06](http://www.atariworld.org/tos-rom/) should also work. Please be aware that copyright still applies to these.
 
 Booting may be very slow with no floppy disk enabled/inserted. This you should put https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st also onto the SD card. TOS will automatically pick this up and boot times will be much faster.
 
