@@ -106,13 +106,13 @@ does the same (thanks Chris, for the hint).
 
 This creates a file named hd64m.hd which is exactly 64MBytes big resulting in a harddisk similar to the Megafile 60.
 
-Copy this file to the same SD card as the AHDI floppy disk image.
+Copy this file to the same SD card as the AHDI floppy disk image. The harddisk file has to be located at the root of the SD card (don't put it in a subfolder otherwise the system won't be able to find it).
 
 ## Setting up the MIST ##
 
-The following descriptions assumes that AHDI is to be used as the harddisk driver.
+The following descriptions assumes that AHDI is to be used as the harddisk driver. 
 
-Insert the SD card and power up your MIST board. Open the OSD (hit F12) and select the AHDI floppy disk image for floppy drive A:. Go to the storage submenu and select the hd64m.hd as the harddisk.
+Insert the SD card and power up your MIST board. Open the OSD (hit F12) and select the AHDI floppy disk image for floppy drive A:. Go to the storage submenu and select in the ACSI0 or ACSI1 field the hd64m.hd as the harddisk.
 
 You are now done doing the MIST specific stuff. In the next steps will format and partition the harddisk as if it was a real harddisk on a real ST.
 
@@ -120,9 +120,12 @@ You are now done doing the MIST specific stuff. In the next steps will format an
 
 Inside the Atari desktop open the floppy A:, go to the HDX folder and start HDX: Select Disk/Format from the menu and just click yourself right through the dialogs until your harddisk is being formatted. This will take some time.
 
-This will also automatically partition your harddisk with four partitionas of 16MB each. You might select Disk/Partition from the menu to change this.
+This will also automatically partition your harddisk with four partitions of 16MB each. You might select Disk/Partition from the menu to change this, and in this case, you have to do it after the harddisk formatting (you mustn't format it again after the partitioning).
 
 Quit HDX, the Atari will now reset. If the AHDI floppy disk image has the AHDI driver in the auto folder it will automatically detect the harddisk and you'll get a C: icon in the desktop for the first partition. You can create icons for drives D: to F: also if you want to.
+
+_Note: you can also prepare your harddrive from within the Hatari emulator, the formatting will be faster._
+
 
 ## Make the harddisk bootable ##
 
@@ -142,7 +145,7 @@ A ready to run hard disk image can be found at https://raw.githubusercontent.com
 
 Firmware\_141121\_r512.upg introduced a new feature called "direct SD" for ACSI0 in the Storage submenu. With this option enabled TOS is granted direct access to the first partition of the SD card avoiding the need to use hardisk images.
 
-This features can be quite difficult to use since the first partition on the card has tp be formatted in a way that the MIST board itself understands to be able to load the core and the tos image from it. Furthermore the embedded ST must be able to use it and finally a PC may also need to access it to be able to exchange data with the MIST/ST. The following instructions assume you are using Uwe Seimets HDDriver. AHDI is not suited for this, other harddisk drivers may be. More information regarding this can be found in the [Atari HD File System Reference Guide](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/Atari_HD_File_Sytem_Reference_Guide.pdf).
+This features can be quite difficult to use since the first partition on the card has to be formatted in a way that the MIST board itself understands to be able to load the core and the tos image from it. Furthermore the embedded ST must be able to use it and finally a PC may also need to access it to be able to exchange data with the MIST/ST. The following instructions assume you are using Uwe Seimets HDDriver. AHDI is not suited for this, other harddisk drivers may be. More information regarding this can be found in the [Atari HD File System Reference Guide](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/Atari_HD_File_Sytem_Reference_Guide.pdf).
 
 The most useful setup i've found so far is this:
 
