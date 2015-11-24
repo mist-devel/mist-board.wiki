@@ -11,7 +11,7 @@ Mandatory:
   * The MIST board
   * A USB keyboard
   * A micro USB phone charger for power supply (a micro USB cable connected to a USB hub or PC also works)
-  * An SD card (1GB recommended)
+  * An SD card (1GB recommended) Note SDHC is NOT supported.
   * A VGA screen
 
 Optional:
