@@ -11,6 +11,7 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|20-Nov-2015 | The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has reached a first usable state |
 |27-Oct-2015 | Another 68k classic: The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has been ported and is now being brought into a usable state |
 | 9-Oct-2015 | The [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) has been ported |
 | 10-Sep-2015 | Minimig AGA version 1.1 has been released at [Rok's website](http://somuch.guru/minimig/minimig-mist/) |
@@ -20,7 +21,9 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg' width='425' height=344 /></a>
+# Featured Video #
+
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
 
 # Featured Wiki Pages #
 
