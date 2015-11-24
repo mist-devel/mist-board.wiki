@@ -2,11 +2,11 @@
 
 This page will tell you how to do the initial setup of your MiST FPGA board. It explains how to setup a SD card to boot into an Atari ST or Amiga setup for the first time. Afterwards you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
 
-# A video tutorial #
-
-Tired of reading lengthy instructions? Just click the image below!
+# Video tutorials #
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
+
+<a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a>
 
 # What you need #
 
