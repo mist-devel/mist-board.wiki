@@ -6,7 +6,7 @@ The MIST board was designed to implement classic 16 bit computers like the Amiga
 
 The MIST board is not about emulation. It's about the [re-implementation of the original hardware itself in so-called FPGAs](WhatIsThis).
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
+<a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a><a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
 
 ### Latest news ###
 
