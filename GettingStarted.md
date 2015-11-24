@@ -4,9 +4,7 @@ This page will tell you how to do the initial setup of your MiST FPGA board. It 
 
 # Video tutorials #
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
-
-<a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a>
+<a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a> <a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
 
 # What you need #
 
