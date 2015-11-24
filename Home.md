@@ -20,7 +20,7 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=RmK2udIhhS4' target='_blank'><img src='http://img.youtube.com/vi/RmK2udIhhS4/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg' width='425' height=344 /></a>
 
 # Featured Wiki Pages #
 
