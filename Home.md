@@ -6,6 +6,7 @@ The MIST board was designed to implement classic 16 bit computers like the Amiga
 
 The MIST board is not about emulation. It's about the [re-implementation of the original hardware itself in so-called FPGAs](WhatIsThis).
 
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
 
 ### Latest news ###
 
@@ -21,9 +22,6 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
-# Featured Video #
-
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
 
 # Featured Wiki Pages #
 
