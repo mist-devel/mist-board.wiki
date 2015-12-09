@@ -4,7 +4,7 @@ Welcome to Amstrad core for MiST-board.
 
 This is a deployment of FPGAmstrad into MiST-board.
 
-[Core Developer's Notes](http://github.com/renaudhelias/CoreAmstrad/wiki/CoreDocAmstradNotes)
+[Core Developer's Notes](http://github.com/renaudhelias/CoreAmstrad/wiki/Core-Developer's-Notes)
 
 # Installation #
 
