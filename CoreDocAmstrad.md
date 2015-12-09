@@ -13,13 +13,19 @@ You need :
   * [amstrad core rbf file](http://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
   * [amstrad OS6128_BASIC1-1_AMSDOS_MAXAM.zip minimum ROM/dsk pack](http://github.com/mist-devel/mist-binaries/blob/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM.zip)
 
-**Important note :** only .dsk files can be selected from folders. All other type of files (core.rbf/OS6128.eZZ/BASIC1-1.e00/AMSDOS.e07) has to be put in the **root of sdcard**.
+**Important note :** only .dsk files can be selected from folders. All other type of files (core.rbf/OS6128.eZZ/BASIC1-1.e00/AMSDOS.e07) must be in **root of sdcard**.
 
 Using the OSD menu (F12), do select a dsk.
 You can enter **cat** instruction to list dsk content. Executables are files in **.bas** or **.bin**.
 You can then enter **run"file.bas** to run the choosen executable.
 
 # Known issues #
+
+Minimum to boot Amstrad is having an empty FAT32 formated sdcard without any folder, and add just this four files on it : 
+* core.rbf
+* OS6128.eZZ
+* BASIC1-1.e00
+* AMSDOS.e07
 
 Since r004, sdcard has to be **defrag** in order to insert dsk correctly.
 
