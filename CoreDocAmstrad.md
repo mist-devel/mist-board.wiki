@@ -21,7 +21,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 # Known issues #
 
-Minimum to boot Amstrad is having an empty FAT32 formated sdcard without any folder, and add just this four files on it : 
+Minimum to boot Amstrad is having an empty FAT32 formated sdcard without any folder, and just adding it four files : 
 * core.rbf
 * OS6128.eZZ
 * BASIC1-1.e00
