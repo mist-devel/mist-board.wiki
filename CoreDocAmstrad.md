@@ -40,9 +40,7 @@ A cup of coffee can cut wireless keyboard transfert, like locking a key pressed 
 
 # Compatibility #
 
-Please take a look at [MiST-board RomManagement](RomManagement) project : about 2000 games were tested ok !
-
-Take also a look at [Markus game base test result for r004.7.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1016 cool games pre-selected and tested ok !
+Take a look at [Markus game base test result for r004.7.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1016 cool games pre-selected and tested ok !
 
 Known running [games](http://www.cpc-power.com) : Asphalt, **Bruce Lee**, **Buggy Boy**, Dan Dare 1 & 2 & 3, Exolon, **Donkey Kong**, **Fruity Frank**, **Hold-up**, Impossible Mission, **Macadam Bumper**, **Prince of Percia**, RAID (?), Rick Dangerous 1 & 2, **Sapiens**, Spin Dizzy, **Super Ski**, **Trail Blazer**, Wizard's Lair, 1942 1943, Classic Axiens, Classic Invaders,  Ghost'n'Goblins, **Tempest**, Xevious, Salamander, Arkanoid, **Arkanoid Revenge of Doh**, **ChaseHQ**, **Bomb Jack**, Bomb Jack 2, 3D grand prix, Hyper bowl, Sorcery, Spherica, A view to a kill, Shinobi, Rygar, Realm, Bully's Sporting Darts, animated strip poker, Dizzy 7, Barbarian MH, Barbarian PA, Barbarian 2, **Ikari warrior** (commando like), Bubble Ghost, Lode Runner, The Empire strikes back, Star wars, Gryzor (from romnation), **Boulder Dash**, Mange-Cailloux, Tetris 95, Maze Mania (Pacman variant), Locomotion, Express, **Light Force** (from RomManagement), Superkid In Space (from RomManagement), **Crazy Snake** (from RomManagement), **Prohibition** (from RomManagement), **Turbo Tortoise**, **R-Typeee**, **Turrican**, Zolyx.
 
