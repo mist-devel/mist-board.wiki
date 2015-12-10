@@ -4,32 +4,31 @@ Welcome to Amstrad core for MiST-board.
 
 This is a deployment of FPGAmstrad into MiST-board.
 
-[Core Developer's Notes](http://github.com/renaudhelias/CoreAmstrad/wiki/Core-Developer's-Notes)
+[Core Developer's Manifest](http://www.cpcwiki.eu/index.php/FPGAmstrad)
 
 # Installation #
 
-You need :
-  * MiST-board platform, with [firmware updated](http://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware) >= firmware\_151118.upg
-  * [amstrad core rbf file](http://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
-  * [amstrad OS6128_BASIC1-1_AMSDOS_MAXAM.zip minimum ROM/dsk pack](http://github.com/mist-devel/mist-binaries/blob/master/cores/amstrad/OS6128_BASIC1-1_AMSDOS_MAXAM.zip)
+You just need an empty FAT32 SCARD containing files :
+  * [amstrad core.rbf file](http://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
+  * [amstrad ROMs](http://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad/ROMs)
 
-**Important note :** only .dsk files can be selected from folders. All other type of files (core.rbf/OS6128.eZZ/BASIC1-1.e00/AMSDOS.e07) must be in **root of sdcard**.
+At this step Amstrad is Ready.
+
+You can also add games :
+ * do create a folder and put .dsk files on it
+ * defrag SDCARD (for inserting dsk file correctly, you need to defrag your SDCARD)
 
 Using the OSD menu (F12), do select a dsk.
 You can enter **cat** instruction to list dsk content. Executables are files in **.bas** or **.bin**.
 You can then enter **run"file.bas** to run the choosen executable.
 
-# Known issues #
+# Purpose #
 
-Minimum to boot Amstrad is having an empty FAT32 formated sdcard without any folder, and just adding it four files : 
-* core.rbf
-* OS6128.eZZ
-* BASIC1-1.e00
-* AMSDOS.e07
-
-Since r004, sdcard has to be **defrag** in order to insert dsk correctly.
-
-A cup of coffee can cut wireless keyboard transfert, like locking a key pressed down, slowing reactivity... in this case do use a wired keyboard
+* 576KB RAM
+* 4Mo of ROM extension : files with extension from .e00 to .eFF
+* Two disk Drives : |a and |b
+* High quality Stereo Sound : for humans and dogs
+* High quality VRAM, with switches : by default LowerVRAM=10 and UpperVRAM=11
 
 # Controls #
 
@@ -38,7 +37,7 @@ A cup of coffee can cut wireless keyboard transfert, like locking a key pressed 
   * _shift+arrow_ does move the second cursor, and _insert_ does copy letters that are under the second cursor. Basically, _insert_ key is mapped to the Amstrad's original _copy_ key.
   * _Page up_ will reset the Amstrad (it's my mute key...)
 
-# Compatibility #
+# Games Compatibility #
 
 Take a look at [Markus game base test result for r004.7.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1016 cool games pre-selected and tested ok !
 
@@ -46,12 +45,15 @@ Known running [games](http://www.cpc-power.com) : Asphalt, **Bruce Lee**, **Bugg
 
 Known running games in another VRAM area : **XOR** (LowerVRAM 01), **Crazy Car** (LowerVRAM 00), Crazy Car II (welcome overscan : LowerVRAM 10, game : LowerVRAM 00), **P47** (LowerVRAM 01), Paper Boy (LowerVRAM 01), Action Fighter (LowerVRAM 01), Classiques Volume 1 & 2 (LowerVRAM 00).
 
+# Demos Compatibility #
+
 Known running demos from [CPCRulez demoscene](http://cpcrulez.fr/Scene_Demos/index.php) : -Circles, Crazy Demo, Genesis Demo, GPA Demo 1, IFE Demo, TMS Demo 2 (compacted one), **-Nibou**, Buck Demo Micro Escape Demo 7, Bugs party 2, CF Magic demo 2 (part3 <3), Crawling death demo, DSS intro v1.2, GPA Demo 2, JCP Mega Music, Majectic Demo, MCS demos (#2 <3), Murphy I the mega demo, Murphy II Death demo, Read Only Advert, Spaghetti Party 2, TBB Demo 3 (press a key after org), TBB last intro.
 
 Known running demos from CPCRulez demoscene in another VRAM area : **OFE Tome 1 Little One** (LowerVRAM 01), Cast premiere (LowerVRAM 00 upperVRAM 01), Dragoon (LowerVRAM 00), Sky demo 1 (LowerVRAM 00), Sky demo 2 (LowerVRAM 01).
 
-You can select VRAM area (LowerVRAM/upperVRAM) in OSD menu. Default one are 10 and 11.
+# Utils Compatibility #
 
+StarkOS, ROMDOS, Protext, Maxam, SymbOS
 
 ---
 
