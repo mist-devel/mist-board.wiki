@@ -26,7 +26,6 @@
       * [How the core works](HowTheMinimigCoreWorks)
       * [Mass Storage](MinimigMassStorage)
     * [Amstrad core](CoreDocAmstrad)
-      * [Developer Notes](CoreDocAmstradNotes)
     * [Apple II+ core](CoreDocApple2)
     * [Archimedes beta core](CoreDocArchimedes)
     * [Atari2600 core](CoreDocAtari2600)
