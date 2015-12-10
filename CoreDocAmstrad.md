@@ -4,7 +4,7 @@ Welcome to Amstrad core for MiST-board.
 
 This is a deployment of FPGAmstrad into MiST-board.
 
-[Core Developer's Manifest](http://www.cpcwiki.eu/index.php/FPGAmstrad)
+[Core Developer's Manifest](http://www.cpcwiki.eu/index.php/FPGAmstrad) (+ Source Code)
 
 # Installation #
 
