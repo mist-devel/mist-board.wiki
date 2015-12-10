@@ -49,7 +49,7 @@ Known running demos from [CPCRulez demoscene](http://cpcrulez.fr/Scene_Demos/ind
 
 # Utils Compatibility #
 
-Known running demos from [CPCWiki - THE Amstrad CPC encyclopedia](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS.
+Known running utils from [CPCWiki - THE Amstrad CPC encyclopedia](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS.
 
 ---
 
