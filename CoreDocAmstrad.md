@@ -45,11 +45,11 @@ Known running [games](http://www.cpc-power.com) : 1942 1943, 3D grand prix, A vi
 
 # Demos Compatibility #
 
-Known running demos from [CPCRulez demoscene](http://cpcrulez.fr/Scene_Demos/index.php) : -Circles, Crazy Demo, Genesis Demo, GPA Demo 1, IFE Demo, TMS Demo 2 (compacted one), **-Nibou**, Buck Demo Micro Escape Demo 7, Bugs party 2, CF Magic demo 2 (part3 <3), Crawling death demo, DSS intro v1.2, GPA Demo 2, JCP Mega Music, Majectic Demo, MCS demos (#2 <3), Murphy I the mega demo, Murphy II Death demo, Read Only Advert, Spaghetti Party 2, TBB Demo 3 (press a key after org), TBB last intro. **OFE Tome 1 Little One** (LowerVRAM 01), Cast premiere (LowerVRAM 00 upperVRAM 01), Dragoon (LowerVRAM 00), Sky demo 1 (LowerVRAM 00), Sky demo 2 (LowerVRAM 01), **OFE Tome 1 Little One** (LowerVRAM 01), Cast premiere (LowerVRAM 00 upperVRAM 01), Dragoon (LowerVRAM 00), Sky demo 1 (LowerVRAM 00), Sky demo 2 (LowerVRAM 01).
+Known running demos from [CPCRulez demoscene](http://cpcrulez.fr/Scene_Demos/index.php) : -Circles, -Nibou, Buck Demo Micro Escape Demo 7, Bugs party II, Cast premiere (LowerVRAM 00 upperVRAM 01), Cast premiere (LowerVRAM 00 upperVRAM 01), CF Magic demo II, Crawling death demo, Crazy Demo, Dragoon (LowerVRAM 00), Dragoon (LowerVRAM 00), DSS intro v1.2, Genesis Demo, GPA Demo I and II, IFE Demo, JCP Mega Music, Majectic Demo, MCS demos, Murphy I the mega demo, Murphy II Death demo, OFE Tome 1 Little One (LowerVRAM 01), Read Only Advert, Sky demo I (LowerVRAM 00), Sky demo II (LowerVRAM 01), Spaghetti Party II, TBB Demo III (press a key after org), TBB last intro. OFE Tome 1 Little One (LowerVRAM 01), TMS Demo II (compacted one).
 
 # Utils Compatibility #
 
-Maxam, Protext, ROMDOS, StarkOS, SymbOS.
+Known running demos from [CPCWiki - THE Amstrad CPC encyclopedia](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS.
 
 ---
 
