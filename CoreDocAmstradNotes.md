@@ -1,1 +1,0 @@
-Moved to [CoreDocAmstradNotes](https://github.com/renaudhelias/CoreAmstrad/wiki/CoreDocAmstradNotes)
