@@ -49,7 +49,7 @@ Known running [demos](http://cpcrulez.fr/Scene_Demos/index.php) : -Circles, -Nib
 
 # Utils Compatibility #
 
-Known running [utils](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS.
+Known running [utils](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS, ParaDOS.
 
 ---
 
