@@ -2,7 +2,7 @@ Up to now the cores have only be compiled under Linux. This page thus only descr
 
 # Prerequisites #
 
-The cores are written in a combination of Verilog and VHDL. A synthesis tool is required to compile this into a binary FPGA configguration (/sof/rbf). Since the FPGA on the MIST is a member of the Altera Cyclone III family, the Altera Quartus II suite is required. The free Web Edition is sufficient. See e.g. http://www.altera.com/products/software/quartus-ii/web-edition/qts-we-index.html
+The cores are written in a combination of Verilog and VHDL. A synthesis tool is required to compile this into a binary FPGA configguration (/sof/rbf). Since the FPGA on the MIST is a member of the Altera Cyclone III family, the Altera Quartus II suite is required. The free Web Edition is sufficient. See e.g. http://dl.altera.com/13.1/?edition=web (the latest version supporting Cyclone III is 13.1)
 
 # Compiling #
 
