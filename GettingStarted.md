@@ -24,7 +24,7 @@ Optional:
   * A classic Atari style joystick or USB joystick or gamepad
   * A set of PC speakers
 
-For potential compatibility issues see the [peripherals wiki page](Peripherals.md).
+For potential compatibility issues see the [peripherals wiki page](https://github.com/mist-devel/mist-board/wiki/Peripherals).
 
 # Preparations #
 
