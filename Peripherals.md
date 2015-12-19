@@ -29,17 +29,13 @@ A USB keyboard to be used with the MIST needs to support the so-called "USB HID 
 
 # USB mice #
 
-USB mice to be used with the MIST also need to support the "USB HID Boot mode". Most simple mice tested so far work fine. Very few mice have been reported not to work. Also the mouse part in some wireless keyboard mouse combos doesn't work properly. If in doubt use a simple wheel mouse of a well-known brand.
-
-The symptoms of mice not working typically is a mouse cursor "jumping around" when moving the mouse. The reason for this behaviour is that the mouse did not properly switch into Boot mode and sends movement information in a format other than the one used in Boot mode.
+MIST supports standard USB mice. Most simple mice tested so far work fine. Very few mice have been reported not to work. Also the mouse part in some wireless keyboard mouse combos doesn't work properly. If in doubt use a simple wheel mouse of a well-known brand.
 
 Only one mouse is presented to the system. If more than one mouse is connected they all drive the system mouse. From the embedded systems view (Atari ST / Amiga) only one mouse is connected. E.g. it's currently not possible to play two player dual-mouse games like Lemmings for the Amiga this way.
 
 # Wireless USB keyboard/mouse combos #
 
-For unknwn reason small wireless USB keyboard mouse combo devices have a high probability to run into the boot mode problem. A device know to work well is the [Logitech K400](http://www.logitech.com/de-de/product/wireless-touch-keyboard-k400-business?crid=656). The touchpad of a [Rii mini wireless](http://www.riitek.com/en/product-detail-424.html) on the other hand does not work.
-
-It is currently unclear whether this is a bug in those devices or whether this is a bug in the MIST firmware.
+Most combo devices also work. A device know to work well is the [Logitech K400](http://www.logitech.com/de-de/product/wireless-touch-keyboard-k400-business?crid=656). The touchpad of a [Rii mini wireless](http://www.riitek.com/en/product-detail-424.html) also works.
 
 These wireless combo devices are known to work:
 
