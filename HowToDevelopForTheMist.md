@@ -39,7 +39,7 @@ All issues regarding the target core happen on the the FPGA. Examples are:
   * Additional target features (e.g. new target chipsets like STE/AGA)
   * Speedups (Memory caches, fast ram interfaces, faster target CPU)
 
-And there are things that affect both componentes equally. Examples are:
+And there are things that affect both components equally. Examples are:
 
   * Floppy and harddisk emulation
   * FPGA configuation
