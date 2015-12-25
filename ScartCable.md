@@ -74,7 +74,7 @@ from noise.
 
 ## Converting similar cables ##
 
-Various similar SCART-to-VGA cables can be found on auction and shopping sites using the "SCART VGA cable" search phrase. Most of these cables are configured to allow to connect equipment like DVD players with SCART output to devices with VGA input (e.g. projectors). These cables are **not compatible** with the MIST SCAR T use case since SCART uses separate pins for input and output and a SCART-to-VGA cable differs in direction from a VGA-to-SCART cable. Also the usage of the composite sync and RGB detect signals differ.
+Various similar SCART-to-VGA cables can be found on auction and shopping sites using the "SCART VGA cable" search phrase. Most of these cables are configured to allow to connect equipment like DVD players with SCART output to devices with VGA input (e.g. projectors). These cables are **not compatible** with the MIST SCART use case since SCART uses separate pins for input and output and a SCART-to-VGA cable differs in direction from a VGA-to-SCART cable. Also the usage of the composite sync and RGB detect signals differ.
 
 Fortunately these cables **can be fixed**. SCART connectors can usually easily be opened. The pins inside the SCART connector can then carefully be extracted using a pair of telephone pliers and then be reinserted to form the required cable. Unfortunately there are usually no audio connections prepared in these cables.
 
