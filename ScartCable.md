@@ -37,7 +37,8 @@ Please refer to the core documentation for details (see the links on the right).
 
 ## The cable ##
 
-Matching cables can be bought e.g. [here](http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART).
+Matching cables can be bought e.g. from [Lotharek](http://lotharek.pl/product.php?pid=168) or from
+[AMedia Computer](http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART).
 
 SCART TVs expect at least five signals: The three analogue colour
 signals, a composite sync signal and a signal telling the TV to switch
