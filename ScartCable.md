@@ -80,7 +80,8 @@ Fortunately these cables **can be fixed**. SCART connectors can usually easily b
 
 # Links #
 
-- http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART
-- http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html
-- https://en.wikipedia.org/wiki/SCART
-- https://en.wikipedia.org/wiki/VGA_connector
+- [Compatible cables from Lotharek](http://lotharek.pl/product.php?pid=168)
+- [Compatible cables from AMedia](http://www.amedia-computer.com/mobile/visu_prod.php?ref=ACF_VGA2SCART)
+- [DIY instructions for the original Minimig SCART cable](http://home.kpn.nl/bderogee1980/projects)/minimig_scart_cable/minimig_scart_cable.html
+- [Wikipedia: SCART](https://en.wikipedia.org/wiki/SCART)
+- [Wikipedia: VGA Connector](https://en.wikipedia.org/wiki/VGA_connector)
