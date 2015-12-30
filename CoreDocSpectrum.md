@@ -29,7 +29,7 @@ Power on your MIST and boot into the well-known ZX Spectrum menu. Then press eit
 
 Press `F11` again or select the menu entry in the OSD again or press the fourth gamepad button again to open the ESXDOS menu at any time. You can now select various files (e.g. ZX spectrum tap files) directly from the SD card.
 
-With ESXDOS in place CSW uploads doesn't work anymore. Remove the `spectrum.rom` file again if you need CSW upload.
+With ESXDOS in place CSW uploads doesn't work anymore. Reboot the core with ESXDOS autoload not enabled if you need CSW upload.
 
 ## Converting CSW1 files ##
 
