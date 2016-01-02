@@ -70,8 +70,7 @@ Some people have problems to get the Linux version of SAM-BA to work. Instead Sa
 
 # Updating the IO controller via JTAG #
 
-Another way to flash the IO controller is via an ARM JTAG cable connected to the 20 pin JTAG header. You need an ARM JTAG cable and the apropriate software. The Makefile in the firmware source code comes with a flash target, so a simple
-`make flash` will use the ARM JTAG interface to flash the IO controller. No manual interaction is required besides connecting the JTAG cable.
+Another way to flash the IO controller is via an ARM JTAG cable connected to the 20 pin JTAG header. You need an ARM JTAG cable and the apropriate software. The Makefile in the firmware source code comes with a flash target, so a simple `make flash` will use the ARM JTAG interface to flash the IO controller. No manual interaction is required besides connecting the JTAG cable.
 
 This is primarily intended for developers or for bulk flashing several devices.
 
@@ -81,7 +80,29 @@ Two types of arm jtag adapters have so far been tested. The [Olimex arm-usb-tiny
 
 The arm-usb-tiny-h (in the grey db25 case) worked out of the box. The busblaster (the red pcb in the front) needed some tweaking as explained in the [dangerous prototypes forum](http://dangerousprototypes.com/forum/viewtopic.php?f=37&t=5598). Once successfully setup both devices perform equally well. The busblaster is a little cheaper but doesn't come with a case and without the 20 pin ribbon cable required to connect to the MIST.
 
-The command to flash the firmware from **firmware.bin** via busblaster under Linux is e.g.:
+## Installing openocd ##
+
+Under Linux the tool `openocd` can be used to flash the board. This is also used by the `Makefile` when using the target `make flash`. 
+
+Under Ubuntu or Debian this tool can be installed via the command:
+
+```
+sudo apt-get install openocd
+```
+
+The command to flash the firmware from file **firmware.bin** is:
+
+```
+openocd -f interface/olimex-arm-usb-tiny-h.cfg -f target/at91sam7sx.cfg --command "adapter_khz 10000; init; reset init;  flash protect 0 0 7 off; sleep 1; arm7_9 fast_memory_access enable; flash write_bank 0 firmware.bin 0x0; resume; shutdown"
+```
+
+If you encounter an error message like `Error: The specified debug interface was not found (ft2232)` it may be necessary to use a different version of the config script:
+
+```
+sudo cp /usr/share/openocd/scripts/interface/ftdi/olimex-arm-usb-tiny-h.cfg /usr/share/openocd/scripts/interface/
+```
+
+The command to flash the firmware from **firmware.bin** via busblaster under Linux is:
 
 ```
 openocd -f interface/busblaster.cfg -f target/at91sam7sx.cfg --command "adapter_khz 10000; init; reset init;  flash protect 0 0 7 off; sleep 1; arm7_9 fast_memory_access enable; flash write_bank 0 firmware.bin 0x0; resume; shutdown"
