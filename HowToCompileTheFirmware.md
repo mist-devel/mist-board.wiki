@@ -42,4 +42,4 @@ Three files are generated during compilation:
 
 During development it is most convenient to use a special flasher so the `make flash` target in the Makefile can be used.
 
-For more details on firmware installation read HowToInstallTheFirmware
+For more details on firmware installation read [the wiki page about firmware installation](https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware).
