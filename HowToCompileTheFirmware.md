@@ -13,9 +13,11 @@ Installation is described in [this blog posting](http://retroramblings.net/?p=31
 Building recent gcc versions requires some support libraries. The fastest method to obtain these is probably from the repositories of your Linux distro.
 
 Under Fedora and Redhat the following command should install the required libraries:
+
 `sudo yum install  gmp  gmp-devel  mpfr  mpfr-devel  libmpc  libmpc-devel`
 
 Under Debian and Ubuntu a slightly different command is required:
+
 `sudo apt-get install libgmp-dev  libmpfr-dev libmpc-dev`
 
 If that doesn't help you might want to have a look at the [gcc wiki](https://gcc.gnu.org/wiki/InstallingGCC).
