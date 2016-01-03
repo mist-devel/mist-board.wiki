@@ -34,8 +34,8 @@ As a rule of thumb: Working on IO features mainly happens on the IO controller. 
 All issues regarding the target core happen on the the FPGA. Examples are:
 
   * Fixing of target bugs (e.g. mis-implemented hardware preventing certain software from running)
-  * Video display
-  * Audio output
+  * [Video display](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-1-a-vga-controller)
+  * [Audio output](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-8-audio)
   * Additional target features (e.g. new target chipsets like STE/AGA)
   * Speedups (Memory caches, fast ram interfaces, faster target CPU)
 
