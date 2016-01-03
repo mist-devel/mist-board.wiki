@@ -10,11 +10,18 @@ The core source code is available from the [MIST source repository](https://gith
 
 To load the project simple open the project file (`.qpf`, e.g. `core/mist/mist.qpf`) in quartus. On the left side under "Flow" select "Compilation". and double click "Compile Design". Depending in the speed of your computer this may take from some minutes up to an hour.**
 
-# Installation #
+# Running the core #
 
 Two files are generated in the out directory during compilation:
 
-  * **mist.sof** is a "SRAM Object File". This can be uploaded to the FPGA using a Byte Blaster JTAG cable or similar
-  * **mist.rbf** is a raw binary file. This can be upoaded to the FPGA from SD card using the MISTs on-board IO controller
+  * `mist.sof` is a "SRAM Object File". This can be uploaded to the FPGA using a Byte Blaster JTAG cable or similar
+  * `mist.rbf` is a raw binary file. This can be upoaded to the FPGA from SD card using the MISTs on-board IO controller
 
-To allow for auto configuraton the raw binary file of the default core needs to be renamed to core.rbf and placed in the root directory of the SD card. The IO controller will find it at system initialization and upload it to the FPGA.
+## Running from SD card ##
+
+To allow for auto configuration the raw binary file of the default core needs to be renamed to `core.rbf` and placed in the root directory of the SD card. The IO controller will find it at system initialization and upload it to the FPGA. This workds exactly as if a normal user would run cores.
+
+## Running via USB Blaster cable ##
+
+The usage of a USB byte blaster cable is explained on a [separate page](https://github.com/mist-devel/mist-board/wiki/UsingAByteBlaster).
+
