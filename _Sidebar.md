@@ -45,7 +45,6 @@
     * [Adding a power DC jack](PwrDcJack)
     * [SCART TV cable](ScartCable)
   * **For Core Developers**
-    * [Bounty program](BountyProgram)
     * [Developing for MiST](HowToDevelopForTheMist)
     * [How to compile cores](HowToCompileTheCore)
     * [Porting cores](PortingCores)
