@@ -12,7 +12,7 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|25-Dez-2015 | The [ZX Spectrum](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) has been rewritten and is now cycle exact |
+|28-Dec-2015 | The [ZX Spectrum](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) has been rewritten and is now cycle exact |
 |20-Nov-2015 | The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has reached a first usable state |
 |27-Oct-2015 | Another 68k classic: The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has been ported and is now being brought into a usable state |
 | 9-Oct-2015 | The [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) has been ported |
