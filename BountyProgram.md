@@ -5,8 +5,8 @@ You can earn any of the following items with free worldwide shipping. Please rea
 
 ---
 
-
-# Ethernet/USB dongle #
+# ~~Earned~~ #
+# ~~Ethernet/USB dongle~~ #
 
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/bounty_ethusb.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/bounty_ethusb.jpg)
 
