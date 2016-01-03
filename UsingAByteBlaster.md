@@ -22,28 +22,28 @@ and/or the USB Blaster.
 # The special meaning of DIP switch 1 #
 
 Usually the IO controller configures the FPGA. In that case the IO
-controller of course knows that the FPGA has been configured and react
+controller of course knows that the FPGA has been configured and will react
 accordingly.
 
 When using a Byte Blaster cable the IO controller is not involved in
 the download process and thus cannot know that the FPGA has freshly
-been configured. It thus will not know that i needs to update its
-internal infirmations with respect to the new FPGA configuration. The
+been configured. It thus will not know that it needs to update its
+internal state with respect to the newly installed FPGA configuration. The
 IO controller needs to be restarted using the push button next to the
 SD card slot to re-establish its connection to the FPGA.
-Unfortunately upon reset the IO controller will itself upload a new
+Unfortunately upon reset the IO controller will automatically upload a new
 configuration to the FPGA overwriting anything that might have been
 downloaded via JTAG before.
 
-The solution to this is DIP swtch 1 on the MIST board. In it's default
-state it is in the OFF position. This is the setting it should be in
+The solution to this is `DIP swtch 1` on the MIST board. In it default
+state it is in the `OFF` position. This is the setting it should be in
 normal operation.
 
-When being switched on the DIP switch 1 causes several things:
+When being switched `ON` the DIP switch 1 causes several things:
 
   * The IO controller does not attempt to reconfigure the FPGA on its own reboot
   * The IO controller tries to monitor the FPGA for JTAG uploads and tries to reset itself whenever it detects that the FPGA config has changed
   * The IO controller increases some debug output and e.g. reports SD card accesses
 
-With the DIP switch 1 in the ON position using a Byte Blaster cable
+With the DIP switch 1 in the `ON` position using a Byte Blaster cable
 becomes very easy.
