@@ -46,13 +46,15 @@ And there are things that affect both components equally. Examples are:
 
 # Firmware development #
 
-Firmware development is described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheFirmware).
+The tools required for firmware development are described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheFirmware).
 
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png)
 
 # Core development #
 
-Core development is described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheCore).
+The tools required for core development are described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheCore).
+
+A lot of [examples](https://github.com/mist-devel/mist-board/tree/master/tutorials) are available to get you started and to introduce all major functions of the MIST.
 
 ## Debugging the core ##
 
