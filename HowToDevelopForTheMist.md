@@ -1,4 +1,4 @@
-The MIST board is a work in progress. All code and all tools required to work on the MIST board is free.
+The MIST board will always be a work in progress as support for new cores and new target platforms is being added. All code and all tools required to work on the MIST board are free.
 
 # Development hardware #
 
