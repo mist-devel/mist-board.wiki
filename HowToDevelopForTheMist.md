@@ -46,9 +46,13 @@ And there are things that affect both components equally. Examples are:
 
 # Firmware development #
 
+Firmware development is described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheFirmware).
+
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/firmware.png)
 
 # Core development #
+
+Core development is described [here](https://github.com/mist-devel/mist-board/wiki/HowToCompileTheCore).
 
 ## Debugging the core ##
 
