@@ -19,7 +19,6 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 | 9-Oct-2015 | The [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) has been ported |
 | 10-Sep-2015 | Minimig AGA version 1.1 has been released at [Rok's website](http://somuch.guru/minimig/minimig-mist/) |
 | 9-Sep-2015 | Another 8 bit classic, the Nintendo [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy), has been implemented |
-| 20-Aug-2015 | A [Sinclair QL core](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) has been released |
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
