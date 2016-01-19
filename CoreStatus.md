@@ -12,6 +12,7 @@
 | Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | Minimig          |
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
+| Apple Macintosh |  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
