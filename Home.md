@@ -12,13 +12,13 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|1-Feb-2016 | And another brand new core: [BK0011M](https://github.com/sorgelig/BK0011M) |
+|28-Jan-2016 | The Minimig AGA got an updated [68020 CPU](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) |
 |18-Jan-2016 | New tutorials: [Ethernet](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-10-ethernet) and [15 kHz TV](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-11-15khz-tv-video) |
 |28-Dec-2015 | The [ZX Spectrum](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) has been rewritten and is now cycle exact |
 |20-Nov-2015 | The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has reached a first usable state |
 |27-Oct-2015 | Another 68k classic: The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has been ported and is now being brought into a usable state |
 | 9-Oct-2015 | The [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) has been ported |
-| 10-Sep-2015 | Minimig AGA version 1.1 has been released at [Rok's website](http://somuch.guru/minimig/minimig-mist/) |
-| 9-Sep-2015 | Another 8 bit classic, the Nintendo [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy), has been implemented |
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
