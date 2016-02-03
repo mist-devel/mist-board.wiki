@@ -29,6 +29,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 * Two disk Drives : |a and |b
 * High quality Stereo Sound : for humans and dogs
 * High quality VRAM, with switches : by default LowerVRAM 10 and UpperVRAM 11
+* TV mode
 
 # Controls #
 
