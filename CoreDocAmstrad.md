@@ -26,7 +26,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 * 576KB RAM
 * 4Mo of ROM extension : files with extension from .e00 to .eFF
-* Two disk Drives : |a and |b
+* Two disk Drives : |a and |b, with write access
 * High quality Stereo Sound : for humans and dogs
 * High quality VRAM, with switches : by default LowerVRAM 10 and UpperVRAM 11
 * TV mode
