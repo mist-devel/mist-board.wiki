@@ -139,3 +139,11 @@ Which is in our mapping table:
 | **Hex**      |`0x01` |`0x02`|`0x04`|`0x08` | `0x10` | `0x20` |       |       |       |       | `0x40` | `0x80` |       |        |        | `0xC0` |
 
 Many other combinations are possible - giving you full flexibility on customizing how your HID-compatible controllers work with the MiST.
+
+### More Examples ###
+
+[NEOGEO-daptor](http://www.2600-daptor.com/NEO-GEO-daptor.htm)
+```
+joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0
+```
+
