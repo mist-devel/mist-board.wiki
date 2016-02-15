@@ -140,7 +140,9 @@ Which is in our mapping table:
 
 Many other combinations are possible - giving you full flexibility on customizing how your HID-compatible controllers work with the MiST.
 
-### More Examples ###
+# More mappings #
+
+Currently the MIST.INI file can only support up to four mappings, so make sure to only copy the ones you need
 
 [NEOGEO-daptor](http://www.2600-daptor.com/NEO-GEO-daptor.htm)
 ```
