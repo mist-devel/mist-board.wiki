@@ -40,7 +40,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 # Games Compatibility #
 
-Take a look at [Markus game base test result for r004.7.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1016 cool games pre-selected and tested ok !
+Take a look at [Markus game base test result for r005.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1177 cool games pre-selected and tested ok !
 
 Known running [games](http://www.cpc-power.com) : 1942 1943, 3D grand prix, A view to a kill, Action Fighter, animated strip poker, Arachnaphobia, Arkanoid, Arkanoid Revenge of Doh, Asphalt, Axiens, Barbarian MH, Barbarian PA, Barbarian II, Battleships, Bomb Jack I and II, Boulder Dash, Bruce Lee, Bubble Ghost, Buggy Boy, Bully's Sporting Darts, Cauldron, Chase HQ, Chicken Chase, Classic Axiens, Classic Invaders, Crazy Cars, Crazy Snake, Dan Dare I II and III, Dizzy 7, Donkey Kong, Double Dragon I and II, Druid, E-Motion, Exolon, Express, Fruity Frank, Ghost'n'Goblins, Golden Axe, Gryzor, Heart Land, Hold-up, Hyper bowl, Ikari Warriors, Impossible Mission, Invasion of the Zombie Monsters, Iron Lord, Klax64, Laser Squad, Light Force, Locomotion, Lode Runner, Macadam Bumper, Mange-Cailloux, Mario Bros, Maze Mania, P47, POP-UP, Prince of Persia, Prohibition, Realm, Rebel Star, Rick Dangerous I and II, R-Typeee, Rock Raid, Rogue, Rygar, Salamander, Sapiens, Shinobi, Sorcery, Spectra, Spherica, Spin Dizzy, Star Ranger, Star Quake, Star Wars, Strider II, Super Ski, Superkid In Space, Tank Command, Tempest, Tetris 95, The Duct, The Empire Strikes Back, Trail Blazer, Trakers, Turbo Tortoise, Turrican, Venoms, Victory Road, Vixen, WEC Le Mans, West Bank, Wizard's Lair, Word Cup Challenge, Word Series Baseball, Xevious, Xor, Zolyx.
 
@@ -50,7 +50,7 @@ Known running [demos](http://cpcrulez.fr/Scene_Demos/index.php) : -Circles, -Nib
 
 # Utils Compatibility #
 
-Known running [utils](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS, ParaDOS.
+Known running [utils](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS, ParaDOS 2015.
 
 ---
 
