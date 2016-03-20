@@ -40,12 +40,12 @@ You can use any gamepad / joystick for games, although some games will require t
 
 With a regular USB controller, you can access the keypad functions of the original controller via keyboard (US layout):
 
-|F1|F2|F3|
-|:-|:-|:-|
-|1 |2 |3 |
-|Q |W |E |
-|A |S |D |
-|Z |X |C |
+| F1 | F2 | F3 |
+|:---|:---|:---|
+|1   |2   |3   |
+|Q   |W   |E   |
+|A   |S   |D   |
+|Z   |X   |C   |
 
 The above corresponds to this in the Atari pad:
 
