@@ -149,3 +149,9 @@ Currently the MIST.INI file can only support up to four mappings, so make sure t
 joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0
 ```
 
+[HORI RAP Premium VLX (2016 model)](http://stores.horiusa.com/real-arcade-pro-4-premium-vlx-for-playstation-4/)
+```
+joystick_remap=0F0D,0070,1,2,4,8,10,20,10,20,8,0,0,0,40,80
+```
+
+
