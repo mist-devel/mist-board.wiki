@@ -15,7 +15,7 @@
 | Apple Macintosh |  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
-| BK0011M | TBA | TBA | |
+| BK0011M | TBA | [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) |  |
