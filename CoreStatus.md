@@ -19,8 +19,8 @@
 | BK0011M | TBA | [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
-| MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) |  |
-| Sinclair QL| tba | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | MiST original |
+| MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
+| Sinclair QL| tba | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | ZX Spectrum| [documentation](CoreDocSpectrum) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
 | ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
 
