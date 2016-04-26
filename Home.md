@@ -12,8 +12,8 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-[26-Apr-2016 | The [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) got a major update |
-[23-Mar-2016 | Sorgelig did it again: The [Vector06](https://github.com/sorgelig/Vector06_MIST) |
+|26-Apr-2016 | The [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) got a major update |
+|23-Mar-2016 | Sorgelig did it again: The [Vector06](https://github.com/sorgelig/Vector06_MIST) |
 |1-Feb-2016 | And another brand new core: [BK0011M](https://github.com/sorgelig/BK0011M) |
 |28-Jan-2016 | The Minimig AGA got an updated [68020 CPU](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) |
 |18-Jan-2016 | New tutorials: [Ethernet](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-10-ethernet) and [15 kHz TV](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-11-15khz-tv-video) |
