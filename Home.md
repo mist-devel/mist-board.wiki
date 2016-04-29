@@ -13,7 +13,7 @@ The MIST board is not about emulation. It's about the [re-implementation of the 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
 |30-Apr-2016 | [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST) core - popular USSR i8080-based computers |
-|30-Apr-2016 | [Menu core](https://github.com/sorgelig/Menu_MIST/wiki) for startup and quick core selection |
+|30-Apr-2016 | [Menu core](https://github.com/sorgelig/Menu_MIST) for startup and quick core selection |
 |26-Apr-2016 | The [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) got a major update |
 |23-Mar-2016 | Sorgelig did it again: The [Vector06](https://github.com/sorgelig/Vector06_MIST) |
 |1-Feb-2016 | And another brand new core: [BK0011M](https://github.com/sorgelig/BK0011M) |
