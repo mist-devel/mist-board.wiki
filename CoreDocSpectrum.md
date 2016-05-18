@@ -76,6 +76,9 @@ In the rom selection screen, you can select a CSW with Enter.
 
 # Gameplay videos #
 
+<a href='https://www.youtube.com/watch?v=Ho0aiM0PPF8' target='_blank'><img src='http://img.youtube.com/vi/Ho0aiM0PPF8/0.jpg' width='425' height=344 /></a>
+
+
 <a href='https://www.youtube.com/embed/nSrlLkBdbPo' target='_blank'><img src='http://img.youtube.com/vi/nSrlLkBdbPo/0.jpg' width='425' height=344 /></a>
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=1NdAtpZnerE' target='_blank'><img src='http://img.youtube.com/vi/1NdAtpZnerE/0.jpg' width='425' height=344 /></a>
