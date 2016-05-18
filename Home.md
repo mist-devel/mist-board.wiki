@@ -15,10 +15,10 @@ Videos (click to view):
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
 |09-May-2016 | [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got ULA+ and Timex support |
-|03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
+|03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) |
 |30-Apr-2016 | [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST) core - popular USSR i8080-based computers |
 |30-Apr-2016 | [Menu core](https://github.com/sorgelig/Menu_MIST) for startup and quick core selection |
-|26-Apr-2016 | The [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) got a major update |
+|26-Apr-2016 | The [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got a major update |
 |23-Mar-2016 | Sorgelig did it again: The [Vector06](https://github.com/sorgelig/Vector06_MIST) |
 |1-Feb-2016 | And another brand new core: [BK0011M](https://github.com/sorgelig/BK0011M) |
 |28-Jan-2016 | The Minimig AGA got an updated [68020 CPU](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) |
