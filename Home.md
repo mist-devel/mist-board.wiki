@@ -14,7 +14,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|09-May-2016 | [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) got ULA+ and Timex support |
+|09-May-2016 | [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got ULA+ and Timex support |
 |03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 |30-Apr-2016 | [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST) core - popular USSR i8080-based computers |
 |30-Apr-2016 | [Menu core](https://github.com/sorgelig/Menu_MIST) for startup and quick core selection |
