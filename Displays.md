@@ -7,7 +7,9 @@ Please note in the comment column of single cores/video modes are not supported.
 
 | **Display** | **size** | **Rating** | **50Hz** | **15kHz** | **Comments** |
 |:------------|:---------|:-----------|:---------|:----------|:-------------|
-| Eizo Flexscan L568 | 17" 1280x1024 | 95%        | Yes      | Yes       | permanent "signal out of range" message on 15kHz modes, works anyway |
+| Eizo Flexscan L568 | 17" 1280x1024 | 95%        | Yes      | Yes       | permanent "signal out of range" message 
+| Eizo Flexscan MX1905| 19" 1280x1024 | 90%        | Yes      | No       |  |
+on 15kHz modes, works anyway |
 | Dell 1908FP | 19" 1280x1024 | 90%        | Yes      | No        |              |
 | NEC LCD 1525V | 15" 1024x768 | 40%        | No       | No        |              |
 
