@@ -1,11 +1,7 @@
 # Displays tested with the MiST #
+MiST cores have video timings closely derived from the timing of original machines, resulting in video output that is not 100% VGA compatible. Different displays cope differently with this so below is a list of tested units. 
 
-Since the MiST FPGA cores have a video timing thats closely derived from the
-video timing of the original machines the resulting modes are not 100% VGA
-compatible. Different screens cope differently with this. The results range
-from completely unusable screens to screens that display nearly everything perfectly.
-
-Especially all PAL modes with a vertical scan rate of 50Hz are exceeding the VGA specification which requires at least 56Hz. Some screens even support a horizontal scan rate of 15khz (TV) modes although this is way below the VGA requirement of 31.5kHz.
+All PAL modes with a vertical scan rate of 50Hz are exceeding the VGA specification which requires at least 56Hz. Some screens can support a horizontal scan rate of 15khz (TV) modes although this is way below the VGA requirement of 31.5kHz. 
 
 Please note in the comment column of single cores/video modes are not supported.
 
