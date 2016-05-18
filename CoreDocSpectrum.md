@@ -50,11 +50,13 @@ The core will start with a blank screen. Press F12 to enter the OSD menu:
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/zx_speccy_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
 
+  * **Load `*`.TRD**: load a TRD tape file from the SD card
+  * **Load `*`.TAP**: load a TAP tape file from the SD card
   * **Load `*`.CSW**: load a CSW tape image from the SD card
-  * **ESXDOS Menu (F11)**: Launch ESXDOS or enter the ESXDOS menu
-  * **CPU Speed**: Select 3.5Mhz (orignal Spectrum speed) or 4 MHz (faster)
-  * **Contended memory**: Set this to on for better compatibility but slightly lower performance
-  * **Reset**: restart the ZX spectrum core
+  * **Fast Tape Load**: (on/off) 
+  * **Video Type**: (ZX/Pent) 
+  * **Video version**: (48k/128k) timings to use (will match original hardware)
+  * **ULA+ & Timex**: (Enable/Disable) Turns on ULA+ extended mode (better graphics)
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/zx_speccy_osd2.jpg' title='OSD Menu - Page 1' width='320px' />
 
