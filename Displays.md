@@ -27,8 +27,6 @@ Using a video upscaler increases compatibility significantly, as HDMI input is g
 | MINI VGA2HDMI | 70%        | HDMI       | Yes      | No              | also a [Macro Silico MS9282] device (http://en.macrosilicon.com/info.asp?base_id=2&third_id=3
 ) |             |
 
-http://en.macrosilicon.com/info.asp?base_id=2&third_id=3
-
 
 # Gonbes Notes #
 This board can upscale the image to 800x600 or 1024x768. At 640x480, it solves most scaling problems seen on several displays, so this card is a good way to make the MiST more compatible with many TVs. Caveat of this board is that many cores show an image off-centered, hiding some of the gameplay areas.
