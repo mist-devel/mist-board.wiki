@@ -33,3 +33,6 @@ This board can upscale the image to 800x600 or 1024x768. At 640x480, it solves m
 # XRGB Notes #
 You will need a VGA (RGBHV) to SCART adapter to connect to this upscaler (making sure your connection to the scaler uses the right type of SCART, e.g. usually Euro and not JP21). Can upscale signal to 720p or 1080p and convert 50hz to 60hz smoothly.
 Sometimes the unit has trouble switching from 50 to 60hz or vice-versa, and will show a blank screen (or blue depending on settings). Restarting the XRGB will fix it.
+
+# MS9282 Notes #
+Several inexpensive VGA to HDMI converter use the MS9282 chip from Macro Silicon. This seems to be pretty compatible and fixes some minor timing problems. It does not convert frequency but as long as the screen can display HDMI 50hz as well as HDMI 60hz it should work.
