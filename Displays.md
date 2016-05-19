@@ -23,7 +23,7 @@ Using a video upscaler increases compatibility significantly, as HDMI input is g
 | Gonbes 8220 RGB to VGA PCB  | 70%        | VGA        | Yes      | No              | Most cores work, see [Core status sheet](https://docs.google.com/spreadsheets/d/1P1LPndBDkcSSG9Cxco8NGMnihYyO-4FIvz1kcyZ7vi4/). | [video](https://youtu.be/kZyA7-4nnZ0)          |
 | VGA+R/L TO HDMI adapter - HD2022 | 80%        | HDMI       | Yes      | No              | Does not convert frequency i.e. 50hz remain 50hz HDMI  |             |
 | Port-TA VGA to HDMI converter | 80%        | HDMI       | Yes      | No              | uses same converter chip as above ([Macro Silicon MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3)) |  
-| MINI VGA2HDMI | 80%        | HDMI       | Yes      | No              | also a [Macro Silicon MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device  |
+| MINI VGA2HDMI | 80%        | HDMI       | Yes      | No              | also a [MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device  |
 
 
 # Gonbes Notes #
