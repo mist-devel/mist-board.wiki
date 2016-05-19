@@ -22,8 +22,8 @@ Using a video upscaler increases compatibility significantly, as HDMI input is g
 | Micomsoft XRGB-Mini + Arcadeforge UMSA | 99%        | HDMI       | Yes      | Yes             | FPGA-based converter, 15khz mode works great.| [video](https://www.youtube.com/watch?v=1uN4RDPfnKc) |
 | Gonbes 8220 RGB to VGA PCB  | 80%        | VGA        | Yes      | No              | Most cores work, see [Core status sheet](https://docs.google.com/spreadsheets/d/1P1LPndBDkcSSG9Cxco8NGMnihYyO-4FIvz1kcyZ7vi4/). | [video](https://youtu.be/kZyA7-4nnZ0)          |
 | VGA+R/L TO HDMI adapter - HD2022 | 70%        | HDMI       | Yes      | No              | Looks same as VGA output but incompatible with upscalers |             |
-| Port-TA VGA to HDMI converter | 70%        | HDMI       | Yes      | No              | uses same converter chip as above [Macro Silico MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) |  
-| MINI VGA2HDMI | 70%        | HDMI       | Yes      | No              | also a [Macro Silico MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device  |
+| Port-TA VGA to HDMI converter | 70%        | HDMI       | Yes      | No              | uses same converter chip as above ([Macro Silicon MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3)) |  
+| MINI VGA2HDMI | 70%        | HDMI       | Yes      | No              | also a [Macro Silicon MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device  |
 
 
 # Gonbes Notes #
