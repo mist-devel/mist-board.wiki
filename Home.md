@@ -14,6 +14,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|23-May-2016 | New core: [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST) |
 |09-May-2016 | [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got ULA+ and Timex support |
 |03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) |
 |30-Apr-2016 | [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST) core - popular USSR i8080-based computers |
