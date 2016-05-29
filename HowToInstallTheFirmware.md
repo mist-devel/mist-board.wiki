@@ -68,6 +68,8 @@ The following steps are necessary to update the MIST firmware under Windows:
 
 Some people have problems to get the Linux version of SAM-BA to work. Instead Sam\_I\_Am under Linux works fine. The firmware source archive comes with a matching Makefile entry. Install the SAM-BA boot loader as explained above in the Windows section. Then just type make flash\_sam to flash the new firmware. The installation of Sam\_I\_Am on a recent Ubuntu machine required some moving around of files which i don't exactly remember. If in doubt use the windows installer as explained above.
 
+See this post for more information on using Sam_I_Am: http://www.atari-forum.com/viewtopic.php?f=101&t=29957&p=295905#p295905
+
 # Updating the IO controller via JTAG #
 
 Another way to flash the IO controller is via an ARM JTAG cable connected to the 20 pin JTAG header. You need an ARM JTAG cable and the apropriate software. The Makefile in the firmware source code comes with a flash target, so a simple `make flash` will use the ARM JTAG interface to flash the IO controller. No manual interaction is required besides connecting the JTAG cable.
