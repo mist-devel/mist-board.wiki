@@ -60,7 +60,7 @@ Start with these; more pages and details are available inside the wiki.
 ## Development ##
 
   * [Mailing list](https://groups.google.com/forum/#!forum/mist-board-devel)
-  * [List of various FPGA project that potentially run on the MIST](FPGAProjects)
+  * [List of various FPGA project that potentially run on the MIST](FPGA%20Projects)
   * [How to develop for the MIST](HowToDevelopForTheMist)
   * [How to compile the cores](HowToCompileTheCore)
   * [How to port other FPGA projects to the MIST](PortingCores)
