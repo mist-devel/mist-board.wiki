@@ -72,8 +72,7 @@ At the moment up to eight sets of mappings are supported in the .ini (but more c
 
 The first step is to find out if your controller is at all recognized by the MiST. Plug it in, turn on the MiST with an 8-bit core, then open the OSD (F12 or middle MiST button on the front panel) and go to the Joystick 1 test screen.
 
-
-<img src='joy_map_1_idle.jpg' title='Joystick test screen'/>
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_1_idle.jpg' title='Joystick test screen'/>
  
 
 ## create your own mappings with Windows ##
