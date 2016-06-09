@@ -82,7 +82,7 @@ Next press the directions and buttons and find if any of them seem to be mapped 
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_2_ok.jpg' title='Joystick test screen' width='320px'/>
 
-Using the position of the "USB" information at the bottom, write a mapping for the MiST.INi using defaul mapping for these positions (leaving the others at zero). The first two numbers are the VID/PID numbers, and the next four are the directions. Then we map two buttons (A and B) to their defaults, then skip a few buttons to set L and R to their default mappings as well:
+Using the character positions of the "USB" information at the bottom, write a mapping for the MiST.INi using default mapping for each position (leaving the others at zero). The first two numbers are the VID/PID numbers, and the next four are the directions. Then we map two buttons (A and B) to their defaults, then skip a few buttons to set L and R to their default mappings as well:
 
 ```
 joystick_remap=1235,ab21,1,2,4,8,10,20,0,0,0,0,400,800,0,0
@@ -91,17 +91,21 @@ joystick_remap=1235,ab21,1,2,4,8,10,20,0,0,0,0,400,800,0,0
 If you we to use this mapping, you'll notice that in the test the buttons set at zero no longer work.
 (this can be handy if there is a button on the controller you'd like to ignore)
 
+The next step is to map additional buttons to the desired MIST "virtual" button. You can check the position of any given button in the configuration string by pressing only that button:
+
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_3_check.jpg' title='Joystick test screen' width='320px'/>
+
+In this example we are pressing button "X" on the gamepad but it is being recognized as Start due to its position in the reporting done by USB. The test screen tells us this is the 4th hardware button, so we need to add the mapping for "virtual X" at the right location:
+```
+joystick_remap=1235,ab21,1,2,4,8,10,20,0,100,0,0,400,800,0,0
+```
+Repeat this as required and you will have a mapping that fits your need.
 
 ## create your own mappings with Windows ##
 
-### Base Test of HID gamepad ###
+### VID / PID codes on windows ###
 
-The first step is to find out if your controller is at all recognized by the MiST. For this just plug it and try using it with a game, if directions and at least one button work you can proceed.
-
-### VID / PID codes ###
-
-The next step is to work out the hardware IDs that the MiST will use to apply the mapping (VID/PID).
-For this you can plug the controller in Windows, then open the Device Manager and right click on the icon for the controller and select "Properties" (do not confuse it with "Game Controller settings"). Then go to the "Hardware" tab, select "HID-compliant game controller" then click the `Properties` button. In the windows that pops up select the "Details" tab and choose "Hardware IDs" in the drop down selection. You should have something like the below where you can read a VID and PID numbers:
+To get VID and PID from windows, you can plug the controller in Windows, then open the Device Manager and right click on the icon for the controller and select "Properties" (do not confuse it with "Game Controller settings"). Then go to the "Hardware" tab, select "HID-compliant game controller" then click the `Properties` button. In the windows that pops up select the "Details" tab and choose "Hardware IDs" in the drop down selection. You should have something like the below where you can read a VID and PID numbers:
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/gamepad_windows_vid.jpg' title='OSD Menu' width='640px' />
 
@@ -176,7 +180,7 @@ Currently the MIST.INI file can only support up to four mappings, so make sure t
 ```
 joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0
 ```
-
+`0x100` 
 [HORI RAP Premium VLX (2016 model)](http://stores.horiusa.com/real-arcade-pro-4-premium-vlx-for-playstation-4/)
 ```
 joystick_remap=0F0D,0070,1,2,4,8,10,20,10,20,8,0,0,0,40,80
