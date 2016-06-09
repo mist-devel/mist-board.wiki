@@ -60,6 +60,8 @@ This will result in the following mapping:
 
 This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
 
+***
+
 # Tutorial - creating your own mappings #
 
 The mapping is very flexible so you can experiment to find your favorite setup per gamepad, even remapping directions to buttons (and vice-versa) if you wish to do so.
@@ -72,8 +74,19 @@ At the moment up to eight sets of mappings are supported in the .ini (but more c
 
 The first step is to find out if your controller is at all recognized by the MiST. Plug it in, turn on the MiST with an 8-bit core, then open the OSD (F12 or middle MiST button on the front panel) and go to the Joystick 1 test screen.
 
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_1_idle.jpg' title='Joystick test screen'/>
- 
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_1_idle.jpg' title='Joystick test screen' width='320px'/>
+
+If the gamepad is recognized (and it is not among the gamepads already known by the MiST) then it will display a raw VID and PID numbers (this is the "device ID" reported by USB HID interface of the gamepad). Write these down as they will be used for the mapping. 
+
+Next press the directions and buttons and find if any of them seem to be mapped correctly already. Below is an example where four button and directions are where we would like to have them. 
+
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_2_ok.jpg' title='Joystick test screen' width='320px'/>
+
+Using the position of the "USB" information at the bottom, write a mapping for the MiST.INi using defaul mapping for these positions (leaving the others at zero). The first two numbers are the VID/PID numbers, and the next four are the directions:
+
+```
+joystick_remap=1235,ab21,1,2,4,8,10,20,0,0,400,800,0,0
+```
 
 ## create your own mappings with Windows ##
 
