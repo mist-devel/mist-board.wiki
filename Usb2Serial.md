@@ -8,7 +8,7 @@ The USB2Serial board connected to a V1.2 pre-production board.
 
 **Note**
 An alternative to this board is to get a USB to TTL cable [like this one](https://www.adafruit.com/product/954),
-leaving the 5V pin unconnected but wiring TX to pin 0, RX to pin1, and ground to pin 3 (resp. white, green, black wires).
+leaving the 5V pin unconnected but wiring TX to pin 4, RX to pin3, and ground to pin 1 (resp. white, green, black wires, with pin 1 being close to the edge).
 
 # Schematic #
 
