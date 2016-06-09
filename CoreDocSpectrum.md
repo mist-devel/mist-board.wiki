@@ -14,8 +14,10 @@ This core is cycle exact so it even displays the colour bars from the [Shock Meg
 
 # Installation #
 
-Copy the `*`.rbf file at the root of the SD card.
+Copy the `*`.rbf file at the root of the SD card, as well as a specially patched spectrum.rom file from [this page](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases)
+
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
+
 
 ## Using DIVMMC/ESXDOS ##
 
@@ -75,6 +77,9 @@ In the rom selection screen, you can select a CSW with Enter.
 
 
 # Gameplay videos #
+
+<a href='https://www.youtube.com/watch?v=Ho0aiM0PPF8' target='_blank'><img src='http://img.youtube.com/vi/Ho0aiM0PPF8/0.jpg' width='425' height=344 /></a>
+
 
 <a href='https://www.youtube.com/embed/nSrlLkBdbPo' target='_blank'><img src='http://img.youtube.com/vi/nSrlLkBdbPo/0.jpg' width='425' height=344 /></a>
 

@@ -4,7 +4,7 @@
     * [Board overview](TheBoard)
     * [Peripherals](Peripherals)
     * [Joystick mapping](USBJoystickMapping)
-    * [List of tested displays](Displays)
+    * [Tested Displays/Upscalers](Displays)
     * [Setting up an ini file](DocIni)
     * [Installing firmware](HowToInstallTheFirmware)
     * [Troubleshooting](Troubleshooting)

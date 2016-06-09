@@ -36,21 +36,21 @@ In the furture it may be possible to add support for disk images containing thos
 
 ## Exchanging data ##
 
-The Atari core for the MIST board treats the .ST disk images just like any emulator does. This means that disk images created or modified by emulators like hatari can be copied onto SD card and used on the MIST and floppy disk images modified by the MIST can be copied back to the PC and used with an enulator there.
+The Atari core for the MIST board treats the .ST disk images just like any emulator does. This means that disk images created or modified by emulators like Hatari can be copied onto SD card and used on the MIST and floppy disk images modified by the MIST can be copied back to the PC and used with an enulator there.
 
 ## Creating floppy disk images ##
 
-The most convenient way to create disk images is to use an emulator like hatari. The following assumes that you have at least a very basic working hatari setup.
+The most convenient way to create disk images is to use an emulator like Hatari. The following assumes that you have at least a very basic working Hatari setup.
 
-In hatari press F12 to open the menu. Then select the "Floppy disks" button to open the Floppy disks submenu. Click the "Create blank image" button and to create a disk image of any size you want. The default settings with give you a 720kBytes disk image which was the most common format used on the ST. Click "create" and choose a file name for your new image. You can now insert this into a virtual disk drive inside hatari to e.g. fill your fresh image with data or you can simply copy the new empty disk image to the SD card and use it with the MIST board.
+In Hatari press F12 to open the menu. Then select the "Floppy disks" button to open the Floppy disks submenu. Click the "Create blank image" button and to create a disk image of any size you want. The default settings with give you a 720kBytes disk image which was the most common format used on the ST. Click "create" and choose a file name for your new image. You can now insert this into a virtual disk drive inside Hatari to e.g. fill your fresh image with data or you can simply copy the new empty disk image to the SD card and use it with the MIST board.
 
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/hatari_floppy.png](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/hatari_floppy.png)
 
 ## Importing single files into the MIST ##
 
-The Atari core for the MIST cannot read single files directly from the SD card. Any data to be used must be stored inside floppy or harddisk images. If you have seperate files the easiest way is to use hatari. Hatari can mount the PCs directories as if they were a harddisk. To do so go to the "Hard disks" submenu in the hatari main menu. Click the "Browse" button for the "GEMDOS drive" section and select the directory on the PC containing the single files you'd like to import.
+The Atari core for the MIST cannot read single files directly from the SD card. Any data to be used must be stored inside floppy or harddisk images. If you have seperate files the easiest way is to use Hatari. Hatari can mount the PCs directories as if they were a harddisk. To do so go to the "Hard disks" submenu in the Hatari main menu. Click the "Browse" button for the "GEMDOS drive" section and select the directory on the PC containing the single files you'd like to import.
 
-Then select a floppy disk image for drive A: (or create an empty one as previously explained). Finally boot hatari into the ST desktop. Your fies should show up on drive C: and you can use TOS inside hatari to copy them to the floppy disk image A:. Once you are done close hatari and copy the updated floppy disk image onto your SD card. MIST will now be able to use that image and to access the files that once were on the harddisk of your PC.
+Then select a floppy disk image for drive A: (or create an empty one as previously explained). Finally boot Hatari into the ST desktop. Your fies should show up on drive C: and you can use TOS inside Hatari to copy them to the floppy disk image A:. Once you are done close Hatari and copy the updated floppy disk image onto your SD card. MIST will now be able to use that image and to access the files that once were on the harddisk of your PC.
 
 Of course there are limitations regarding maximum file sizes and also file names might get truncated when being converted to the 8+3 Atari ST file naming scheme.
 

@@ -60,11 +60,22 @@ This will result in the following mapping:
 
 This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
 
-# Tutorial - creating your own mappings with Windows #
+# Tutorial - creating your own mappings #
 
 The mapping is very flexible so you can experiment to find your favorite setup per gamepad, even remapping directions to buttons (and vice-versa) if you wish to do so.
 
 At the moment up to four sets of mappings are supported in the .ini (but more can be added if requested).
+
+## creating your own mappings ##
+
+### Base Test of HID gamepad ###
+
+The first step is to find out if your controller is at all recognized by the MiST. Plug it in, turn on the MiST with an 8-bit core, then open the OSD (F12 or middle MiST button on the front panel) and go to the Joystick 1 test screen.
+
+
+ 
+
+## create your own mappings with Windows ##
 
 ### Base Test of HID gamepad ###
 
@@ -154,4 +165,10 @@ joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0
 joystick_remap=0F0D,0070,1,2,4,8,10,20,10,20,8,0,0,0,40,80
 ```
 
-
+[SNES iBuffalo - more examples]()
+```
+# 90-degree rotation of gamepad (left = "up") 
+joystick_remap=0583,2060,8,4,1,2,10,20,20,8,1400,2800,40,80
+# switch direction and buttons
+joystick_remap=0583,2060,10,20,20,8,1,4,8,2,1400,2800,40,80
+```
