@@ -6,6 +6,9 @@ The USB2Serial debugging board allows you to watch the debug output of the ARM I
 
 The USB2Serial board connected to a V1.2 pre-production board.
 
+**Note**
+An alternative to this board is to get a ![https://www.adafruit.com/product/954](a TTL cable like this one).
+
 # Schematic #
 
 The board connects via SV3 to the ARM IO Controller debug connector of the MIST board V1.2 or V1.3.
