@@ -64,7 +64,7 @@ This provides two ways to hold the game pad for B, A buttons, and maps one extra
 
 The mapping is very flexible so you can experiment to find your favorite setup per gamepad, even remapping directions to buttons (and vice-versa) if you wish to do so.
 
-At the moment up to four sets of mappings are supported in the .ini (but more can be added if requested).
+At the moment up to eight sets of mappings are supported in the .ini (but more can be added if requested).
 
 ## creating your own mappings ##
 
@@ -73,6 +73,7 @@ At the moment up to four sets of mappings are supported in the .ini (but more ca
 The first step is to find out if your controller is at all recognized by the MiST. Plug it in, turn on the MiST with an 8-bit core, then open the OSD (F12 or middle MiST button on the front panel) and go to the Joystick 1 test screen.
 
 
+<img src='joy_map_1_idle.jpg' title='Joystick test screen'/>
  
 
 ## create your own mappings with Windows ##
