@@ -7,7 +7,8 @@ The USB2Serial debugging board allows you to watch the debug output of the ARM I
 The USB2Serial board connected to a V1.2 pre-production board.
 
 **Note**
-An alternative to this board is to get a USB to TTL cable [like this one](https://www.adafruit.com/product/954)
+An alternative to this board is to get a USB to TTL cable [like this one](https://www.adafruit.com/product/954),
+leaving the 5V pin unconnected but wiring TX to pin 0, RX to pin1, and ground to pin 3 (resp. white, green, black wires).
 
 # Schematic #
 
