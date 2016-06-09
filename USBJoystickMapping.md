@@ -82,11 +82,15 @@ Next press the directions and buttons and find if any of them seem to be mapped 
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/joy_map_2_ok.jpg' title='Joystick test screen' width='320px'/>
 
-Using the position of the "USB" information at the bottom, write a mapping for the MiST.INi using defaul mapping for these positions (leaving the others at zero). The first two numbers are the VID/PID numbers, and the next four are the directions:
+Using the position of the "USB" information at the bottom, write a mapping for the MiST.INi using defaul mapping for these positions (leaving the others at zero). The first two numbers are the VID/PID numbers, and the next four are the directions. Then we map two buttons (A and B) to their defaults, then skip a few buttons to set L and R to their default mappings as well:
 
 ```
-joystick_remap=1235,ab21,1,2,4,8,10,20,0,0,400,800,0,0
+joystick_remap=1235,ab21,1,2,4,8,10,20,0,0,0,0,400,800,0,0
 ```
+
+If you we to use this mapping, you'll notice that in the test the buttons set at zero no longer work.
+(this can be handy if there is a button on the controller you'd like to ignore)
+
 
 ## create your own mappings with Windows ##
 
