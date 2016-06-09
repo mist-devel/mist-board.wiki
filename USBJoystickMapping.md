@@ -66,11 +66,11 @@ The mapping is very flexible so you can experiment to find your favorite setup p
 
 At the moment up to four sets of mappings are supported in the .ini (but more can be added if requested).
 
-## create your own mappings with the MiST joystick test ##
+## creating your own mappings ##
 
 ### Base Test of HID gamepad ###
 
-The first step is to find out if your controller is at all recognized by the MiST. For this just plug it, open an 8-bit core, then go through the menu to find option "Joystick 1 test".
+The first step is to find out if your controller is at all recognized by the MiST. Plug it in, turn on the MiST with an 8-bit core, then open the OSD (F12 or middle MiST button on the front panel) and go to the Joystick 1 test screen.
 
 
  
