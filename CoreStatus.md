@@ -11,20 +11,21 @@
 | Acorn Archimedes | [documentation](CoreDocArchimedes)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) |                  |
 | Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | [minimig-mist AGA](http://somuch.guru/minimig/minimig-mist/)          |
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
-| Apogee BK-01 / Radio-86RK  | (tba) | (tba) |  [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST)|
+| Apogee BK-01 / Radio-86RK  | [documentation](https://github.com/sorgelig/Apogee_MIST/blob/master/ReadMe.md) | [binaries](https://github.com/sorgelig/Apogee_MIST/tree/master/release) |  [sorgelig](https://github.com/sorgelig/Apogee_MIST)|
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
 | Apple Macintosh | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | BBC Micro | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
-| BK0011M | (tba)| [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| [sorgelig](https://github.com/sorgelig/BK0011M_MIST) |
+| BK0011M | [documentation](https://github.com/sorgelig/BK0011M_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| [sorgelig](https://github.com/sorgelig/BK0011M_MIST) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
-| Sam Coupe | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/samcoupe) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
+| Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
-| Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md) | [sorgelig](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md) |
-| ZX Spectrum| [documentation](CoreDocSpectrum) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
+| Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
+| Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
+| ZX Spectrum| [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 | ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
 
 # Consoles #
