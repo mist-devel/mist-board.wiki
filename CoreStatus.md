@@ -12,16 +12,16 @@
 | Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | Minimig          |
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
-| Apple Macintosh |  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
+| Apple Macintosh | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
-| BBC Micro | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
+| BBC Micro | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
 | BK0011M | TBA | [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
-| Sam Coupe | tba | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/samcoupe) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
-| Sinclair QL| tba | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
+| Sam Coupe | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/samcoupe) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
+| Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | ZX Spectrum| [documentation](CoreDocSpectrum) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
 | ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
 
