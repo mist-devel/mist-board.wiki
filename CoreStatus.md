@@ -9,7 +9,7 @@
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
 | Acorn Archimedes | [documentation](CoreDocArchimedes)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) |                  |
-| Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | Minimig          |
+| Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | [minimig-mist AGA](http://somuch.guru/minimig/minimig-mist/)          |
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
 | Apogee BK-01 / Radio-86RK  | (tba) | (tba) |  [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST)|
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
