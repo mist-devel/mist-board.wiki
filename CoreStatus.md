@@ -23,6 +23,7 @@
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
 | Sam Coupe | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/samcoupe) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
+| Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md) | [sorgelig](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md) |
 | ZX Spectrum| [documentation](CoreDocSpectrum) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) | [ZX Spectrum on FPGA](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) |
 | ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
 
