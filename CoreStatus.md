@@ -41,7 +41,7 @@
 | Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/) |
 | PC Engine  | [documentation](CoreDocPCE) | [binaries](http://retroramblings.net/?page_id=965) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
-| Videopac/Oddisey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | (tba)            |
+| Videopac/Odissey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | (tba)            |
 
 
 # Arcade #
