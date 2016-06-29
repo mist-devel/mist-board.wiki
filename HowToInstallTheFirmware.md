@@ -1,5 +1,7 @@
 # Firmware files #
 
+https://github.com/mist-devel/mist-binaries/tree/master/firmware
+
 The firmware comes in three formats:
 
   * **firmware.bin** is the raw binary of the firmware. This can be uploaded to the MIST board using special flashers
