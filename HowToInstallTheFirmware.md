@@ -2,10 +2,9 @@
 
 https://github.com/mist-devel/mist-binaries/tree/master/firmware
 
-The firmware comes in three formats:
+The firmware comes in two formats:
 
   * **firmware.bin** is the raw binary of the firmware. This can be uploaded to the MIST board using special flashers
-  * **firmware.hex** is the same firmware in intel hex format as required by some uploaders
   * **firmware.upg** is the same firmware in a format suited for self-update via the on-screen-display (OSD)
 
 These are required for the various ways to update the firmware. Three methods to do so exist:
