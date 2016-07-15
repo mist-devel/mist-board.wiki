@@ -37,6 +37,7 @@ You can then enter **run"file.bas** to run the choosen executable.
   * _left_ _shift_ is the true shift key. _Right_ _shift_ one is used just to map flipper key in Macadam Bumper (I like playing flipper using shift keys).
   * _shift+arrow_ does move the second cursor, and _insert_ does copy letters that are under the second cursor. Basically, _insert_ key is mapped to the Amstrad's original _copy_ key.
   * _Page up_ will reset the Amstrad (it's my mute key...)
+  * _space_ during _Page up_ will reset the Amstrad using another ROM extension set : files with extension from .f00 to .fFF
 
 # Games Compatibility #
 
@@ -51,6 +52,8 @@ Known running [demos](http://cpcrulez.fr/Scene_Demos/index.php) : -Nibou, Buck D
 # Utils Compatibility #
 
 Known running [utils](http://cpcwiki.eu) : Maxam, Protext, ROMDOS, StarkOS, SymbOS, ParaDOS 2015.
+
+Some original games and demos doesn't run when a ROM (util) is inserted. You can use "_space_ during _Page up_" control to load another ROM set, keeping a gamer mode (original ROMs), and setting a developer mode (util ROMs)
 
 ---
 
