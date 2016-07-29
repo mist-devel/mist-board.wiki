@@ -14,6 +14,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|29-Jul-2016 | New core: [Commodore C16](https://github.com/mist-devel/mist-board/tree/master/cores/c16) |
 |23-May-2016 | New core: [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST) |
 |09-May-2016 | [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got ULA+ and Timex support |
 |03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) |
@@ -24,8 +25,6 @@ Videos (click to view):
 |1-Feb-2016 | And another brand new core: [BK0011M](https://github.com/sorgelig/BK0011M) |
 |28-Jan-2016 | The Minimig AGA got an updated [68020 CPU](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) |
 |18-Jan-2016 | New tutorials: [Ethernet](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-10-ethernet) and [15 kHz TV](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-11-15khz-tv-video) |
-|28-Dec-2015 | The [ZX Spectrum](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) has been rewritten and is now cycle exact |
-|20-Nov-2015 | The [Plus Too](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) has reached a first usable state |
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
