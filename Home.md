@@ -14,7 +14,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|29-Jul-2016 | New core: [Commodore C16](https://github.com/mist-devel/mist-board/tree/master/cores/c16) |
+|29-Jul-2016 | New core: [Commodore C16](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) |
 |23-May-2016 | New core: [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST) |
 |09-May-2016 | [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) got ULA+ and Timex support |
 |03-May-2016 | Another major update in [ZX Spectrum core](https://github.com/mist-devel/mist-board/wiki/CoreDocSpectrum) |
