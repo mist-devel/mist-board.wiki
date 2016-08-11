@@ -16,7 +16,7 @@ If someone has an MMC/SD card driver/podule then please mention it in the forums
 # Links #
 
   * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes)
-  * Source code (TBA)
+  * [Source code](https://github.com/mist-devel/mist-board/tree/master/cores/archie)
   * [The Amber CPU core](http://opencores.org/project,amber)
 
 # Installation #
