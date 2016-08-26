@@ -24,7 +24,7 @@ Using a video upscaler increases compatibility significantly, as HDMI input is g
 | VGA+R/L TO HDMI adapter - HD2022 | 80%        | HDMI       | 50hz pass-through      | No              | Does not convert 50hz to 60hz. Uses [Macro Silicon MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) converter chip |             |
 | Port-TA VGA to HDMI converter | 80%        | HDMI       | 50hz pass-through | No              | also a [MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device as above |  
 | MINI VGA2HDMI | 80%        | HDMI       | 50hz pass-through  | No              | yet another [MS9282](http://en.macrosilicon.com/info.asp?base_id=2&third_id=3) device  |
-
+| OSSC | 50%        | HDMI (video only)       | 50hz pass-through  | Yes              | Does not convert 50hz to 60hz. Output is only video, audio needs separate connection.  |
 
 # Gonbes Notes #
 This board can upscale the image to 800x600 or 1024x768. At 640x480, it solves most scaling problems seen on several displays, so this card is a good way to make the MiST more compatible with many TVs. Caveat of this board is that many cores show an image off-centered, hiding some of the gameplay areas.
