@@ -40,6 +40,7 @@
     * [ColecoVision core](CoreDocColeco)
     * [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy)
     * [Master System core](CoreDocSMS)
+    * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
     * [MSX core](CoreDocMSX)
     * [NES core](CoreDocNES)
     * [PC Engine core](CoreDocPCE)
