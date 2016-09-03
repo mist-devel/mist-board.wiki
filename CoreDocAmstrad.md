@@ -28,7 +28,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 * 4Mo of ROM extension : files with extension from .e00 to .eFF
 * Two disk Drives : |a and |b, with write access
 * High quality Stereo Sound : for humans and dogs
-* High quality VRAM, with switches : by default LowerVRAM 10 and UpperVRAM 11
+* High quality VRAM
 * TV mode : original signal output (see mist.ini scandoubler parameter)
 
 # Controls #
@@ -47,7 +47,7 @@ Known running [games](http://www.cpc-power.com) : 1942 1943, 3D grand prix, A vi
 
 # Demos Compatibility #
 
-Known running [demos](http://cpcrulez.fr/Scene_Demos/index.php) : -Nibou, Buck Demo Micro Escape Demo 7, Bugs party II, Cast premiere (LowerVRAM 00 upperVRAM 01), Cast premiere (LowerVRAM 00 upperVRAM 01), CF Magic demo II, Crawling death demo, Crazy Demo, Dragoon (LowerVRAM 00), Dragoon (LowerVRAM 00), DSS intro v1.2, Genesis Demo, GPA Demo I and II, IFE Demo, JCP Mega Music, Majectic Demo, MCS demos, Murphy I the mega demo, Murphy II Death demo, OFE Tome 1 Little One (LowerVRAM 01), Read Only Advert, Sky demo I (LowerVRAM 00), Sky demo II (LowerVRAM 01), Spaghetti Party II, TBB Demo III (press a key after org), TBB last intro. OFE Tome 1 Little One (LowerVRAM 01), TMS Demo II (compacted one).
+Known running [demos](http://cpcrulez.fr/Scene_Demos/index.php) : -Nibou, Buck Demo Micro Escape Demo 7, Bugs party II, Cast premiere, CF Magic demo II, Crawling death demo, Crazy Demo, Dragoon, DSS intro v1.2, Genesis Demo, GPA Demo I and II, IFE Demo, JCP Mega Music, Majectic Demo, MCS demos, Murphy I the mega demo, Murphy II Death demo, OFE Tome 1 Little One (LowerVRAM 01), Read Only Advert, Sky demo I, Sky demo II, Spaghetti Party II, TBB Demo III, TBB last intro. OFE Tome 1 Little One, TMS Demo II (compacted one).
 
 # Utils Compatibility #
 
