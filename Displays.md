@@ -11,7 +11,8 @@ Please note in the comment column of single cores/video modes are not supported.
 | Eizo Flexscan MX1905| 19" 1280x1024 | 90%        | Yes      | No       |  |
 | Dell 1908FP | 19" 1280x1024 | 90%        | Yes      | No        |              |
 | NEC LCD 1525V | 15" 1024x768 | 40%        | No       | No        |              |
-| ASUS VE248H | 24" 1920x1080 | 95%        | Yes       | Yes        | Displays all cores without problems (even the SMS and GB one) |
+| ASUS VE248H | 24" 1920x1080 | 95%        | Yes       | No        | Displays all cores without problems (even the SMS and GB one) |
+| Eizo Flexscan M1700| 17" 1280x1024 | 95%        | Yes      | No       |Displays all cores without problems (even the SMS and GB one)  |
 
 
 # HDMI / upscaling options #
