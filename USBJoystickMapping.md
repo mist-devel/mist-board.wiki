@@ -13,7 +13,6 @@ For defining mappings, they are arranged into an array of 16 values:
 | `right` | `left` | `down` | `up` | `A` | `B` | `SELECT` | `START` | `X` | `Y` | `L` | `R` | `L2` | `R2` | `L3` | `R3` |
 |:------|:-----|:-----|:---|:----|:----|:---------|:--------|:----|:----|:----|:----|:-----|:-----|:-----|:-----|
 
-(technical note - least significant bit is on the left in this table, 0x01 = right)
 
 At time of writing, the available cores will only use the first two sets of buttons (directions, two buttons, select, start), but the rest can be used for additional functionality by being bound to keyboard shortcuts (in particular X, L, and R), [as described here](JoystickShortcuts).
 
