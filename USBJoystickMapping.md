@@ -3,7 +3,7 @@
 The MiST features a _virtual gamepad_ that USB controllers translate to, in order to standardize the many different existing gamepad layouts. It will accept devices that support HID with a default mapping, that can be overridden via the mist.ini file. 
 
 This virtual gamepad features the following:
-  * **Four directions** (right, left, down, up)
+  * Directions: `right`, `left`, `down`, `up`
   * **`A`**, **`B`**, **`Select`**, and **`Start`** buttons
   * **`X`**, **`Y`**, **`L`**, and **`R`** buttons
   * **`L2`**, **`R2`**, **`L3`**, and **`R3`** buttons
