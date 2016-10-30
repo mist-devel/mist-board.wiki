@@ -14,7 +14,12 @@ For defining mappings, they are arranged into an array of 16 values:
 |:------|:-----|:-----|:---|:----|:----|:---------|:--------|:----|:----|:----|:----|:-----|:-----|:-----|:-----|
 
 
-At time of writing, the available cores will only use the first two sets of buttons (directions, two buttons, select, start), but the rest can be used for additional functionality by being bound to keyboard shortcuts (in particular X, L, and R), [as described here](JoystickShortcuts).
+At time of writing, the available cores will only use the first two sets of buttons (directions, two buttons, select, start), 
+
+| `right` | `left` | `down` | `up` | `A` | `B` | `SELECT` | `START` | 
+|:--------|:-------|:-------|:-----|:----|:----|:---------|:--------|
+
+The rest can be used for additional functionality by being bound to keyboard shortcuts (in particular X, L, and R), [as described here](JoystickShortcuts).
 
 # Default mapping #
 
