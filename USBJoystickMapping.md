@@ -1,6 +1,6 @@
 # Overview #
 
-The MiST supports several common USB joysticks and gamepads (mostly anything with standard HID support). These come in many shapes and their buttons aren't always conveniently allocated, so to standardize how joysticks are handled the MiST features a _virtual gamepad_ that the hardware translates to. You can choose to override the mapping through use of the mist.ini file.
+To standardize how joysticks are handled the MiST features a _virtual gamepad_ that the hardware translates to. MiST will accept most gamepads that support USB HID with a default mapping, which you can choose to override via the mist.ini file. 
 
 This virtual gamepad is similar to a SNES/PS1 gamepad with these elements:
   * **Four directions** (right, left, down, up)
