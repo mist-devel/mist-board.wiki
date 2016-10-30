@@ -8,7 +8,7 @@ The MIST board is built around a so-called FPGA chip with "cores" written in HDL
 
 They are essentially a custom microchip used to build a System-On-a-Chip on demand.
 
-Nornally creating microchips requires a large factory and schematics of the hardware. This led to the development languages to describe schematics (HDL) and tools to prototype chip designs before they are "baked" onto silicon (at which point they can no longer be changed). These tools are programmable chips such as FPGAs.
+Nornally creating microchips requires a large factory and schematics of the hardware. This led to the development languages to describe schematics (HDL) and tools to prototype chip designs before they are "baked" onto silicon of an ASIC (at which point they can no longer be changed). These tools are programmable chips such as FPGAs.
 
 Recently the price of FPGAs has gone down significantly, at which point it is cheaper to sell devices with an FPGA inside rather than producing dedicated chips. Each units is more expensive but they cost less to build and are upgradeable. Also the availability of free HDL development tools, and HDL code for most cores being open source  means that each device can be its own development kit -allowing anybody to tinker.
 
