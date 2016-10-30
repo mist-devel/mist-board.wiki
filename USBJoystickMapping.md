@@ -4,13 +4,13 @@ The MiST features a _virtual gamepad_ that USB controllers translate to, in orde
 
 This virtual gamepad is similar to a SNES/PS1 gamepad with these elements:
   * **Four directions** (right, left, down, up)
-  * **A**, **B**, **Select**, and **Start** buttons
-  * **X**, **Y**, **L**, and **R** buttons
-  * **L2**, **`R2`**, **L3**, and **`R3`** buttons
+  * **`A`**, **`B`**, **`Select`**, and **`Start`** buttons
+  * **`X`**, **`Y`**, **`L`**, and **`R`** buttons
+  * **`L2`**, **`R2`**, **`L3`**, and **`R3`** buttons
 
 These are arranged into an array of 16 values:
 
-| right | left | down | up | `A` | `B` | `SELECT` | `START` | `X` | `Y` | `L` | `R` | `L2` | `R2` | `L3` | `R3` |
+| `right` | `left` | `down` | `up` | `A` | `B` | `SELECT` | `START` | `X` | `Y` | `L` | `R` | `L2` | `R2` | `L3` | `R3` |
 |:------|:-----|:-----|:---|:----|:----|:---------|:--------|:----|:----|:----|:----|:-----|:-----|:-----|:-----|
 
 (technical note - least significant bit is on the left in this table, 0x01 = right)
