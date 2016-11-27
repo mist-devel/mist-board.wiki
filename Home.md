@@ -19,6 +19,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|27-Oct-2016 | New core: [TRS-80 Model I](http://www.atari-forum.com/viewtopic.php?f=101&t=30634) |
 |31-Aug-2016 | New core: [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |
 |29-Jul-2016 | New core: [Commodore C16](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) |
 |23-May-2016 | New core: [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST) |
