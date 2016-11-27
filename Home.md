@@ -1,14 +1,19 @@
 ## One Chip to Rule them All ##
 
+For discussion forums, find us at [Atari-Forum](http://www.atari-forum.com/viewforum.php?f=101).
+
 Get your own MIST board e.g. from [Lotharek in Poland](http://lotharek.pl/product.php?pid=96),  [Dragonbox shop in Germany](https://www.dragonbox.de/de/285-mist-fpga-konsolen.html), [Amedia France](http://amiga.amedia-computer.com/index.php/catalogue/infos/3/9/ACF_MISTMIDIDB9) or [Amigastore in Spain](http://amigastore.eu/en/318-mist-fpga-computer.html)!
 
 The MIST board was designed to implement classic 16 bit computers like the Amiga, Atari ST(E), Apple Macintosh or the Acorn Archimedes as a System-on-a-Chip using modern hardware. But it equally well supports 8 bit systems like the Atari XL, ZX81, ZX Spectrum, C64, Atari VCS, Atari 5200, Colecovision, Apple II, Sega Master System, Nintendo Gameboy, Nintendo NES, Odyssey2 and many many more ...
 
 The MIST board is not about emulation. It's about the [re-implementation of the original hardware itself in so-called FPGAs](WhatIsThis).
 
+
 Videos (click to view):
 
 <a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a><a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
+
+
 
 ### Latest news ###
 
