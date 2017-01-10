@@ -1,4 +1,4 @@
-# Component (YPbPr) Cable #
+# Component (YPbPr, RGsB) Cable #
 
 The MIST can be connected to a TV or Monitor via a Component (aka YPbPr) cable. This must
 be supported by the running core and the core must generate a compliant 
@@ -27,3 +27,6 @@ Cable can be either 3xRCA or SCART(for some TVs supporting YPbPr input).
 ### Schematic ###
 Circuit is very simple and can be placed inside the VGA connector case.
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/mist_ypbpr.png' title='mapper supprot' width='640px' />
+
+### Note ###
+Tests show the same cable can be used for RGsB (Sync-On-Green) signal with compatible TV/Monitos. RGsB signal is fully compatible with cores providing RGB 15KHz/31KHz and doesn't require ypbpr=1 setting.
