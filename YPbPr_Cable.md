@@ -22,7 +22,7 @@ Please refer to the core documentation for more details (see the links on the ri
 
 ## The cable ##
 
-Cable can be either 3xRCA or SCART(for some TVs supporting YPbPr input).
+Cable can be either 3xRCA or SCART(for some TVs supporting YPbPr input). Circuit is very simple and can be placed inside the VGA connector case.
 
 ### Schematics ###
 
