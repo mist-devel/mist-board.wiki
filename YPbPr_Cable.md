@@ -1,0 +1,29 @@
+# Component (YPbPr) Cable #
+
+The MIST can be connected to a TV or Monitor via a Component (aka YPbPr) cable. This must
+be supported by the running core and the core must generate a compliant 
+YPbPr signal with the appropriate composite sync signal. The video signal must be one of standard signals: 480i60, 480p60, 576i50, 576p50, 720p50, 720p60, 1080i50, 1080i60. Advantage of this connection is support for both 15KHz and 31KHz video (and higher), thus cores can provide both low resolution and flicker free high resolution video without using intermediate scalers or switchers.
+
+## Core support ##
+
+The generation of a Component (YPbPr) compliant signal is typically enabled by the following line in the MIST.INI:
+
+```
+ypbpr=1
+```
+
+Only cores updated with special module can support YPbPr video. Other cores will simply ignore this settings.
+## Cores supporting YPbPr: ##
+```
+list will be added later after additional tests.
+```
+
+Please refer to the core documentation for more details (see the links on the right).
+
+## The cable ##
+
+Cable can be either 2xRCA or SCART(for some TVs supporting YPbPr input).
+
+### Schematics ###
+
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/mist_ypbpr.png' title='mapper supprot' width='640px' />
