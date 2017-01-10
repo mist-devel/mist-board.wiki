@@ -22,8 +22,8 @@ Please refer to the core documentation for more details (see the links on the ri
 
 ## The cable ##
 
-Cable can be either 3xRCA or SCART(for some TVs supporting YPbPr input). Circuit is very simple and can be placed inside the VGA connector case.
+Cable can be either 3xRCA or SCART(for some TVs supporting YPbPr input).
 
-### Schematics ###
-
+### Schematic ###
+Circuit is very simple and can be placed inside the VGA connector case.
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/mist_ypbpr.png' title='mapper supprot' width='640px' />
