@@ -7,6 +7,7 @@ Overall the file should contain a "mist" tag at the top:
 ```
 [mist]
 scandoubler_disable=0
+ypbpr=0
 mouse_boot_mode=0
 joystick_ignore_hat=0
 key_remap=04,05
@@ -29,6 +30,10 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
 For more details see ScartCable.
+
+## ypbpr ##
+
+If set to 1, some cores will enable component (YPbPr) video output. For more details see YPbPr/RGsB cable.
 
 ## mouse\_boot\_mode ##
 
