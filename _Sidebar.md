@@ -56,7 +56,7 @@
     * [USB real-time clock](UsbRtc)
     * [Adding a power DC jack](PwrDcJack)
     * [SCART TV cable](ScartCable)
-    * [Component cable](YPbPr_Cable)
+    * [YPbPr/RGsB cable](YPbPr_Cable)
   * **For Core Developers**
     * [Developing for MiST](HowToDevelopForTheMist)
     * [How to compile cores](HowToCompileTheCore)
