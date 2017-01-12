@@ -23,6 +23,7 @@ SAM Coupe
 Apogee
 Specialist
 Vector 06C
+NES
 Other cores will get support later - check their status in respective repositories.
 ```
 
