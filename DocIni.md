@@ -55,3 +55,15 @@ key_remap=05,04
 ```
 
 This makes key 04 to be reported as key 05 and vice versa.
+
+# Per core settings override #
+Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name and new value for desired setting.
+Hardcoded names for specific cores: MINIMIG, ST, PACE, ARCHIE. For 8bit cores use names you see on main page of OSD on the left vertical stripe.
+
+example:
+```
+[minimig]
+scandoubler_disable=1
+```
+
+"mist" section should be the first section in INI!
