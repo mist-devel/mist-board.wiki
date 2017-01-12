@@ -15,7 +15,15 @@ ypbpr=1
 Only cores updated with special module can support YPbPr video. Other cores will simply ignore this settings.
 ## Cores supporting YPbPr: ##
 ```
-list will be added later after additional tests.
+Menu
+Commodore 64
+ZX Spectrum
+BK0011M
+SAM Coupe
+Apogee
+Specialist
+Vector 06C
+Other cores will get support later - check their status in respective repositories.
 ```
 
 Please refer to the core documentation for more details (see the links on the right).
