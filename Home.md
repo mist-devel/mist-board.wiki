@@ -19,6 +19,8 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|30-Jan-2016 | New core: [Galaga] (http://www.atari-forum.com/viewtopic.php?f=101&t=31112) |
+|15-Jan-2016 | New core: [Sega Genesis/Megadrive (beta)] (http://www.atari-forum.com/viewtopic.php?f=101&t=31029) |
 |27-Oct-2016 | New core: [TRS-80 Model I](http://www.atari-forum.com/viewtopic.php?f=101&t=30634) |
 |31-Aug-2016 | New core: [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |
 |29-Jul-2016 | New core: [Commodore C16](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) |
@@ -51,8 +53,8 @@ Start with these; more pages and details are available inside the wiki.
 ## Available cores ##
 [Current Status](CoreStatus)
   * 20 Computers
-  * 10 Consoles
-  * 6 Arcade games
+  * 11 Consoles
+  * 7 Arcade games
 
 
 ## Hardware ##
