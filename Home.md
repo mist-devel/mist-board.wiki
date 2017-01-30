@@ -52,7 +52,7 @@ Start with these; more pages and details are available inside the wiki.
 
 ## Available cores ##
 [Current Status](CoreStatus)
-  * 20 Computers
+  * 22 Computers
   * 11 Consoles
   * 7 Arcade games
 
