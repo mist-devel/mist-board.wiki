@@ -53,6 +53,7 @@ Single-game arcade boards
 | **System** | **Docs** | **Binary URL** |
 |:-----------|:---------|:---------------|
 | Frogger    | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade) |
+| Galaga     | TBA | [binaries](https://github.com/sorgelig/Galaga_MIST/tree/master/releases) |
 | Galaxian   | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/galaxian) |
 |Moon Patrol | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/mpatrol) |
 | Pacman     | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pacman) |
