@@ -21,6 +21,7 @@
 | Commodore 16 | [documentation](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [FPGATED](https://hackaday.io/project/11460-fpgated) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
+| Mattel Aquarius| TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |  |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
