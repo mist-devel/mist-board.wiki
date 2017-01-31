@@ -20,6 +20,7 @@ Videos (click to view):
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
 |30-Jan-2017 | New core: [Galaga] (http://www.atari-forum.com/viewtopic.php?f=101&t=31112) |
+|21-Jan-2017 | New core: [Commodore PET] (http://www.atari-forum.com/viewtopic.php?f=101&t=30651) |
 |15-Jan-2017 | New core: [Sega Genesis/Megadrive (beta)] (http://www.atari-forum.com/viewtopic.php?f=101&t=31029) |
 |27-Oct-2016 | New core: [TRS-80 Model I](http://www.atari-forum.com/viewtopic.php?f=101&t=30634) |
 |31-Aug-2016 | New core: [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |
