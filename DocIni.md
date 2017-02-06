@@ -8,6 +8,9 @@ Overall the file should contain a "mist" tag at the top:
 [mist]
 scandoubler_disable=0
 ypbpr=0
+keep_video_mode=0
+reset_combo=0
+keyrah_mode=0
 mouse_boot_mode=0
 joystick_ignore_hat=0
 key_remap=04,05
@@ -34,6 +37,23 @@ For more details see ScartCable.
 ## ypbpr ##
 
 If set to 1, some cores will enable component (YPbPr) video output. For more details see YPbPr/RGsB cable.
+
+## keep_video_mode ##
+
+If set to 1, YPbPr and/or Scandoubler modes will be preserved between cores till reset button is pressed (either on MiST board, or hard reset key combination).
+
+## reset_combo ##
+
+Choose key combination for reset:
+```
+0 - LCtrl-LAlt-RAlt
+1 - LCtrl-LGui-RGui (Ctrl-LAmiga-RAmiga)
+2 - LCtrl-LAlt-Delete
+```
+
+## keyrah_mode ##
+
+If set to 0 then keyrah v2 converter will have special tweaks for convenient usage in Minimig and other cores. Please note it requires ISO US/UK type of keyboard (with two blank keys). For ANSI and localized keyboards set this option to 1 to disable all keyrah tweaks.
 
 ## mouse\_boot\_mode ##
 
