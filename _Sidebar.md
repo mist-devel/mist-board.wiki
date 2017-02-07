@@ -15,7 +15,7 @@
     * [Projects it is based on](ContriButions)
   * **User Guides of MiST cores**
     * [Current status](CoreStatus)
-    * [Joy/Keyboard Shortcuts](JoystickShortcuts)
+    * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
     * [Atari ST core / Getting Started](GettingStarted)
       * [How the core works](HowTheAtariStCoreWorks)
       * [MIDI support](Midi)
