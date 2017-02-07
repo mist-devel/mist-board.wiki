@@ -37,3 +37,9 @@ To disable the above joystick mappings, set the following in mist.ini:
 ```
 joystick_disable_shortcuts=1
 ```
+
+# On-board Buttons #
+Besides their main functions, middle and right buttons have additional functions:
+
+1. Switch between 15KHz(TV) and 31KHz(Scandoubler) video modes: Hold the middle button pressed for more than 2 seconds.
+1. Switch between RGB and YPbPr modes: While keeping middle button pressed press and release the right button. Right button should be pressed within 2 seconds interval, otherwise (1) will be triggered.
