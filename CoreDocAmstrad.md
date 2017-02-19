@@ -29,6 +29,8 @@ You can then enter **run"file.bas** to run the choosen executable.
 * Two disk Drives : |a and |b, with write access
 * High quality Stereo Sound : for humans and dogs
 * High quality VRAM
+* Monochrome mode
+* Scanlines mode
 * TV mode : original signal output (see mist.ini scandoubler parameter)
 
 # Controls #
