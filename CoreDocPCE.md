@@ -13,7 +13,7 @@ This page has operating instructions for the PC Engine core.
 At the moment, this core only supports reading files from the SD root.
 It is thus recommended to use it on its own SD card to make it easier to select rom files.
 
-Copy the `*`.rbf file at the root of the SD card.
+Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
 
 Also copy the config file "FPGAPCE.CFG" provided in the binary distribution (this should go in the SD root). Select the file that fits your setup (e.g. NTSC if using an LCD display that expects 60hz). The config can be changed later, but the file must already exist to save it.
