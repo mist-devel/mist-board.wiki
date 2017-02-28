@@ -5,6 +5,7 @@ This page has operating instructions for the PC Engine core.
 # Links #
 
   * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/pcengine)
+  * [Source code](https://github.com/robinsonb5/FPGAPCE)
   * [RetroRamblings releases](http://retroramblings.net/?page_id=965)
 
 
