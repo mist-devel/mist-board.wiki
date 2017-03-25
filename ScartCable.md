@@ -72,6 +72,8 @@ from noise.
 
 [PDF](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.pdf)
 
+Warning: This drawn VGA-layout doesn't correspond to similar layouts and is probably wrong. The numbers are right, but pin 6 should not be drawn sunk but sticking out.
+
 ## Converting similar cables ##
 
 Various similar SCART-to-VGA cables can be found on auction and shopping sites using the "SCART VGA cable" search phrase. Most of these cables are configured to allow to connect equipment like DVD players with SCART output to devices with VGA input (e.g. projectors). These cables are **not compatible** with the MIST SCART use case since SCART uses separate pins for input and output and a SCART-to-VGA cable differs in direction from a VGA-to-SCART cable. Also the usage of the composite sync and RGB detect signals differ.
