@@ -6,6 +6,7 @@ Overall the file should contain a "mist" tag at the top:
 
 ```
 [mist]
+led_animation=0
 scandoubler_disable=0
 ypbpr=0
 keep_video_mode=0
@@ -33,6 +34,10 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
 For more details see ScartCable.
+
+## led_animation ##
+
+If set to 1, the four LEDs on the bottom side of the MIST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
 
 ## ypbpr ##
 
