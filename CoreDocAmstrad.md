@@ -29,9 +29,11 @@ You can then enter **run"file.bas** to run the choosen executable.
 * Two disk Drives : |a and |b, with write access
 * High quality Stereo Sound : for humans and dogs
 * High quality VRAM
+* Video chip : CRTC1 or CRTC0, some demos are running only with one of them (CRTC1 by default)
 * Monochrome mode
 * Scanlines mode
 * TV mode : original signal output (see mist.ini scandoubler parameter)
+* MEM_wr : for capricious games, does tickle Z80's MEM_wr speed (normaly slow, quick by default)
 
 # Controls #
 
