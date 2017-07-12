@@ -45,7 +45,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 
 ## Known issues ##
 
-Some VGA does detect FPGAmstrad resolution just if pixels are ligther, so I turn them lighter during start of engine. Normaly a press into reset button (the one front the sdcard entry) does solve directly this problem (you can also turn on screen before MiST-board with this sort of screens)
+Some VGA does detect FPGAmstrad resolution just if pixels are ligther, so I turn them lighter during start of engine. Normaly a press into reset button (the one front the sdcard entry) does solve directly this problem (you can also turn on screen before MiST-board with this sort of screens). Using [core Menu](http://github.com/mist-devel/mist-binaries/tree/master/cores/menu) does also solve this problem.
 
 # Games Compatibility #
 
