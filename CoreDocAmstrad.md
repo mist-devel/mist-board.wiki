@@ -43,10 +43,6 @@ You can then enter **run"file.bas** to run the choosen executable.
   * _Page up_ will reset the Amstrad (it's my mute key...)
   * _space_ during _Page up_ will reset the Amstrad using another ROM extension set : files with extension from .f00 to .fFF
 
-## Known issues ##
-
-Some VGA does detect FPGAmstrad resolution just if pixels are ligther, so I turn them lighter during start of engine. Normaly a press into reset button (the one front the sdcard entry) does solve directly this problem (you can also turn on screen before MiST-board with this sort of screens). Using [core Menu](http://github.com/mist-devel/mist-binaries/tree/master/cores/menu) does also solve this problem.
-
 # Games Compatibility #
 
 Take a look at [Markus game base test result for r005.2](http://github.com/renaudhelias/CoreAmstrad/tree/master/MarkusGameBaseTestbench) : about 1177 cool games pre-selected and tested ok !
