@@ -34,7 +34,7 @@ First you have to prepare the SD card. Place the following files in the root dir
 
   * [The early Atari ST FPGA core (core.rbf) for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or
   * [The Atari ST FPGA core for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_160603.rbf)
-  * ~~[A (Emu-)TOS rom image (tos.img)](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/tos.img)~~ (some recent cores fail with EmuTOS, please use standard TOS instead until this is fixed)
+  * [A (Emu-)TOS rom image (tos.img)](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/tos.img) (latest EmuTOS works fine on the MiST)
   * A TOS image, preferably TOS 2.06 e.g. from [here](http://www.atariworld.org/tos-rom/). You need to rename it to `tos.img`
   * [A default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st)
 
