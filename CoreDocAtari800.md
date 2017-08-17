@@ -3,9 +3,9 @@
 This page has operating instructions for the Atari 800 core.
 
 # Links #
-  * [Core binaries (use latest date)](http://www.scrameta.net/autobuild/)
-  * [Official core manual](http://www.scrameta.net/Atari%20800%20FPGA%20Manual.pdf)
-  * [Source code](http://www.scrameta.net/atarixlfpga_svn/trunk/)
+  * [Core binaries (use latest date)](http://ssh.scrameta.net/autobuild/)
+  * [Official core manual](http://ssh.scrameta.net/Atari%20800%20FPGA%20Manual.pdf)
+  * [Source code](http://ssh.scrameta.net/atarixlfpga_svn/trunk/atari_800xl/)
   * [Author's home page](http://www.scrameta.net/)
   * [Thread at AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/)
 
