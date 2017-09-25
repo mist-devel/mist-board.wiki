@@ -6,16 +6,23 @@ Overall the file should contain a "mist" tag at the top:
 
 ```
 [mist]
-led_animation=0
-scandoubler_disable=0
-ypbpr=0
-keep_video_mode=0
-reset_combo=0
 keyrah_mode=0
+scandoubler_disable=0
 mouse_boot_mode=0
 joystick_ignore_hat=0
+joystick_ignore_osd=0
+joystick_disable_shortcuts=0
+joystick0_prefer_db9=0
+key_menu_as_rgui=0
+reset_combo=0
+ypbpr=0
+keep_video_mode=0
+led_animation=0
 key_remap=04,05
 key_remap=05,04
+hid_button_remap=
+joystick_remap=
+joy_key_map=
 ```
 
 Comments can be added after each setting by using ; e.g.:
@@ -34,6 +41,11 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
 For more details see ScartCable.
+
+## joystick0_prefer_db9 ##
+
+If set to 1, it disables joystick0 reordering. Default value is 0.
+Joystick reordering is used when one or more USB joystick devices are detected, and it moves any DB9 - connected devices to joystick numbers 3, 4, etc. When this setting is enabled, it allows use of a real Amiga DB9 mouse even if USB devices are present.
 
 ## led_animation ##
 
