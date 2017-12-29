@@ -57,6 +57,9 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | **Sun SPARCStation** |          |                              |             |
 | TEMLib        |[Link]( http://temlib.org/site/) | <a href='http://temlib.org/site/?page_id=10'>yes</a> |             |
 |               |          |                              |             |
+| **Z1013**     |          |                              |             |
+| redz0mb1e     | [Link](https://www.mikrocontroller.net/articles/Retrocomputing_auf_FPGA) | yes/GPL | <font color='green'>Has been ported to the MIST</font> |
+|               |          |                              |             |
 | **ZX Spectrum** |          |                              |             |
 | ZX Spectrum on FPGA | [Link](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 | Speccy 2010   | [Link](http://code.google.com/p/speccy2010/) | yes                          |             |
