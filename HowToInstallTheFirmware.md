@@ -21,7 +21,7 @@ No, with a flash update you cannot bring the MIST into a state where it cannot b
 
 The easiest way to update the IO controller is via the OSD menu of the Minimig or Atari/MIST core. This requires a working Minimig setup. In order to update via the OSD the following steps are required:
 
-  1. Place the _firmware.upd_ on the SD card
+  1. Place the _firmware.upg_ on the SD card
   1. Boot into Minimig or Atari MIST
   1. Open the OSD (F12)
     * On the Minimig go into the Misc menu (press right key two times) and select "Firmware"
