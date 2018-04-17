@@ -1,103 +1,91 @@
-# Introduction #
+This page covers the initial setup of a MIST FPGA board.
 
-This page will tell you how to do the initial setup of your MiST FPGA board. It explains how to setup a SD card to boot into an Atari ST or Amiga setup for the first time. Afterwards you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
+# What You Need
 
-# Video tutorials #
+To set up your board, you will need:
 
-<a href='https://www.youtube.com/watch?v=CVq_jzj_u8U' target='_blank'><img src='https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg'/></a><a href='http://www.youtube.com/watch?feature=player_embedded&v=-j5NgsOtkAM' target='_blank'><img src='https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg'/></a>
+* The MiST board itself.
+* A USB keyboard.
+* A micro USB phone charger, or a micro USB cable connected to a USB hub or computer.
+* An FAT-formatted SD or SDHC card, at least 1GB.
+* A VGA screen and cable.
 
-# What you need #
+For potential compatibility issues, see the [peripherals wiki page](https://github.com/mist-devel/mist-board/wiki/Peripherals).
 
-The MIST board was designed for simplicity. Getting it up and running is thus pretty easy. First of all you'll need a few additional things.
+# 1. Prepare the SD card
 
-Mandatory:
+To set up your MiST FPGA board for the first time, we recommend using an Atari ST setup. Afterwards, you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
 
-  * The MIST board
-  * A USB keyboard
-  * A micro USB phone charger for power supply (a micro USB cable connected to a USB hub or PC also works)
-  * An SD or SDHC card (at least 1GB recommended)
-  * A VGA screen
+You need to place three files in the root directory of your FAT-formatted SD card:
 
-Optional:
+* `core.rbf`, the Atari ST FPGA core. Choose the appropriate one based on when you got your MiST: [for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or [for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_160603.rbf).
 
-  * A USB mouse
-  * A classic Atari style joystick or USB joystick or gamepad
-  * A set of PC speakers
+> **A note about the Atari ST core versions:** The MIST board uses permanently-installed firmware in on-board flash as well as the FPGA core file on the SD card. If the versions of the firmware and the core differ too much, then the core may not boot. There have been two firmware versions installed on MiST boards before shipment, which is why there are two options for the core. Boards with the newer firmware from April 2015 started shipping in May 2015.
 
-For potential compatibility issues see the [peripherals wiki page](https://github.com/mist-devel/mist-board/wiki/Peripherals).
+* `tos.img`, the ATARI ST operating system. You can use the latest [EmuTOS](https://sourceforge.net/projects/emutos/files/emutos/) or [a real TOS image](http://www.atariworld.org/tos-rom/). TOS 1.00, 1.02, 1.04, and 2.06 will all work in any language. Please note that copyright still applies to real TOS images.
+* `disk_a.st`, [a default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st). Without a floppy disk enabled, booting may be very slow. TOS will automatically recognize this file and boot times will be much faster.
 
-# Preparations #
+Optionally, you can also include:
 
-First you have to prepare the SD card. Place the following files in the root directory of a standard FAT formatted SD card. You can choose to do a Atari ST or Amiga setup. It's recommanded to do the initial test with the Atari ST setup since all the required files are available for download below. The Amiga setup requires copies of copyrighted files.
+* `system.fnt`, [the Atari font file](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt), if you want to use it for initial boot messages. Otherwise, it will use the same font as the on-screen display.
 
-## Atari ST ##
+Make sure to name the files exactly as listed above: `core.rbf`, `tos.img`, `disk_a.st`, and optionally `system.fnt`.
 
-  * [The early Atari ST FPGA core (core.rbf) for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or
-  * [The Atari ST FPGA core for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_160603.rbf)
-  * [A (Emu-)TOS rom image (tos.img)](https://sourceforge.net/projects/emutos/files/emutos/) (latest EmuTOS works fine on the MiST)
-  * A TOS image, preferably TOS 2.06 e.g. from [here](http://www.atariworld.org/tos-rom/). You need to rename it to `tos.img`
-  * [A default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st)
+# 2. Connect the Components
 
-## The pre-installed firmware version ##
+Once your SD card is ready, connect the components in the following order:
 
-The MIST board uses a permanently installed firmware in on-board flash as well as the called FPGA core file on SD card. Since both parts evolve over the time they need to be from roughly the same time. If the versions of the firmware and the core differ too much then the core may not boot (but no harm will/can be done).
+1. Insert the SD card into the MIST.
+2. Connect the VGA screen and USB keyboard.
+3. Connect the micro USB power source.
+4. Switch the board on.
 
-Up to now two firmware versions have been installed in MIST boards before shipment.
+It should boot into the Atari ST desktop or into the kickstart splash screen.
 
-If you purchased your board before May 2015 or if you got an older board from the third party you need to use the [early core](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) mentioned for your first tests.
+If you used the wrong core, the video output may be broken or the core may not boot at all, but it will not damage your board at all. To fix it, replace the wrong core on the SD card with the correct version.
 
+For other issues, check out the [troubleshooting page](Troubleshooting.md).
 
-Since May 2015 Lotharek started to flash boards with a firmware from April 2015. That version requires a [more recent core](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_150708_r1202.rbf). You need to rename this core to `core.rbf` before placing it on the SD card.
+# 3. Update the Firmware and Core
 
-It doesn't cause any harm if you confuse the core versions. They'll just not boot and you'll probably get a messed video output. Replace the wrong core with the correct version and you'll be fine again. Technically all boards are the same and once you are successful with your initial tests you may update any board to the latest firmware and latest core. You can always check the firmware version by opening the OSD (by pressing F12) and then selecting "Firmware & Core". This will show the installed firmware version under "ARM s/w ver." as depiced below.
+Once you've verified that your board is working and the Atari ST boots, you can update your board to the latest firmware and core. All boards are physically the same, so you can update regardless of the initial core you used.
 
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/osd_fw_ver.jpg' title='OSD Firmware version' />
+You can find some information about the updates and changes in [the firmware and core changelog thread](http://www.atari-forum.com/viewtopic.php?f=101&t=26513).
 
-The Atari [system.fnt](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt) can optionally be placed on the SD card and will then be used for initial boot messages (otherwise the same font as for the OSD is being used).
+### Firmware
 
-You may also replace the EmuTOS image with a real TOS image. Any language of version [TOS 1.00, TOS 1.02, TOS 1.04 or TOS 2.06](http://www.atariworld.org/tos-rom/) should also work. Please be aware that copyright still applies to these.
+You can check your current firmware version by opening the on-screen display (OSD) with `F12` and selecting `Firmware & Core`.
 
-Booting may be very slow with no floppy disk enabled/inserted. This you should put https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st also onto the SD card. TOS will automatically pick this up and boot times will be much faster.
+![Checking the firmware version](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/osd_fw_ver.jpg)
 
+This displays the installed firmware version after `ARM s/w ver.`, as above.
 
-# Setup #
+To upgrade your firmware:
 
-Insert the SD card into the MIST. Connect VGA screen and USB keyboard. Finally connect the phone charger.
+1. Download [the latest firmware](https://github.com/mist-devel/mist-binaries/tree/master/firmware), which will have the highest revision number.
+2. Rename the `.upg` file to `firmware.upg` and upload it to your SD card.
+3. Boot into your Atari ST setup and go to the `Firmware & Core` submenu.
+4. Select `Update` and follow the instructions.
 
-# Go! #
+You can find more detail in [How to Install the Firmware](https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware).
 
-Switch the board on. It should boot into the Atari ST desktop or into the kickstart splash screen.
+### Core
 
-# Troubleshooting #
+To upgrade your Atari ST core:
 
-The board doesn't boot? Please read about [Troubleshooting](Troubleshooting.md)
+1. Download [the latest core](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist), which will have the highest revision number.
+2. Rename the file to `core.rbf` and upload it to your SD card, replacing the existing `core.rbf`.
 
-# Upgrade to the latest version #
-
-Now that you veryfied that the board is working and the Atari ST boots it's time to upgrade your board to the latest firmware and core. The latest firmware is the one with the highest revision number found at
-
-https://github.com/mist-devel/mist-binaries/tree/master/firmware
-
-To update the firmware rename the latest version to `firmware.upg` and put it onto your sd card. Boot into your Atari ST or Amiga setup and go to the `Firmware & Core` submenu, select `Update` and follow the instructions. For details can be found at HowToInstallTheFirmware.
-
-To use e.g. the latest Atari ST core is the one with the highest revision number found at
-
-https://github.com/mist-devel/mist-binaries/tree/master/cores/mist
-
-To replace the core simply rename the new version to `core.rbf` and replace the old version already on your SD card.
-
-Some information about the updates and changes these bring can be found at
-
-[the firmware and core changelog thread](http://www.atari-forum.com/viewtopic.php?f=101&t=26513).
-
-# Things to do next #
+# Next Steps
 
 Once the board works there are many things to explore:
 
-  * Connect a USB keyboard and press F12 (or the menu key) to explore the on screen display (OSD)
-  * Press the "NumLock" key to cycle through mouse and joystick emulation (use the cursor keys for this)
-  * Connect a USB mouse
-  * Connect speakers
-  * Add floppy disk images (.st format for the Atari ST and .adf files for the Amiga) to the SD card and select them via the OSD
-  * Visit the [MIST section in the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101), or
-  * visit the [MIST thread in the Minimig Forum](http://www.minimig.net/viewtopic.php?f=3&t=546)
+* Press `F12` or the menu key on the connected keyboard to explore the on-screen display.
+* Connect a USB mouse or speakers.
+* Explore [other MIST cores](https://github.com/mist-devel/mist-board/wiki/CoreStatus).
+* Visit the [MIST section in the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101).
+* Visit the [MIST thread in the Minimig Forum](http://www.minimig.net/viewtopic.php?f=3&t=546).
+
+If you prefer video tutorials, you can check out:
+
+[![What is the MiST FPGA computer?](https://i.ytimg.com/vi/CVq_jzj_u8U/mqdefault.jpg)](https://www.youtube.com/watch?v=CVq_jzj_u8U)[![MiST FPGA computer first time guide](https://i.ytimg.com/vi/-j5NgsOtkAM/mqdefault.jpg)](http://www.youtube.com/watch?v=-j5NgsOtkAM)
