@@ -33,7 +33,7 @@ You can then enter **run"file.bas** to run the choosen executable.
 * Monochrome mode
 * Scanlines mode
 * TV mode : original signal output (see mist.ini scandoubler parameter)
-* MEM_wr : for capricious games, does tickle Z80's MEM_wr speed (normaly slow, quick by default)
+* WAIT_n : for capricious games, does tickle Z80's instructions speed (normaly slow, quick by default)
 
 # Controls #
 
