@@ -4,7 +4,7 @@ For discussion, find us at [Atari-Forum](http://www.atari-forum.com/viewforum.ph
 
 Get your own MIST board from [Lotharek](https://lotharek.pl/productdetail.php?id=45)!
 
-The MIST board was designed to implement classic 16 bit computers like the Amiga, Atari ST(E), Apple Macintosh or the Acorn Archimedes as a System-on-a-Chip using modern hardware. But it equally well supports 8 bit systems like the Atari XL, ZX81, ZX Spectrum, C64, Atari VCS, Atari 5200, Colecovision, Apple II, Sega Master System, Nintendo Gameboy, Nintendo NES, Odyssey2 and many many more ...
+The MIST board was designed to implement classic 16 bit computers like the Amiga, Atari ST(E) or the Apple Macintosh (and even early 32 bit computers like the Acorn Archimedes) as a System-on-a-Chip using modern hardware. But it equally well supports 8 bit systems like the Atari XL, ZX81, ZX Spectrum, C64, Atari VCS, Atari 5200, Colecovision, Apple II, Sega Master System, Nintendo Gameboy, Nintendo NES, Odyssey2 and many many more ...
 
 The MIST board is not about emulation. It's about the [re-implementation of the original hardware itself in so-called FPGAs](WhatIsThis).
 
