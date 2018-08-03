@@ -24,13 +24,13 @@ If someone has an MMC/SD card driver/podule then please mention it in the forums
 
 Make sure to upgrade to the latest MiST firmware first.
 
-Copy the Archimedes core into a root folder of the SD card. To make the MiST start with this core, rename it to `core.rbf`.
+Copy the Archimedes core into the root folder of the SD card. To make the MiST start with this core, rename it to `core.rbf`.
 
 Copy a version of the RISC OS ROM into the root folder, renaming it to `riscos.rom`. Emulators sometimes come with four files comprising the ROM image, see [here](http://arcem.sourceforge.net/manual/arcem-1.50.html#romimages) how to join these files into the one file needed by the Archimedes core and how to save the ROM from a real machine.
 
 # Floppy disk images #
 
-The current version supports two floppy drives. Floppy disk images ADF format and of exactly 819200 bytes in size are currently required. This is the most common format for the Acorn Archimedes. Note that this is not identical to miga .ADF format.
+The current version supports two floppy drives. Floppy disk images ADF format and of exactly 819200 bytes in size are currently required. This is the most common format for the Acorn Archimedes. Note that this is not identical to Amiga .ADF format.
 
 Images named `floppy0.adf` and `floppy1.adf` are auto-inserted into the floppy disk drives on startup. Other images can be selected via the on-screen-display (OSD) which can be opened using the **Print Screen** key.
 
@@ -53,8 +53,8 @@ You can move to other pages of settings by pressing the right arrow key.
 
 ## Notes ##
 
-  * For best results it's best to use this as the startup core.
-  * If the core does not start try resetting the MiST (first button next to the SD card slot)
+  * For best results it is recommended to use this as the startup core.
+  * If the core does not start, try resetting the MiST (first button next to the SD card slot)
   * Compatible versions of RISC OS are RISC OS 2, RISC OS 3.10, RISC OS 3.11 and RISC OS 3.19
   * Only RISC OS 3.1x supports (S)VGA compatible output for all screen modes.
   * Older RISC OS 2.xx versions will need a VGA to SCART cable at present (future versions may have a scandoubler).
