@@ -46,7 +46,7 @@
     * [PC Engine core](CoreDocPCE)
     * [ZX Spectrum core](CoreDocSpectrum)
     * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
-    * [Sinclair ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01)
+    * [Sinclair ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01)
     * [Startup menu](https://github.com/sorgelig/Menu_MIST)
     * [Vector06](https://github.com/sorgelig/Vector06_MIST)
     * [VIC-20](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20)
