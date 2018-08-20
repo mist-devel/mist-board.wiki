@@ -19,7 +19,8 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines.
+|20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines. |
+|19-Aug-2018 | Many new [Arcade cores](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST) have been ported by Gehstock. |
 |20-Apr-2018 | Major improvements to the [Sega Genesis/Megadrive](http://www.atari-forum.com/viewtopic.php?f=115&t=31029&start=175#p343793) core.
 |27-Feb-2017 | RGB 15khz support added to [ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) and [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) |
 |30-Jan-2017 | New core: [Galaga](http://www.atari-forum.com/viewtopic.php?f=101&t=31112) |
