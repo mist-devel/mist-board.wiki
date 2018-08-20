@@ -3,6 +3,8 @@
 This page documents how to setup the arcade cores.
 They are all quite similar, just vary slightly in supported features.
 
+Many new Arcade cores have been ported by Gehstock https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST. Follow the [Discussions.](http://www.atari-forum.com/viewtopic.php?f=115&t=31112). These support VGA & 15khz modes.
+
 
 # Installation #
 
