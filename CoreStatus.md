@@ -30,7 +30,7 @@
 | TRS-80 Model I | (tba)| (tba)| sebdel |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
 | ZX Spectrum| [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
-| ZX81       | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZXGate](http://zxgate.sourceforge.net/zx81.html) |
+| ZX80/ZX81  | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZX8X](https://github.com/gyurco/ZX8X_MiST) |
 
 # Consoles #
 
