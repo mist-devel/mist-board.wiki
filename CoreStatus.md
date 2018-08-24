@@ -16,7 +16,7 @@
 | Apple Macintosh | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
 | Atari ST   | [documentation](GettingStarted) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari 800  | [documentation](CoreDocAtari800) |  [binaries](http://www.scrameta.net/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
-| BBC Micro | (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
+| BBC Micro | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/bbc/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
 | BK0011M | [documentation](https://github.com/sorgelig/BK0011M_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| [sorgelig](https://github.com/sorgelig/BK0011M_MIST) |
 | Commodore 16 | [documentation](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [FPGATED](https://hackaday.io/project/11460-fpgated) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
