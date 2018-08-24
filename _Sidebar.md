@@ -44,6 +44,7 @@
     * [MSX core](CoreDocMSX)
     * [NES core](CoreDocNES)
     * [PC Engine core](CoreDocPCE)
+    * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
     * [ZX Spectrum core](CoreDocSpectrum)
     * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
     * [Sinclair ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01)
