@@ -22,6 +22,7 @@
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
 | Commodore PET| TBA | [binaries](https://github.com/sorgelig/PET2001_MIST/tree/master/releases) | [PET2001](https://github.com/skibo/Pet2001_Nexys3) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
+| HT 1080Z | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | joco (TRS-80 clone)|
 | Mattel Aquarius| TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |  |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
