@@ -28,7 +28,7 @@
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
-| TRS-80 Model I | (tba)| (tba)| sebdel |
+| TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80) | sebdel |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
 | ZX Spectrum| [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 | ZX Spectrum 48K (alternative) | [documentation](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | [binaries](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) |
