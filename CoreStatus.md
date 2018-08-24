@@ -64,6 +64,7 @@ Single-game arcade boards
 | Pacman     | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pacman) |
 | Pengo      | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pengo) |
 | Space Invaders | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/invaders) |
+| Gehstock Collection | TBA | [binaries](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST) | Gehstock |
 
 # Other stuff #
 New HDL designs that don't re-implement or emulate an existing machine
