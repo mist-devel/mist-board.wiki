@@ -32,7 +32,7 @@
     * [Archimedes beta core](CoreDocArchimedes)
     * [Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade)
     * [Atari2600 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600)
-    * [Atari800 core](CoreDocAtari800)
+    * [Atari800 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/atari800)
     * [Atari5200 core](CoreDocAtari5200)
     * [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc)
     * [BK0011M](https://github.com/sorgelig/BK0011M)
