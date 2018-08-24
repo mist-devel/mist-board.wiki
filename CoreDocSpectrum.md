@@ -14,7 +14,8 @@ This core is cycle exact so it even displays the colour bars from the [Shock Meg
 
 # Installation #
 
-Copy the `*`.rbf file at the root of the SD card, as well as a specially patched spectrum.rom file from [this page](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases)
+Copy the `*`.rbf file at the root of the SD card, as well as a specially patched spectrum.rom file from 
+[this page](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum) or from [Sorgelig's page](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases)
 
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
 
