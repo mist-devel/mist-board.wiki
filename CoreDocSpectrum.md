@@ -1,10 +1,10 @@
 # Introduction #
 
-Get the [Core binaries here](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum)
-
 This page has operating instructions for the ZX Spectrum core.
 
-The core supports the Sinclair Interface 2 Joystick interface only.
+Get the [Core binaries here](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum)
+
+The core supports the **Sinclair Interface 2** Joystick interface only.
 
 This core is cycle exact so it even displays the colour bars from the [Shock Megademo](http://www.worldofspectrum.org/infoseekid.cgi?id=0007726) and similar demos correctly.
 
@@ -50,27 +50,15 @@ Some older utilities no longer work in the latest version of Windows, but you ca
 
 # OSD Menu #
 
-The following descriptions are a little outdated ...
+Press F12 to enter the OSD menu:
 
-The core will start with a blank screen. Press F12 to enter the OSD menu:
-
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/zx_speccy_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
-
-  * **Load `*`.TRD**: load a TRD tape file from the SD card
-  * **Load `*`.TAP**: load a TAP tape file from the SD card
-  * **Load `*`.CSW**: load a CSW tape image from the SD card
-  * **Fast Tape Load**: (on/off) 
-  * **Video Type**: (ZX/Pent) 
-  * **Video version**: (48k/128k) timings to use (will match original hardware)
-  * **ULA+ & Timex**: (Enable/Disable) Turns on ULA+ extended mode (better graphics)
-
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/zx_speccy_osd2.jpg' title='OSD Menu - Page 1' width='320px' />
-
-The second page contains some general options:
-  * **Firmware & core**: allows to switch to another core or upgrade the MiST firmware
-  * **Save settings**: save the current settings to the SD card for next startup
-
-In the rom selection screen, you can select a CSW with Enter.
+  * **Load Disk `*`.TRD,IMG,DSK,MGT**: load image files from the SD card
+  * **Load `*`.TAP,CDW**: load TAP or CWS tape file from the SD card
+  * **Fast Tape Load**: (**on**/off) 
+  * **Video timings**: (**ULA-48**/ULA-128/Pentagon) 
+  * **Scandoubler Fx**: (**None**/HQ2x/CRT 25%/CRT 50%)
+  * **Memory**: (**48k**/+2A/128k) timings to use (will match original hardware)
+  * **Features**: (**None**/ULA+ & Timex/ULA+) Turns on ULA+ extended mode (better graphics)
 
 ## Notes ##
 
