@@ -1,14 +1,17 @@
 # Introduction #
 
+Get the [Core binaries here](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum)
+
 This page has operating instructions for the ZX Spectrum core.
+
+The core supports the Sinclair Interface 2 Joystick interface only.
 
 This core is cycle exact so it even displays the colour bars from the [Shock Megademo](http://www.worldofspectrum.org/infoseekid.cgi?id=0007726) and similar demos correctly.
 
 # Links #
-  * [Sorgelig's github repository](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master)
+  * [Sorgelig's source github repository](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master)
   * [T80 core by Daniel Wallner and MikeJ](http://opencores.org/project,t80)
   * [Mike Stirlings ZX Spectrum on FPGA homepage](http://www.mike-stirling.com/retro-fpga/zx-spectrum-on-an-fpga/)
-  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum)
   * [Info on the CSW1 file format](http://ramsoft.bbk.org.omegahg.com/csw.html#CSW1FORMAT)
   * [ESXDOS Homepage](http://www.esxdos.org/)
 
