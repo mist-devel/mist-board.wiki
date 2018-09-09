@@ -24,6 +24,8 @@ Apogee
 Specialist
 Vector 06C
 NES
+Atari ST
+Commodore 16
 Other cores will get support later - check their status in respective repositories.
 ```
 
