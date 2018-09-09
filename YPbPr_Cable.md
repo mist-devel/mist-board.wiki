@@ -26,6 +26,7 @@ Vector 06C
 NES
 Atari ST
 Commodore 16
+Minimig/Amiga AGA
 Other cores will get support later - check their status in respective repositories.
 ```
 
