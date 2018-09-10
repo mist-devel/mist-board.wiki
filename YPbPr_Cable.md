@@ -27,6 +27,7 @@ NES
 Atari ST
 Commodore 16
 Minimig/Amiga AGA
+FPGAGEN/Sega Genesis
 Other cores will get support later - check their status in respective repositories.
 ```
 
