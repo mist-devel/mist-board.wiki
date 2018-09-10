@@ -1,5 +1,9 @@
 The MIST board will always be a work in progress as support for new cores and new target platforms is being added. All code and all tools required to work on the MIST board are free.
 
+# Tutorials #
+
+A full set of tutorials is available in the [tutorial branch of the repository](https://github.com/mist-devel/mist-board/tree/master/tutorials).
+
 # Development hardware #
 
 The only thing you'll unfortunately have to pay for is the board itself which we've tried to keep as cheap as possible. But the board itself is a must. There are no simulators or similar for the board.
