@@ -61,6 +61,7 @@
     * [YPbPr/RGsB cable](YPbPr_Cable)
   * **For Core Developers**
     * [Developing for MiST](HowToDevelopForTheMist)
+    * [MIST developer tutorials](https://github.com/mist-devel/mist-board/tree/master/tutorials)
     * [How to compile cores](HowToCompileTheCore)
     * [Porting cores](PortingCores)
     * [SDRAM details](TG68SDRAM)
