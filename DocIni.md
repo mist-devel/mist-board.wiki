@@ -53,7 +53,7 @@ If set to 1, the four LEDs on the bottom side of the MIST V1.3+ boards (some sol
 
 ## ypbpr ##
 
-If set to 1, some cores will enable component (YPbPr) video output. For more details see YPbPr/RGsB cable.
+If set to 1, some cores will enable component (YPbPr) video output. For more details see [YPbPr/RGsB cable](YPbPr_Cable).
 
 ## keep_video_mode ##
 
