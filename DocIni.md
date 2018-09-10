@@ -40,7 +40,7 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
-For more details see ScartCable.
+For more details see [Scart cable](ScartCable).
 
 ## joystick0_prefer_db9 ##
 
