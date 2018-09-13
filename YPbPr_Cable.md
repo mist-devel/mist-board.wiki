@@ -28,7 +28,8 @@ Atari ST
 Commodore 16
 Minimig/Amiga AGA
 FPGAGEN/Sega Genesis
-Other cores will get support later - check their status in respective repositories.
+Apple ][
+Commodore VIC-20
 ```
 
 Please refer to the core documentation for more details (see the links on the right).
