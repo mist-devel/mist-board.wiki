@@ -44,5 +44,11 @@ Circuit is very simple and can be placed inside the VGA connector case.
 
 **Warning:** The 100µF capacitor seems to be the wrong way around in the schematic above. The positive terminal should face the VGA output.
 
+### Example setup ###
+
+The following picture shows a small adaptor following the above schematic use in conjunction with all cables required to connect to a Samsung flat screen TV.
+
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/ypbpr_samsung_cable.jpg'/>
+
 ### Note ###
 Tests show the same cable can be used for RGsB (Sync-On-Green) signal with compatible TV/Monitos. RGsB signal is fully compatible with cores providing RGB 15KHz/31KHz and doesn't require ypbpr=1 setting.
