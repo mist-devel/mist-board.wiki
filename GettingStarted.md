@@ -18,7 +18,7 @@ To set up your MiST FPGA board for the first time, we recommend using an Atari S
 
 You need to place three files in the root directory of your FAT-formatted SD card:
 
-* `core.rbf`, the Atari ST FPGA core. Choose the appropriate one based on when you got your MiST: [for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or [for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core_160603.rbf).
+* `core.rbf`, the Atari ST FPGA core. Choose the appropriate one based on when you got your MiST: [for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or [for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/raw/master/cores/mist/core_181017.rbf). If either of these links are broken, just use the latest core_<something>.rbf, available [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist).
 
 > **A note about the Atari ST core versions:** The MIST board uses permanently-installed firmware in on-board flash as well as the FPGA core file on the SD card. If the versions of the firmware and the core differ too much, then the core may not boot. There have been two firmware versions installed on MiST boards before shipment, which is why there are two options for the core. Boards with the newer firmware from April 2015 started shipping in May 2015.
 
