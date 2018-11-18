@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|18-Nov-2018 | Updated Genesis/Mega Drive and Colecovision cores with cycle-perfect CPUs. |
 |24-Sep-2018 | Updated links to Amstrad CPC, C-16/Plus4, Sam Coupe, VIC-20, ZX-81 |
 |20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines. |
 |19-Aug-2018 | Alternative core [ZX Spectrum 48k](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) that loads SNA files |
