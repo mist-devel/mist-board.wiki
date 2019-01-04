@@ -20,7 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|01-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
+|04-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
 |18-Nov-2018 | Updated Genesis/Mega Drive and Colecovision cores with cycle-perfect CPUs. |
 |24-Sep-2018 | Updated links to Amstrad CPC, C-16/Plus4, Sam Coupe, VIC-20, ZX-81 |
 |20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines. |
