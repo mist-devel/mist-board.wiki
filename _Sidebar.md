@@ -29,6 +29,7 @@
     * [Amstrad core - alternative](https://github.com/sorgelig/Amstrad_MiST)
     * [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST)
     * [Apple II+ core](CoreDocApple2)
+    * [Apple //e core](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe)
     * [Apple Macintosh](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too)
     * [Archimedes beta core](CoreDocArchimedes)
     * [Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade)
