@@ -42,6 +42,7 @@
     * [Commodore64 core](CoreDocC64)
     * [ColecoVision core](CoreDocColeco)
     * [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy)
+    * [Ghosts'n Goblins Arcade](https://github.com/jotego/jt_gng)
     * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
     * [Master System core](CoreDocSMS)
     * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
