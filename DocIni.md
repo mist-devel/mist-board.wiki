@@ -99,7 +99,7 @@ This makes key 04 to be reported as key 05 and vice versa.
 
 ## rom ##
 
-Most cores allow to upload a default rom named <corename>.rom. For some cores like the c16 core this file
+Most cores allow to upload a default rom named `<corename>.rom`. For some cores like the c16 core this file
 includes several rom files. In case of the c16 this file e.g. includes the 16 kBytes floppy rom, the 16 kBytes
 kernal rom and the 16 kBytes basic rom. These are usually only available as seperate files and the user
 would have to combine them into one file for MIST upload.
