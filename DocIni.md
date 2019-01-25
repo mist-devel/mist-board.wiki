@@ -23,6 +23,10 @@ key_remap=05,04
 hid_button_remap=
 joystick_remap=
 joy_key_map=
+[c16]
+rom=1541KRNL
+rom=KERNAL
+
 ```
 
 Comments can be added after each setting by using ; e.g.:
@@ -92,6 +96,26 @@ key_remap=05,04
 ```
 
 This makes key 04 to be reported as key 05 and vice versa.
+
+## rom ##
+
+Most cores allow to upload a default rom named <corename>.rom. For some cores like the c16 core this file
+includes several rom files. In case of the c16 this file e.g. includes the 16 kBytes floppy rom, the 16 kBytes
+kernal rom and the 16 kBytes basic rom. These are usually only available as seperate files and the user
+would have to combine them into one file for MIST upload.
+
+The rom option allows to specify several file names for upload like so:
+
+```
+[c16]
+rom=1541KRNL
+rom=KERNAL
+```
+
+In this case a file named 1541KRNL.ROM and a file named KERNAL.ROM are uploaded. The files names must be
+short (max 8 characters) and they must only consist of uppercase letters and numbers. Also the .ROM extension
+is not explicitely specified in the ini file but appended automaticallc. The example above would load the
+16 kBtyes 1541KRNL.ROM file and the 16 kBytes KERNAL.ROM file whenever the c16 core is being loaded.
 
 # Per core settings override #
 Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name and new value for desired setting.
