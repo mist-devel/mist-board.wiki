@@ -5,22 +5,17 @@ This page has operating instructions for the PC Engine core.
 # Links #
 
   * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/pcengine)
-  * [Source code](https://github.com/robinsonb5/FPGAPCE)
+  * [Source code](https://github.com/gyurco/FPGAPCE)
   * [RetroRamblings releases](http://retroramblings.net/?page_id=965)
+  * [Current releases](https://github.com/gyurco/FPGAPCE/releases)
 
 
 # Installation #
 
-At the moment, this core only supports reading files from the SD root.
-It is thus recommended to use it on its own SD card to make it easier to select rom files.
-
 Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to `core.rbf` if you want the MiST to load it automatically at startup.
 
-Also copy the config file "FPGAPCE.CFG" provided in the binary distribution (this should go in the SD root). Select the file that fits your setup (e.g. NTSC if using an LCD display that expects 60hz). The config can be changed later, but the file must already exist to save it.
-
-Copy PCE roms in the same root folder.
-
+Copy the PCE ROMS to the TGFX16 folder to automatically list them when you select the Load options in the OSD menu. TurboGrafx-16 titles should use .pce file extension, SuperGrafx ROMS have to be .sgx files.
 
 ---
 
@@ -31,31 +26,22 @@ Press F12 to enter the OSD menu. Move with arrow keys and select with Enter:
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/pce_osd1.jpg' title='OSD Menu - Page 1' width='320px' />
 
-  * **Reset**: restart the PC Engine with current rom
-  * **Save Settings**: save current core settings for next session
-  * **Video Mode**: Switch between NTSC, PAL, and TV (15khz) mode.
-  * **Scanlines**: activate scanlines - best used with NTSC or PAL (won't work well with TV mode)
-  * **Machine mode**: PC Engine or TurboGrafx
-  * **Load Rom**: select a ROM to load
-
-In the rom selection screen, you can select a rom with Enter,
-but you can also load as PC Engine or TurboGrafx by pressing P or T.
-(try the other mode if loading the rom results in a black screen)
+  * **Load \*.BIN,\*.PCE**: Loads a ROM in TurboGrafx-16 mode.
+  * **Load \*.SGX**: Loads a ROM in SuperGrafx mode.
+  * **Scanlines**: activate scanlines - best used in VGA mode (won't work in TV mode).
+  * **ROM Data Swap**: Byteswaps the ROM. Seldom needed.
+  * **6 Buttons**: Enables/disables 6 buttons controller support. Some games doesn't like active 6 buttons.
+  * **Multitap**: Enables Multitap device for supporting up to 5 joysticks/gamepads in some games.
 
 
 ## Notes ##
 
-  * PAL mode is 720x576p @50hz
-  * NTSC mode is 720x480p @60hz
-  * TV (15khz) mode is 720x241p @60hz
-
+  * You can switch TV/VGA mode with pressing the middle MiST button for 2 seconds, or with the scandoubler_disable setting in mist.ini.
+  * YPbPr output can be activated via the ypbpr option in mist.ini, or by pressing the middle and right buttons on MiST simultaneously.
 
 # Compatibility #
 
-[This spreadsheet](https://docs.google.com/spreadsheets/d/1X2nJAMh3xoumbsaXSxzLa0r-JfySNVOsEy2Pw42cOls) has a (incomplete) list of games that were tried with the core.
-
-Most games seem to work with the PC Engine mode; so it is recommended to use this mode by default. When some show a blank screen (or freezes after a few frames), you can try loading with the other mode.
-
+Almost all released games are working, Davis Cup Tennis and Andre Panza Kick Boxing have issues.
 
 
 ---
