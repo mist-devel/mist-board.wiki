@@ -16,20 +16,25 @@ Only cores updated with special module can support YPbPr video. Other cores will
 ## Cores supporting YPbPr: ##
 ```
 Menu
-Commodore 64
-ZX Spectrum
-BK0011M
-SAM Coupe
+Amstrad CPC
 Apogee
+Apple ][
+Atari 2600
+Atari ST
+BK0011M
+Colecovision
+Commodore 16
+Commodore 64
+Commodore VIC-20
+FPGAGEN/Sega Genesis
+FPGAPCE/PC Engine
+Minimig/Amiga AGA
+NES
+SAM Coupe
 Specialist
 Vector 06C
-NES
-Atari ST
-Commodore 16
-Minimig/Amiga AGA
-FPGAGEN/Sega Genesis
-Apple ][
-Commodore VIC-20
+ZX Spectrum
+... and many more
 ```
 
 Please refer to the core documentation for more details (see the links on the right).
