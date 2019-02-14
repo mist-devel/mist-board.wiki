@@ -1,6 +1,6 @@
 ## One Chip to Rule them All ##
 
-For discussion, find us at [Atari-Forum](http://www.atari-forum.com/viewforum.php?f=101).
+For discussion, find us at [Atari-Forum](http://www.atari-forum.com/viewforum.php?f=115).
 
 Get your own MIST board e.g. from [Lotharek in Poland](https://lotharek.pl/productdetail.php?id=45), [Dragonbox shop in Germany](https://www.dragonbox.de/de/364-mist-fpga-v13-plus-midi-konsolen-4260416650978.html), [AMedia in France](https://www.amedia-computer.com/en/accueil/275-mist-midi-13-board-black-metal-case.html), or [Amigastore in Spain](https://amigastore.eu/en/358-mist-midi-fpga-computer-with-midi-add-on.html)!
 
