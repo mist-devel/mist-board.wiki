@@ -44,7 +44,7 @@ Start with these; more pages and details are available inside the wiki.
   * [What is the MIST board?](WhatIsThis)
   * [Overview over the MIST board](TheBoard)
   * [Troubleshooting the board](Troubleshooting)
-  * [Visit the MIST section of the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101)
+  * [Visit the MIST section of the Atari Forum](http://www.atari-forum.com/viewforum.php?f=115)
 
 ## Available cores ##
 [Current Status](CoreStatus)
