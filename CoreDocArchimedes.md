@@ -53,8 +53,6 @@ You can move to other pages of settings by pressing the right arrow key.
 
 ## Notes ##
 
-  * For best results it is recommended to use this as the startup core.
-  * If the core does not start, try resetting the MiST (first button next to the SD card slot)
   * Compatible versions of RISC OS are RISC OS 2, RISC OS 3.10, RISC OS 3.11 and RISC OS 3.19
   * Only RISC OS 3.1x supports (S)VGA compatible output for all screen modes.
   * Older RISC OS 2.xx versions will need a VGA to SCART cable at present (future versions may have a scandoubler).
