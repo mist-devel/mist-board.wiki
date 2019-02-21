@@ -3,26 +3,17 @@
 This page has operating instructions for the Atari 5200 core.
 
 # Links #
-  * [Core binaries](http://www.scrameta.net/autobuild/)
-  * [Official core manual](http://www.scrameta.net/Atari%20800%20FPGA%20Manual.pdf)
-  * [Author's home page](http://www.scrameta.net/)
+  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/atari5200)
+  * [Official core manual](http://www.64kib.com/redmine/attachments/download/7/Atari%20800%20FPGA%20Manual.pdf)
+  * [Author's home page](http://http://www.64kib.com/)
   * [5200 core thread at AtariAge](http://atariage.com/forums/topic/216991-5200-in-fpga/)
 
 # Installation #
 
-After following the binary link above, go into the latest folder and find `atari5200.rbf` located under `/mist_5200/build_NTSC_VGA/out/` .
+After following the binary link above, go into the latest folder and find `atari5200_release_date.rbf`.
 Copy the file to the root of an SD card, and if you will only use the SD card for this core, then also rename the file to `core.rbf`.
 
-
-Create the following sub-folders in the SD card (note the missing i):
-  * `/atar5200/`
-  * `/atar5200/rom/`
-  * `/atar5200/user/`
-
-Copy an image of the Atari5200 ROM into the `/atar5200/rom/` folder, renaming it to **5200.rom** so the core will find it.
-
-Copy games into the `/atar5200/user/` folder.
-
+Create an a5200 folder and copy games into it.
 
 ---
 
@@ -32,11 +23,9 @@ Copy games into the `/atar5200/user/` folder.
   * F1: Start
   * F2: Pause
   * F3: Reset
-  * F10: Cold reset
-  * F11: Load new ROM
   * F12: Enter OSD menu
 
-You can use any gamepad / joystick for games, although some games will require the use of an analog controller. These are only supported via USB, and you can use an adapter to connect a real 5200 controller.
+You can use any gamepad / joystick for games, although some games will require the use of an analog controller. These are only supported via USB, and you can use an adapter to connect a real 5200 controller. Button "C" or "SELECT" halts the CPU (you can use it if F2 doesn't work in a game).
 
 With a regular USB controller, you can access the keypad functions of the original controller via keyboard (US layout):
 
@@ -64,27 +53,7 @@ On startup you will see an Atari logo with no ROM loaded:
 
 Press F12 to enter the OSD Menu.
 
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_settings.jpg' title='Atari5200 menu' width='320px' />
-
-In this menu you need to move around with the keyboard arrow keys, and select with Enter.
-
-  * **Turbo**: accelerate the core (default is 1X)
-  * **Ram**: Avaiable RAM, stays at 16K
-  * **Rom**: Name of the ROM being used.
-  * **Cart**: Choose a cart to load from `/atar5200/user/`
-
-It is possible to change the Rom path through this menu, but not necessary.
-
-You can press F11 instead of F12 to directly go into the **Cart** option.
-
-When selecting a cart, the core may not recognize the cart type so it may ask you to choose what cart type to load.
-
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_cart_type.jpg' title='mapper supprot' width='320px' />
-
-If you don't know which type it is, select one and see if the game loads.
-If not, press F12 then load the ROM again as the other cart type.
-
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/a5200_splash.jpg' title='mapper supprot' width='320px' />
+In this menu you need to move around with the keyboard arrow keys, and select with Enter. You can select a ROM to load, swap the controllers, or choose the type of the 16k ROMs, since it cannot be auto-detected. If you don't know which type it is, select one and see if the game loads. If not, press F12 then load the ROM again as the other cart type.
 
 If the ROM loads, you can start the game with F1.
 
