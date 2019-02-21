@@ -42,7 +42,6 @@
     * [Commodore64 core](CoreDocC64)
     * [ColecoVision core](CoreDocColeco)
     * [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy)
-    * [Ghosts'n Goblins Arcade](https://github.com/jotego/jt_gng)
     * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
     * [Master System core](CoreDocSMS)
     * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
@@ -57,7 +56,9 @@
     * [Vector06](https://github.com/sorgelig/Vector06_MIST)
     * [VIC-20](https://github.com/gyurco/VIC20_MiST)
     * [Videopac](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
-    * [Arcade cores](CoreDocArcade)
+  * **Arcade cores**
+    * [Jotego's Capcom Arcades (Ghosts'n Goblins, 1942)](https://github.com/jotego/jt_gng)
+    * [Gehstock's collection](CoreDocArcade)
   * **Hardware add-ons**
     * [MIDI add-on board](MidiAddon)
     * [USB real-time clock](UsbRtc)
