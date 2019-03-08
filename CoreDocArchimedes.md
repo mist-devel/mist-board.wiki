@@ -56,6 +56,7 @@ You can move to other pages of settings by pressing the right arrow key.
   * Compatible versions of RISC OS are RISC OS 2, RISC OS 3.10, RISC OS 3.11 and RISC OS 3.19
   * Only RISC OS 3.1x supports (S)VGA compatible output for all screen modes.
   * Older RISC OS 2.xx versions will need a VGA to SCART cable at present (future versions may have a scandoubler).
+  * To use RGB SCART, keep tapping the 0 numpad key at boot.
 
 ## License notes ##
 
