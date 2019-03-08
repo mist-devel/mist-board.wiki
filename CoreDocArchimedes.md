@@ -22,7 +22,7 @@ If someone has an MMC/SD card driver/podule then please mention it in the forums
 
 # Installation #
 
-Make sure to upgrade to the latest MiST firmware first.
+Make sure to upgrade to the [latest MiST firmware](https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware) first (190303 or later).
 
 Copy the Archimedes core into the root folder of the SD card. To make the MiST start with this core, rename it to `core.rbf`.
 
@@ -80,3 +80,4 @@ The core itself is dual licensed LGPL/BSD.
   * [German introduction to RISC OS 3.1x](http://riscosblog.huber-net.de/classic-risc-os-fuer-neueinsteiger/)
   * [Original A3010 Welcome Guide - contains a good introduction to RISC OS 3.1x](http://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_A3010WG.pdf)
   * [Scans of RISC OS-related manuals](http://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Manuals.html)
+  * [Demo ADF Disk with Lander demo](https://archive.org/download/Acorn_Archimedes_TOSEC_2012_04_23/Acorn_Archimedes_TOSEC_2012_04_23.zip/Acorn%20Archimedes%20%5BTOSEC%5D%2FAcorn%20Archimedes%20-%20Applications%20%28TOSEC-v2008-10-11_CM%29%2FAcorn%20Archimedes%20RISC%20OS%20Application%20Suite%20v1.00%20%2819xx%29%28Acorn%29%28Disk%202%20of%202%29%5BReq%20RISC%20OS%5D.zip)
