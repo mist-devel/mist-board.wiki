@@ -5,7 +5,7 @@ This page has operating instructions for the Acorn Archimedes **BETA** core by S
 **CURRENTLY THIS CORE IS IN BETA STATUS**
 
   1. Basic internals are implemented.
-  1. Basic Floppy disk support
+  1. Two floppy disks with read/write support
   1. Sound support added but may not work in all situations.
   1. The core emulates an A3000 type machine with 4 MiB RAM with an ARM2a with caches disabled for now (has an A3010 style joystick interface).
   1. Core runs at ~91% of an ARM2 @ 8Mhz when using VGA Modes.
