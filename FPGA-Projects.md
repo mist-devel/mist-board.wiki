@@ -57,7 +57,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | **Sun SPARCStation** |          |                              |             |
 | TEMLib        |[Link]( http://temlib.org/site/) | <a href='http://temlib.org/site/?page_id=10'>yes</a> |             |
 |               |          |                              |             |
-| **VTech Laser 310 / VZ300** |          |                              |             |
+| **VTech Laser 310/VZ300**  |
 | LASER310_FPGA        |[Link](https://github.com/zzemu-cn/LASER310_FPGA) | yes/GPL |             |
 |               |          |                              |             |
 | **Z1013**     |          |                              |             |
