@@ -46,7 +46,7 @@ upload ROM contents from SD card into SDRAM is needed. The Atari ST
 core provides an example for that.
 
 Many 8 bit cores come with various variants of SDRAM
-controllers. Examples can be found in the SVN repository under
+controllers. Examples can be found in the Git repository under
 https://github.com/mist-devel/mist-board/tree/master/cores
 
 # Input peripherals - SPI / IO Controller #
@@ -70,7 +70,8 @@ communicate with the FPGA. Currently five modes are implemented:
 
 Especially the 8 bit mode is designed for porting existing cores from
 other platforms. It is being used for over 8 cores now (incl. Sega
-Master System, Atari 2600, Atari XL, ...)
+Master System, Atari 2600, Atari XL, ...). It's not even limited to
+8 bit, Sega Genesis also uses it for example.
 
 ## Legacy device wrapper user\_io.v/sd\_card.v ##
 
@@ -85,13 +86,13 @@ consist of two parts, a firmware parts placed inside the IO controller
 and a HDL part placed in the core. The latest official firmware
 already includes support for this and you can take the HDL part from
 one of the many example projects. Look out for a file named user\_io.v
-in the MIST SVN.
+in the MIST Git.
 
 ### Joysticks ###
 
 The primary input for a gaming oriented platform like the MIST sure is
-the joystick. The user\_io.v gives you access to up to two classic Atari/C64 style digital joysticks. Each joystick is reported via a 8 bit field which consists
-of bits for right, left, down, up, and four fire buttons beginning with
+the joystick. The user\_io.v gives you access to up to five classic Atari/C64 style digital joysticks. Each joystick is reported via a 16 bit field which consists of bits for 
+right, left, down, up, and twelve fire buttons beginning with
 the least significant bit. The bits return '1' if the related button or
 direction is activated.
 
@@ -104,7 +105,7 @@ The MIST board contains two classic DB9 connectors for classic Atari/C64
 style digital joysticks. One port is used for joystick 0, one is used
 for joystick 1.
 
-USB joysticks are also supported. They are inlemented transparently and
+USB joysticks are also supported. They are implemented transparently and
 the core developer doesn't have to care about them at all. Once a USB
 joystick is detected it becomes joystick 1 (the new primary joystick!)
 and the former joystick 1 becomes joystick 0 and joystick 0 becomes joystick 2. If a second USB joystick
@@ -145,8 +146,9 @@ Many existing cores expect a direct interface to a PS2 keyboard.  The
 MISTs legacy wrappers include a PS2 keyboard emulation. Any USB
 keyboard connected to the MIST is translated by the wrappers into PS2
 and can directly be connected to any core expecting a PS2 keyboard.
-The user\_io.c needs to be provided with a 12-16kHz (Kilohertz!!) clock
-since PS2 keyboards communicate at this speed.
+The user\_io.v needs to be provided with a 12-16kHz (Kilohertz!!) clock
+since PS2 keyboards communicate at this speed. Newer user\_io.v versions
+are providing an internal PS2 clock.
 
 Special care has to be taken for the F12 key and the num lock. These
 are used by the IO controller to open its on screen display (OSD) as
@@ -173,11 +175,11 @@ This mouse is e.g. being used by the OneChipMSX core.
 
 The latest user\_io.v comes with an SD card implementation which
 behaves like an SD card to the core and in the background communicates
-with the Io controller to request IO from the physical SD card
+with the IO controller to request IO from the physical SD card
 connected to the IO controller.
 
 The SD card implementation supports SD as well as SDHC (high capacity
-cards > 2GB). But man cores don't support SDHC. The legacy wrapper
+cards > 2GB). But many cores don't support SDHC. The legacy wrapper
 (sd\_card.v) has an input signal named allow\_sdhc which indicates that
 the core copes with SDHC card. Set this to '1' if your core supports
 SDHC and to '0' otherwise. This allows some magic to be performed by
@@ -209,8 +211,7 @@ Implemented commands are:
 
 All other commands return code 4 "command not implemented".
 
-This wrapper component is rather complex and new. Please expect
-problems and report them back.
+This wrapper component is used in MSX, BBC Micro, and ZX Spectrum cores, and rather stable.
 
 ### On Screen display (OSD) ###
 
@@ -247,13 +248,13 @@ System). A signal indicates that the upload takes place and can be
 used to e.g. halt the CPU during that time or trigger a reset
 afterwards.
 
-### The status byte ###
+### The status word ###
 
-The IO controller provides a "status bytes" via user\_io.v. The lsb of
+The IO controller provides a 32 bit "status word" via user\_io.v. The lsb of
 this is set to 1 for a few milliseconds whenever the IO controller
 reboots. It's good practice to also reset the core then. Thus
 status(0) is connected to the internal reset in nearly all cores.
-The other 7 bit are user defined as explained below.
+The other 31 bit are user defined as explained below.
 
 The status byte can be saved to SD card through the OSD and is
 restored whenever a core of the same name is reloaded.
@@ -262,7 +263,7 @@ restored whenever a core of the same name is reloaded.
 
 The IO controller knows nothing about the running core. Therefore a
 "config string" can be provided via the user\_io.v by the Core to for
-use by the IO controller. Many examples for this exist in the MIST SVN
+use by the IO controller. Many examples for this exist in the MIST Git
 in VHDL as well a verilog.
 
 The string consists of several ASCII entries being seperated by the
@@ -281,16 +282,16 @@ image files to be used with the "Cartridge upload" mechanism as
 described previously.
 
 Further OSD entries can be integrated in the config string. Currently
-two types of options are supported: "Toggles and Opetions".
+five types of options are supported: "Toggles, Options, File, diSk, Version".
 
-Toggles can be used like push buttons and just consist of a single
+**T**oggles can be used like push buttons and just consist of a single
 text entry. Selecting a toggle in the OSD sets a bit inside the status
 byte to '1' for a few milliseconds. This can be used to implement a
 Reset button via the OSD. An example string would be "T1,Reset" which
 would toggle bit 1 in the status byte whenever the Reset entry in the
 OSD is selected.
 
-Option bits have a more complex syntax and can be used like physical
+**O**ption bits have a more complex syntax and can be used like physical
 switches. They have a label and two strings that are displayed
 alternally whenever the Option is changed. This can e.g. be used to
 implement a means to switch between PAL and NTSC video. An exmaple for
@@ -300,6 +301,19 @@ status byte. The default setting is 0, so in this case it's the PAL
 video mode by default. But changes can be saved as explained in the
 status byte section.
 
+**F**ile string can be used for invoking the cartridge-upload mechanism
+from the menu. For example, allow to load a .TAP image, the following
+entry can be used: "F,TAP,Load;". This will display a menu entry "Load *.TAP".
+
+Di**S**k mounting is useful for accessing certain files as a disk image on the SD-Card.
+Handling of such an image is done via the sd_* signals of user\_io.
+The syntax of such an option: "S,DSK,Mount;". This will display a menu entry "Mount *.DSK".
+Also it's possible to have 2 disk "slots", for simultaneous access for 2 images. Example:
+"S0,DSK,Mount A:;S1,DSK,Mount B:;". Beware that slot 0 allows to access the whole SD-Card by
+default, and CoreName.vhd file, if such file exists at the root directory.
+
+**V**ersion string will display a custom string in the OSD.
+
 A full config string may look like this:
 
 SMS;SMS;O1,Video,NTSC,PAL;O2,Joysticks,Normal,Swapped;T3,Pause;T4,Reset
@@ -308,12 +322,12 @@ The platform name is SMS and so is the file name extension when uploading
 cartridge images. Option 1 allows to toggle between PAL and NTSC video,
 option 2 allows to swap the joysticks. Toggle 2 acts the a pause button
 and toggle 4 like a reset button. This is the config string of the
-ega Master System.
+Sega Master System.
 
 ### Code examples ###
 
 Various variants of the HDL model for the legacy device wrappers can
-be found in the ported projects in the MIST SVN at
+be found in the ported projects in the MIST Git at
 https://github.com/mist-devel/mist-board/tree/master/cores.
 Examples are the ZX01 and ZX spectrum cores which use the PS/2
 keyboard emulation.
