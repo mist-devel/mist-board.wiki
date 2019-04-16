@@ -7,7 +7,7 @@ To set up your board, you will need:
 * The MiST board itself.
 * A USB keyboard.
 * A micro USB phone charger, or a micro USB cable connected to a USB hub or computer.
-* An FAT-formatted SD or SDHC card, at least 1GB.
+* A FAT-formatted SD or SDHC card, at least 1GB.
 * A VGA screen and cable.
 
 For potential compatibility issues, see the [peripherals wiki page](https://github.com/mist-devel/mist-board/wiki/Peripherals).
