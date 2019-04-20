@@ -95,7 +95,6 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | Kevtris' FPGA NES | [Link](http://www.youtube.com/watch?v=xiEZIma5FI0) | no                           |             |
 | NES on FPGA  | [Link](http://www.youtube.com/watch?v=NyhbJ-KhHaM) | no                           |             |
 | Danstrother's FPGA NES | [Link](http://danstrother.com/fpga-nes/) | no                           |             |
-| FPGANES | [Link](https://github.com/jtgebert/fpganes_release) | yes                              |             |
 |              |          |                              |             |
 | **Nintendo Gameboy** |          |                              |             |
 | PACEDEV Gameboy | [Link](https://github.com/wsoltys/pacedev/tree/master/sw/synth/platform/gameboy) | yes                          | <font color='green'>Partly reused for the MIST</font> |
