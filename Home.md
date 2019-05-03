@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|29-Apr-2019 | New [1943](https://github.com/jotego/jt_gng) arcade game from Jose Tejada.
 |19-Jan-2019 | New [Ghost'n Goblins](https://github.com/jotego/jt_gng) arcade game from Jose Tejada. Read the [instructions](https://github.com/jotego/jt_gng) how to use your ROMs, and [download](https://github.com/jotego/jt_gng/blob/master/releases/gng-mist.zip) the core. |
 |04-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
 |18-Nov-2018 | Updated Genesis/Mega Drive and Colecovision cores with cycle-perfect CPUs. |
