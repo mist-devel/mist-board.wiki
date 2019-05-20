@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|05-May-2019 | Finally the main 8-bit cores got native tape format support: TAP for [C64](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpga64), [C16](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16) and [VIC-20](https://github.com/gyurco/VIC20_MiST/releases), TZX for [ZX-Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) and CDT for [Sorgelig's Amstrad CPC](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) and [Renaud Helias' Amstrad](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
 |29-Apr-2019 | New [1943](https://github.com/jotego/jt_gng) arcade game from Jose Tejada.
 |19-Jan-2019 | New [Ghost'n Goblins](https://github.com/jotego/jt_gng) arcade game from Jose Tejada. Read the [instructions](https://github.com/jotego/jt_gng) how to use your ROMs, and [download](https://github.com/jotego/jt_gng/blob/master/releases/gng-mist.zip) the core. |
 |04-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
