@@ -54,6 +54,7 @@
     * [ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
     * [Startup menu](https://github.com/sorgelig/Menu_MIST)
     * [Vector06](https://github.com/sorgelig/Vector06_MIST)
+    * [Vectrex](https://github.com/Gehstock/Mist_FPGA/tree/master/Console_MiST/GCE%20-%20Vectrex_MiST)
     * [VIC-20](https://github.com/gyurco/VIC20_MiST)
     * [Videopac](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
   * **Arcade cores**
