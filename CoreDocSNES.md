@@ -51,7 +51,7 @@ Many games allow save game states or highscores to an on-cart battery backed SRA
 
 Generate .SAV files for all ROMS in a directory:
 
-`for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=32768; done`
+`for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=64k; done`
 
 # Contributors #
 
