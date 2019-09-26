@@ -53,7 +53,7 @@ Many games allow save game states or highscores to an on-cart battery backed SRA
 
 BASH script to validate, rename and prepare ROMS for this core. It also generates SAV files for games that support them. 
 
-[Download script here](https://github.com/mist-devel/mist-binaries/blob/master/cores/snes/utils/tidy_SNES_roms.sh). The script requires NSRT which is [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes/utils)
+[Download script here](https://github.com/mist-devel/mist-binaries/blob/master/cores/snes/utils/tidy_SNES_roms.sh). The script requires NSRT which is also [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes/utils)
 
 Put the script and NSRT executables inside the directory with the ROMS.
 
