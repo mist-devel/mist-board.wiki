@@ -2,7 +2,7 @@
 
   * Cycle accurate SNES replica.
   * Supports LoROM, HiROM, ExHiROM.
-  * Supports additional chip: DSP-1
+  * Supports additional chip: DSP-1/2/4
   * Save/Load Backup RAM.
   * Video support: VGA, RGB, YPbPr.
 
@@ -18,7 +18,7 @@ You can rename the file to core.rbf if you want the MIST to load it automaticall
 
 Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. SMC ROMS will need to be converted to .SFC (easily done online). SMC only difference compared to SFC is that they have a 512byte header, the conversion tools will remove this. If there is no header on the SMC ROM you can simply rename it to SFC.
 
-If a ROM doesn't work it's possible it uses one of the unsupported enhancement chips. Currently only DSP-1 is supported (the most common chip).
+If a ROM doesn't work it's possible it uses one of the unsupported enhancement chips. Currently only DSP is supported (the most common chip).
 
 The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
 
