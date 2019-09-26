@@ -20,13 +20,12 @@ This page has operating instructions for the SNES core.
 Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
 
-Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. _Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use SNES ROM utility to discover the ROM type, the Core cannot currently automatically detect the ROM type.
-If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
+Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. 
 
 The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
 
----
-
+_Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use SNES ROM utility to discover the ROM type, the Core cannot currently automatically detect the ROM type.
+If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
 
 # Controls #
 
@@ -42,8 +41,6 @@ MiST front panel buttons:
   * (middle) Open OSD menu, hold to switch between VGA & RGB.
   * (right) Reset SNES with current ROM
 
----
-
 # Backup SRAM support #
 
 Many games allow save game states or highscores to an on-cart battery backed SRAM chip. This core supports backup and restore of this SRAM to SD:
@@ -57,6 +54,3 @@ Many games allow save game states or highscores to an on-cart battery backed SRA
 Generate .SAV files for all ROMS in a directory:
 
 `for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=32768; done`
-
-
-
