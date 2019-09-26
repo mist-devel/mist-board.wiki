@@ -46,7 +46,7 @@
 | Bally Astrocade | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](http://fpgaarcade.com/?q=node/20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
 | Colecovision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
-| Nintendo Game boy | TBA | TBA | MiST Original |
+| Nintendo Game boy | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy) | MiST Original |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/) |
 | NEC PC Engine  | [documentation](CoreDocPCE) | [binaries](https://github.com/gyurco/FPGAPCE/releases) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
 | Sega Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
