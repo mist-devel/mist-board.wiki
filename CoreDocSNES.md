@@ -1,0 +1,61 @@
+
+ 
+# Overview of the SNES core #
+
+This page has operating instructions for the SNES core.
+  * Cycle accurate SNES replica.
+  * Supports LoROM, HiROM, ExHiROM.
+  * Supports additional chip: DSP-1
+  * Save/Load Backup RAM.
+  * Video support: VGA, RGB, YPbPr.
+
+
+# Links #
+  * [Core binaries](https://github.com/gyurco/SNES_MiSTer/releases) (Install .rbf file to SD card)
+  * [Original source code](https://github.com/gyurco/SNES_MiSTer/tree/mist)
+
+
+# Installation #
+
+Copy the `*.rbf` file at the root of the SD card.
+You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
+
+Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format.
+If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
+
+The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
+
+---
+
+
+# Controls #
+
+**Controls:**
+  * Use one or two gamepads
+  * Buttons 3 and 4 map to Select and Start.
+  * F12 to open OSD
+  * Configure additional buttons using mist.ini joystick_remap. Example setting for iBuffalo SNES gamepad: 
+    `joystick_remap=0583,2060,1,2,4,8,10,20,100,200,400,800,40,80`
+
+MiST front panel buttons:
+  * (left) Reset MiST to default core
+  * (middle) Open OSD menu, hold to switch between VGA & RGB.
+  * (right) Reset SNES with current ROM
+
+---
+
+# Backup SRAM support #
+
+Many games allow save game states or highscores to an on-cart battery backed SRAM chip. This core supports backup and restore of this SRAM to SD:
+
+  * Create an empty file of size 32K (32768 bytes) on the SD-Card with .sav extension. It doesn't matter if this file is larger than the SRAM backup size, just as long as it is not smaller.
+  *  After loading the game ROM, choose "Mount SAV" from the OSD, and select the previously created file. The yellow LED will lit, indicating that the backup file is loaded.
+  *  Before you load a new ROM, or turn off the MiST, don't forget to write back the contents of the backup RAM to the SD-Card via the "Write Save RAM" OSD option. You can only write back the SRAM contents when the yellow led lit!
+  *  A list of carts with backup SRAM support: https://www.dkoldies.com/blog/complete-list-of-snes-games-with-save-batteries/
+
+Generate .SAV files for all ROMS in a directory:
+
+`for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=32768; done`
+
+
+
