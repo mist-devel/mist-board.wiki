@@ -20,7 +20,7 @@ This page has operating instructions for the SNES core.
 Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
 
-Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format.
+Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. _Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use SNES ROM utility to discover the ROM type, the Core cannot currently automatically detect the ROM type.
 If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
 
 The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
