@@ -43,7 +43,7 @@ MIST front panel buttons:
 
 Many games allow save game states or highscores to an on-cart battery backed SRAM chip. This core supports backup and load of this SRAM to the SD card:
 
-  * Create an empty file of size 32K (32768 bytes) on the SD-Card with .sav extension. It doesn't matter if this file is larger than the SRAM backup size, just as long as it is not smaller.
+  * Create an empty file of size 64K (65536 bytes) on the SD-Card with .sav extension. It doesn't matter if this file is larger than the SRAM backup size, just as long as it is not smaller.
   * _It is important you select the correct LoROM or HiROM in the OSD for the chose ROM as the incorrect setting can cause the SRAM backup/load to fail without notification. Some games will appear to load correctly even with the wrong LoROM/HiROM setting._
   *  After loading the game ROM, choose "Mount SAV" from the OSD, and select the previously created file. The yellow LED will lit, indicating that the backup file is loaded.
   *  Before you load a new ROM, or turn off the MIST, don't forget to write back the contents of the backup RAM to the SD-Card via the "Write Save RAM" OSD option. You can only write back the SRAM contents when the yellow led lit!
