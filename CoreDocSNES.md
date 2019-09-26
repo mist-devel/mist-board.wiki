@@ -55,5 +55,5 @@ Generate .SAV files for all ROMS in a directory:
 
 # Contributors #
 
-    [Original core by srg320](https://github.com/MiSTer-devel/SNES_MiSTer)
-    [Ported to MIST by Gyurco](https://github.com/gyurco/SNES_MiSTer/tree/mist)
+ * [Original core by srg320](https://github.com/MiSTer-devel/SNES_MiSTer)
+ * [Ported to MIST by Gyurco](https://github.com/gyurco/SNES_MiSTer/tree/mist)
