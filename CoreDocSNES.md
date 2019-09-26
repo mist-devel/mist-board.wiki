@@ -1,5 +1,3 @@
-
- 
 # Overview of the SNES core #
 
 This page has operating instructions for the SNES core.
@@ -20,11 +18,13 @@ This page has operating instructions for the SNES core.
 Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to core.rbf if you want the MiST to load it automatically at startup.
 
-Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. 
+Roms can be copied anywhere on the SD card and are selected via the OSD menu. They should be .SFC or .BIN ROM format. SMC ROMS will need to be converted to .SFC (easily done online).
+
+If a ROM doesn't work it's possible it uses one of the unsupported enhancement chips. Currently only DSP-1 is supported (the most commend chip).
 
 The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
 
-_Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use SNES ROM utility to discover the ROM type, the Core cannot currently automatically detect the ROM type.
+_Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use a SNES ROM utility to discover the ROM type, the Core currently cannot automatically detect the ROM type.
 If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
 
 # Controls #
@@ -43,7 +43,7 @@ MiST front panel buttons:
 
 # Backup SRAM support #
 
-Many games allow save game states or highscores to an on-cart battery backed SRAM chip. This core supports backup and restore of this SRAM to SD:
+Many games allow save game states or highscores to an on-cart battery backed SRAM chip. This core supports backup and restore of this SRAM to the SD card:
 
   * Create an empty file of size 32K (32768 bytes) on the SD-Card with .sav extension. It doesn't matter if this file is larger than the SRAM backup size, just as long as it is not smaller.
   * _It is important you select the correct LoROM or HiROM in the OSD for the chose ROM as the incorrect setting can cause the SRAM backup to fail without notification. Some games will appear to load correctly even with the wrong LoROM/HiROM setting._
