@@ -49,9 +49,11 @@ Many games allow save game states or highscores to an on-cart battery backed SRA
   *  Before you load a new ROM, or turn off the MIST, don't forget to write back the contents of the backup RAM to the SD-Card via the "Write Save RAM" OSD option. You can only write back the SRAM contents when the yellow led lit!
   *  A list of carts with backup SRAM support: https://www.dkoldies.com/blog/complete-list-of-snes-games-with-save-batteries/
 
-Generate .SAV files for all ROMS in a directory:
+# ROM Validation and SAV File Generation #
 
-`for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=64k; done`
+BASH script to validate, rename and prepare ROMS for this core. It also generates SAV files for games that support them. 
+
+[Download script here](https://github.com/mist-devel/mist-binaries/blob/master/cores/snes/utils/tidy_SNES_roms.sh). The script requires NSRT which is [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes/utils)
 
 # Contributors #
 
