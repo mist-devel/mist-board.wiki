@@ -55,6 +55,8 @@ BASH script to validate, rename and prepare ROMS for this core. It also generate
 
 [Download script here](https://github.com/mist-devel/mist-binaries/blob/master/cores/snes/utils/tidy_SNES_roms.sh). The script requires NSRT which is [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes/utils)
 
+Put the script and NSRT executables inside the directory with the ROMS.
+
 # Contributors #
 
  * [Original core by srg320](https://github.com/MiSTer-devel/SNES_MiSTer)
