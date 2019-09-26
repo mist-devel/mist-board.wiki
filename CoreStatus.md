@@ -50,9 +50,9 @@
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/) |
 | NEC PC Engine  | [documentation](CoreDocPCE) | [binaries](https://github.com/gyurco/FPGAPCE/releases) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
 | Sega Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
-| Sega Genesis / Megadrive | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)| FPGAGEN |
+| Sega Genesis / Megadrive | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpgagen/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)| FPGAGEN |
 | SNES | TBA | [binaries/source](https://github.com/gyurco/SNES_MiSTer/releases) | gyurco/srg320 |
-| Videopac/Odissey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | (tba)            |
+| Videopac/Odyssey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | (tba)            |
 
 
 # Arcade #
