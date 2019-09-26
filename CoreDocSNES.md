@@ -1,12 +1,10 @@
 # Overview of the SNES core #
 
-This page has operating instructions for the SNES core.
   * Cycle accurate SNES replica.
   * Supports LoROM, HiROM, ExHiROM.
   * Supports additional chip: DSP-1
   * Save/Load Backup RAM.
   * Video support: VGA, RGB, YPbPr.
-
 
 # Links #
   * [Core binaries](https://github.com/gyurco/SNES_MiSTer/releases) (Install .rbf file to SD card)
