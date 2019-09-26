@@ -48,7 +48,7 @@
     * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
     * [MSX core](CoreDocMSX)
     * [NES core](CoreDocNES)
-    * [SNES core](https://github.com/gyurco/SNES_MiSTer/releases)
+    * [SNES core](CoreDocSNES)
     * [PC Engine core](CoreDocPCE)
     * [ZX Spectrum core](CoreDocSpectrum)
     * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
