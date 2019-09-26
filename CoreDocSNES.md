@@ -52,3 +52,8 @@ Many games allow save game states or highscores to an on-cart battery backed SRA
 Generate .SAV files for all ROMS in a directory:
 
 `for FILE in *.sfc; do  dd if=/dev/zero of="${FILE/%.sfc}.sav" bs=1 count=32768; done`
+
+# Contributors #
+
+    [Original core by srg320](https://github.com/MiSTer-devel/SNES_MiSTer)
+    [Ported to MIST by Gyurco](https://github.com/gyurco/SNES_MiSTer/tree/mist)
