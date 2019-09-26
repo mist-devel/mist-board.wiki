@@ -20,7 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|26-Sep-2019 | [Nintendo SNES](https://github.com/gyurco/SNES_MiSTer/releases) core ported to MiST by gyurco! Port of srg320's core.
+|26-Sep-2019 | [Nintendo SNES](https://github.com/gyurco/SNES_MiSTer/releases) core ported to MIST by gyurco! Port of srg320's core.
 |20-Aug-2019 | New [Atari ST/STe](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery) core based on original schematics and many cycle-exact components.
 |20-May-2019 | Finally the main 8-bit cores got native tape format support: TAP for [C64](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpga64), [C16](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16) and [VIC-20](https://github.com/gyurco/VIC20_MiST/releases), TZX for [ZX-Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) and CDT for [Sorgelig's Amstrad CPC](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) and [Renaud Helias' Amstrad](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
 |29-Apr-2019 | New [1943](https://github.com/jotego/jt_gng) arcade game from Jose Tejada.
