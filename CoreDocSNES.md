@@ -2,7 +2,7 @@
 
   * Cycle accurate SNES replica.
   * Supports LoROM, HiROM, ExHiROM.
-  * Supports additional chip: DSP-1/2/4
+  * Supports additional chip: DSP-1/2/3/4
   * Save/Load Backup RAM.
   * Video support: VGA, RGB, YPbPr.
 
@@ -22,7 +22,7 @@ If a ROM doesn't work it's possible it uses one of the unsupported enhancement c
 
 The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
 
-_Make sure you select the correct LoROM/HiROM setting before loading the ROM!_. You need to use a SNES ROM utility to discover the ROM type, the Core currently cannot automatically detect the ROM type.
+_Make sure you select the correct LoROM/HiROM setting before loading the ROM!_ You need to use a SNES ROM utility to discover the ROM type, the Core currently cannot automatically detect the ROM type.
 If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
 
 # Controls #
