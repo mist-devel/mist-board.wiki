@@ -2,7 +2,7 @@
 
   * Cycle accurate SNES replica.
   * Supports LoROM, HiROM, ExHiROM.
-  * Supports additional chip: DSP-1/2/3/4
+  * Supports additional chips: DSP-1/2/3/4, S-RTC
   * Save/Load Backup RAM.
   * Video support: VGA, RGB, YPbPr.
 
