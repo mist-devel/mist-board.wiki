@@ -31,10 +31,9 @@ If you have many files you might want to store them into alphabetized sub-folder
   * Use one or two gamepads
   * Buttons 3 and 4 map to Select and Start.
   * F12 to open OSD
-  * Configure additional buttons using mist.ini joystick_remap. Example setting for iBuffalo SNES gamepad: 
-    `joystick_remap=0583,2060,1,2,4,8,10,20,100,200,400,800,40,80`
+  * Configure additional buttons using mist.ini joystick_remap.
 
-Matching gemepad mappings:
+Example gemepad mappings:
   * iBuffalo SNES gamepad: `joystick_remap=0583,2060,1,2,4,8,10,20,100,200,400,800,40,80`
   * Logitech F310: `joystick_remap=046d,c216,1,2,4,8,200,20,10,100,400,800,0,0,40,80,0,0`
   * Dragonrise SNES gamepad: `joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80`
