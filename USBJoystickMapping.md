@@ -181,16 +181,21 @@ Many other combinations are possible - giving you full flexibility on customizin
 Currently the MIST.INI file can only support up to four mappings, so make sure to only copy the ones you need
 
 [NEOGEO-daptor](http://www.2600-daptor.com/NEO-GEO-daptor.htm)
-```
-joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0
-```
-`0x100` 
-[HORI RAP Premium VLX (2016 model)](http://stores.horiusa.com/real-arcade-pro-4-premium-vlx-for-playstation-4/)
-```
-joystick_remap=0F0D,0070,1,2,4,8,10,20,10,20,8,0,0,0,40,80
-```
+```joystick_remap=04D8,F421,1,2,4,8,20,10,20,8,80,40,0,0```
 
-[SNES iBuffalo - more examples]()
+[HORI RAP Premium VLX (2016 model)](http://stores.horiusa.com/real-arcade-pro-4-premium-vlx-for-playstation-4/)
+```joystick_remap=0F0D,0070,1,2,4,8,10,20,10,20,8,0,0,0,40,80```
+
+[iBuffalo SNES gamepad]()
+```joystick_remap=0583,2060,1,2,4,8,10,20,100,200,400,800,40,80```
+
+[Logitech F310]()
+```joystick_remap=046d,c216,1,2,4,8,200,20,10,100,400,800,0,0,40,80,0,0```
+
+[Dragonrise SNES gamepad}()
+```joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80```
+
+[SNES iBuffalo - advanced examples]()
 ```
 # 90-degree rotation of gamepad (left = "up") 
 joystick_remap=0583,2060,8,4,1,2,10,20,20,8,1400,2800,40,80
