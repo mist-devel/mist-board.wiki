@@ -174,7 +174,10 @@ Which is in our mapping table:
 
 Many other combinations are possible - giving you full flexibility on customizing how your HID-compatible controllers work with the MiST.
 
-# More mappings #
+# Example mappings #
+
+No standard exists for the button mapping of USB joysticks and gamepads. The following examples will provide some
+sane default mapping useful for most MIST cores.
 
 Currently the MIST.INI file can only support up to four mappings, so make sure to only copy the ones you need
 
@@ -193,7 +196,7 @@ Currently the MIST.INI file can only support up to four mappings, so make sure t
 [Dragonrise SNES gamepad]()
 ```joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80```
 
-[SNES iBuffalo - advanced examples]()
+## SNES iBuffalo - advanced examples ##
 ```
 # 90-degree rotation of gamepad (left = "up") 
 joystick_remap=0583,2060,8,4,1,2,10,20,20,8,1400,2800,40,80
