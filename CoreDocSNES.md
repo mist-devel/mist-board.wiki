@@ -20,7 +20,7 @@ Roms can be copied anywhere on the SD card (but SNES directory is preferred) and
 
 If a ROM doesn't work it's possible it uses one of the unsupported enhancement chips. Currently only DSPn variants (the most common chip), S-RTC1 and OBC-1 are supported .
 
-The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad.
+The core will start with a blank screen. Press F12 to enter the OSD menu or SELECT+START on the gamepad. _If you have a ROM named SNES.rom then that will automatically be loaded when the core starts._
 
 _Make sure you select the correct LoROM/HiROM setting before loading the ROM!_ You need to use a SNES ROM utility to discover the ROM type, the Core currently cannot automatically detect the ROM type.
 If you have many files you might want to store them into alphabetized sub-folders to access them more quickly.
