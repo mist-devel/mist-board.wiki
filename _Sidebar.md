@@ -60,8 +60,9 @@
     * [VIC-20](https://github.com/gyurco/VIC20_MiST)
     * [Videopac](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
   * **Arcade cores**
-    * [Jotego's Capcom Arcades (Ghosts'n Goblins, 1942, 1943)](https://github.com/jotego/jt_gng)
-    * [Gehstock's collection](CoreDocArcade)
+    * [Jotego's Capcom Arcades](https://github.com/jotego/jt_gng)
+    * [Gehstock's collection (100+ cores)](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST)
+    * [Arcade Wiki (old link)](CoreDocArcade)
   * **Hardware add-ons**
     * [MIDI add-on board](MidiAddon)
     * [USB real-time clock](UsbRtc)
