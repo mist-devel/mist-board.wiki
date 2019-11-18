@@ -61,13 +61,6 @@ Single-game arcade boards
 
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
-| Frogger    | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade) |
-| Galaga     | TBA | [binaries](https://github.com/sorgelig/Galaga_MIST/tree/master/releases) |
-| Galaxian   | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/galaxian) |
-|Moon Patrol | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/mpatrol) |
-| Pacman     | [documentation](CoreDocArcade) |  [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pacman) |
-| Pengo      | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/pengo) |
-| Space Invaders | [documentation](CoreDocArcade) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/arcade/invaders) |
 | Gehstock Collection | [documentation](https://github.com/Gehstock/Mist_FPGA/blob/master/Arcade_MiST/README.txt) | [binaries](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST) | Gehstock |
 | Capcom arcades | [documentation](https://github.com/jotego/jt_gng/blob/master/README.txt) | [binaries](https://github.com/jotego/jt_gng/tree/master/releases/mist) | [Jotego](https://www.patreon.com/topapate) |
 
