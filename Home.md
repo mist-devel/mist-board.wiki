@@ -54,7 +54,7 @@ Start with these; more pages and details are available inside the wiki.
 [Current Status](CoreStatus)
   * 25+ Computers
   * 12+ Consoles
-  * Lots of Arcade games!
+  * over 100 Arcade games!
 
 
 ## Hardware ##
