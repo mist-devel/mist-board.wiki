@@ -60,7 +60,7 @@
     * [VIC-20](https://github.com/gyurco/VIC20_MiST)
     * [Videopac](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
   * **Arcade cores**
-    * [Jotego's Capcom Arcades](https://github.com/jotego/jt_gng)
+    * [Jotego's Capcom Arcades](https://github.com/jotego/jtbin)
     * [Gehstock's collection (100+ cores)](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST)
     * [Arcade Wiki (old link)](CoreDocArcade)
   * **Hardware add-ons**
