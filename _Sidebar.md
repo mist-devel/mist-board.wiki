@@ -1,5 +1,5 @@
 #### [Home](https://github.com/mist-devel/mist-board/wiki)
-### MiST User Guide
+### MiST User Guides
 * [What is it?](WhatIsThis)
 * [FAQ](FaQ)
 * [Board overview](TheBoard)
