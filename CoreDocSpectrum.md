@@ -1,3 +1,5 @@
+Please go to [Sorgelig's up-to-date documentation with binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST)
+
 # Introduction #
 
 This page has operating instructions for the ZX Spectrum core.
