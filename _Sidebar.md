@@ -1,4 +1,4 @@
-#### [Home](https://github.com/mist-devel/mist-board/wiki)
+### [Home](https://github.com/mist-devel/mist-board/wiki)
 ### MiST User Guides
 * [What is it?](WhatIsThis)
 * [FAQ](FaQ)
