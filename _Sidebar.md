@@ -61,7 +61,7 @@
 * [Master System](CoreDocSMS)
 * [NES](CoreDocNES)
 * [SNES](CoreDocSNES)
-* [PC Engine](CoreDocPCE)
+* [PC Engine/TurboGrafx-16](CoreDocPCE)
 * [Vectrex](https://github.com/Gehstock/Mist_FPGA/tree/master/Console_MiST/GCE%20-%20Vectrex_MiST)
 * [Videopac/Odyssey²](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
 ### Arcade cores
