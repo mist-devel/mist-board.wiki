@@ -48,7 +48,7 @@
 * [MSX](CoreDocMSX)
 * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
 * [Sinclair ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
-* [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST)
+* [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md)
 * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
 * [Vector06](https://github.com/sorgelig/Vector06_MIST)
 ### Console cores
