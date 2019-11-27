@@ -113,6 +113,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | **Super Nintendo Entertainment System** |          |                              |             |
 | SNES on FPGA |  [Link](http://pgate1.at-ninja.jp/SNES_on_FPGA) | no                           |  |
 | SNES on an FPGA |  [Link](http://ece545.com/S15/reports/F10_SNES.pdf) | no                           | Unfinished student project |
+| FpgaSnes | [Link](https://github.com/srg320/FpgaSnes) | yes | Running perfectly on the MiST |
 
 # Other stuff #
 
