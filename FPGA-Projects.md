@@ -105,7 +105,7 @@ This page lists various known FPGA (Verilog and/or VHDL) implementations of clas
 | FPGAPCE      | [Link](https://github.com/Torlus/FPGAPCE) | yes                          | <font color='green'>Has been ported to the MIST</font> |
 |              |          |                              |             |
 | **Sega Genesis** |          |                              |             |
-| FPGAGen      | [Link](http://code.google.com/p/fpgagen/) | yes                          | Uses all three memory chips of the DE board, hard to port to the single SDRAM of the MiST |
+| FPGAGen      | [Link](http://code.google.com/p/fpgagen/) | yes                          | Runs perfectly on the MiST |
 |              |          |                              |             |
 | **Sega Master System** |          |                              |             |
 | SMS on FPGA  | [Link](http://fpga-hacks.blogspot.de/) | yes                          | <font color='green'>Has been ported to the MIST</font> |
