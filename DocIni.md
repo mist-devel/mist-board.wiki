@@ -55,6 +55,10 @@ Joystick reordering is used when one or more USB joystick devices are detected, 
 
 Joystick remapping allows to rearrange the joystick/gamepad buttons. More information can be found [here](USBJoystickMapping).
 
+## joystick_emu_fixed_index ##
+
+Setting this to 1 will always emulate joystick 0 and 1 if controller emulation turned on (via Num Lock). Default is to follow the reordering of the DB9 ports.
+
 ## led_animation ##
 
 If set to 1, the four LEDs on the bottom side of the MIST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
