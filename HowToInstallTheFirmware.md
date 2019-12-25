@@ -10,8 +10,8 @@ The firmware comes in two formats:
 These are required for the various ways to update the firmware. There are three methods to update the firmware:
 
   * Update via OSD: This is the easiest way and is recommanded. But this requires a working firmware to be already present
-  * Update via Sam-BA: This requires a micro USB cable and is a little bit more tricky, but it even works if there's no working firmware present. This can thud be used for emergency flashing e.g. after an unsuccessful flash attempt.
-  * Update via JTAG: This is the fastest approach but needs a special jtag interface. This is mainly used during development. But this can also be used for emergency flashing.
+  * Update via Sam-BA: This requires a micro USB cable and is a little bit more tricky, but it even works if there's no working firmware present. This can thus be used for emergency flashing--e.g. after an unsuccessful flash attempt.
+  * Update via JTAG: This is the fastest approach, but it needs a special JTAG interface. This is mainly used during development, but this can also be used for emergency flashing.
 
 # Can i brick my MIST with this? #
 
