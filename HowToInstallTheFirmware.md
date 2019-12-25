@@ -7,7 +7,7 @@ The firmware comes in two formats:
   * **firmware.bin** is the raw binary of the firmware. This can be uploaded to the MIST board using special flashers
   * **firmware.upg** is the same firmware in a format suited for self-update via the on-screen-display (OSD)
 
-These are required for the various ways to update the firmware. Three methods to do so exist:
+These are required for the various ways to update the firmware. There are three methods to update the firmware:
 
   * Update via OSD: This is the easiest way and is recommanded. But this requires a working firmware to be already present
   * Update via Sam-BA: This requires a micro USB cable and is a little bit more tricky, but it even works if there's no working firmware present. This can thud be used for emergency flashing e.g. after an unsuccessful flash attempt.
