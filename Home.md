@@ -20,7 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|19-Dec-2019 | Even more arcade cores in [Gehstock's collection](https://github.com/Gehstock/Mist_FPGA) (Bomb Jack, Spy Hunter, Tapper, Timber, Atari Tetris and many more!)
+|19-Dec-2019 | Even more arcade cores in [Gehstock's collection](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) (Bomb Jack, Spy Hunter, Tapper, Timber, Atari Tetris and many more!)
 |18-Nov-2019 | Jotego releases more [Arcade cores](https://github.com/jotego/jtbin) (Commando, Vulgus, Tiger Road, Bionic Commando, GunSmoke)
 |26-Sep-2019 | [Nintendo SNES](CoreDocSNES) core ported to MIST by gyurco! Port of srg320's core.
 |20-Aug-2019 | New [Atari ST/STe](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery) core based on original schematics and many cycle-exact components.
