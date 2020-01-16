@@ -32,7 +32,7 @@ Videos (click to view):
 |24-Sep-2018 | Updated links to Amstrad CPC, C-16/Plus4, Sam Coupe, VIC-20, ZX-81 |
 |20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines. |
 |19-Aug-2018 | Alternative core [ZX Spectrum 48k](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) that loads SNA files |
-|19-Aug-2018 | Many new [Arcade cores](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST) have been ported by Gehstock. |
+|19-Aug-2018 | Many new [Arcade cores](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) have been ported by Gehstock. |
 |20-Apr-2018 | Major improvements to the [Sega Genesis/Megadrive](http://www.atari-forum.com/viewtopic.php?f=115&t=31029&start=175#p343793) core. |
 |27-Feb-2017 | RGB 15khz support added to [ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) and [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) |
 
