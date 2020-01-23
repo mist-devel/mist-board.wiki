@@ -20,13 +20,14 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|23-Jan-2020 | [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) fixed by gyurco. Haunted House now works! | 
 |19-Dec-2019 | Even more arcade cores in [Gehstock's collection](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) (Bomb Jack, Spy Hunter, Tapper, Timber, Atari Tetris and many more!)
 |18-Nov-2019 | Jotego releases more [Arcade cores](https://github.com/jotego/jtbin) (Commando, Vulgus, Tiger Road, Bionic Commando, GunSmoke)
 |26-Sep-2019 | [Nintendo SNES](CoreDocSNES) core ported to MIST by gyurco! Port of srg320's core.
 |20-Aug-2019 | New [Atari ST/STe](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery) core based on original schematics and many cycle-exact components.
 |20-May-2019 | Finally the main 8-bit cores got native tape format support: TAP for [C64](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpga64), [C16](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16) and [VIC-20](https://github.com/gyurco/VIC20_MiST/releases), TZX for [ZX-Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) and CDT for [Sorgelig's Amstrad CPC](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) and [Renaud Helias' Amstrad](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
-|29-Apr-2019 | New [1943](https://github.com/jotego/jt_gng) arcade game from Jose Tejada (Jotego).
-|19-Jan-2019 | New [Ghost'n Goblins](https://github.com/jotego/jt_gng) arcade game from Jose Tejada (Jotego). Read the [instructions](https://github.com/jotego/jt_gng) how to use your ROMs, and [download](https://github.com/jotego/jt_gng/blob/master/releases/gng-mist.zip) the core. |
+|29-Apr-2019 | New [1943](https://github.com/jotego/jtbin) arcade game from Jose Tejada (Jotego).
+|19-Jan-2019 | New [Ghost'n Goblins](https://github.com/jotego/jtbin) arcade game from Jose Tejada (Jotego). 
 |04-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
 |18-Nov-2018 | Updated Genesis/Mega Drive and Colecovision cores with cycle-perfect CPUs. |
 |24-Sep-2018 | Updated links to Amstrad CPC, C-16/Plus4, Sam Coupe, VIC-20, ZX-81 |
@@ -34,7 +35,6 @@ Videos (click to view):
 |19-Aug-2018 | Alternative core [ZX Spectrum 48k](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) that loads SNA files |
 |19-Aug-2018 | Many new [Arcade cores](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) have been ported by Gehstock. |
 |20-Apr-2018 | Major improvements to the [Sega Genesis/Megadrive](http://www.atari-forum.com/viewtopic.php?f=115&t=31029&start=175#p343793) core. |
-|27-Feb-2017 | RGB 15khz support added to [ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) and [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) |
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
