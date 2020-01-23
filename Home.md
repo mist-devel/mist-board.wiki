@@ -20,7 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|23-Jan-2020 | [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) fixed by gyurco. Haunted House now works! | 
+|23-Jan-2020 | [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) fixed by gyurco. Haunted House now works! Arcade cores Rampage,Journey,Power Drive,Sarge,Sky Skipper,Max RPM & Tropical Angel released in [Gehstock collection](https://github.com/Gehstock/Mist_FPGA_Cores). Black Tiger released by [Jotego](https://github.com/jotego/jtbin)| 
 |19-Dec-2019 | Even more arcade cores in [Gehstock's collection](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) (Bomb Jack, Spy Hunter, Tapper, Timber, Atari Tetris and many more!)
 |18-Nov-2019 | Jotego releases more [Arcade cores](https://github.com/jotego/jtbin) (Commando, Vulgus, Tiger Road, Bionic Commando, GunSmoke)
 |26-Sep-2019 | [Nintendo SNES](CoreDocSNES) core ported to MIST by gyurco! Port of srg320's core.
