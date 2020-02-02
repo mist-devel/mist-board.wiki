@@ -62,6 +62,8 @@ BASH script to validate, rename and prepare ROMS for this core. It also generate
 
 Put the script and NSRT executables inside the directory with the ROMS.
 
+Please note that the script cannot correctly detect and rename ExHiROM games (e.g. Captain Commando, Tales of Phantasia, Trials of Mana). These need to be renamed manually.
+
 # Contributors #
 
  * [Original core by srg320](https://github.com/MiSTer-devel/SNES_MiSTer)
