@@ -8,7 +8,7 @@
 * [Peripherals](Peripherals)
 * [Projects it is based on](ContriButions)
 * [Rom Management](RomManagement)
-* [Setting up an ini file](DocIni)
+* [Setting up a mist.ini file](DocIni)
 * [Tested Displays/Upscalers](Displays)
 * [Troubleshooting](Troubleshooting)
 * [Videos](VideoLinks)
