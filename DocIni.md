@@ -55,6 +55,15 @@ Joystick reordering is used when one or more USB joystick devices are detected, 
 
 Joystick remapping allows to rearrange the joystick/gamepad buttons. More information can be found [here](USBJoystickMapping).
 
+## joy_key_map ##
+
+This allows you to [USB HID keycodes](http://www.freebsddiary.org/APC/usb_hid_usages.php) (keyboard keys) to a joystick button. For example to map F1 key to Joystick L2 use:
+```
+[mist]
+joy_key_map=1000,3A
+```
+You can then use joystick_remap to remap that L2 key to a button on your joystick.
+
 ## joystick_emu_fixed_index ##
 
 Setting this to 1 will always emulate joystick 0 and 1 if controller emulation turned on (via Num Lock). Default is to follow the reordering of the DB9 ports.
