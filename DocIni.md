@@ -57,12 +57,12 @@ Joystick remapping allows to rearrange the joystick/gamepad buttons. More inform
 
 ## joy_key_map ##
 
-This allows you to [USB HID keycodes](http://www.freebsddiary.org/APC/usb_hid_usages.php) (keyboard keys) to a joystick button. For example to map F1 key to Joystick L2 use:
+This allows you to [USB HID keycodes](http://www.freebsddiary.org/APC/usb_hid_usages.php) (keyboard keys) to a joystick button. For example to map F1 key to Joystick L2 (1000) use:
 ```
 [mist]
 joy_key_map=1000,3A
 ```
-You can then use joystick_remap to remap that L2 key to a button on your joystick.
+You can then use joystick_remap to remap that L2 button to any button on your joystick/gamepad.
 
 ## joystick_emu_fixed_index ##
 
