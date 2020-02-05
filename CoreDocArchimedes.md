@@ -1,8 +1,6 @@
 # Introduction #
 
-This page has operating instructions for the Acorn Archimedes **BETA** core by Stephen Leary.
-
-**CURRENTLY THIS CORE IS IN BETA STATUS**
+This page has operating instructions for the Acorn Archimedes core by Stephen Leary.
 
   1. Basic internals are implemented.
   1. Two floppy disks with read/write support
@@ -34,6 +32,15 @@ The current version supports two floppy drives. Floppy disk images ADF format an
 
 Images named `floppy0.adf` and `floppy1.adf` are auto-inserted into the floppy disk drives on startup. Other images can be selected via the on-screen-display (OSD) which can be opened using the **Print Screen** key.
 
+# Hard disk images #
+
+The core supports the RISC Developments IDE interface podule. This allows to attach two IDE hard disk images to the core. They should be put to the root of the SD Card, and should me named as `amaster.hdf` and `aslave.hdf`. To use the images, appropriate CMOS settings should be applied. They can be found in the IDE interface manual. Since the core doesn't allow to save CMOS settings (yet), it's advisable to export the CMOS RAM from an emulator (Arculator's CMOS.RAM files are OK).
+
+There are some immediately usable files in the binaries folder:
+- [SVGAIDE.RAM](https://github.com/mist-devel/mist-binaries/blob/master/cores/archimedes/SVGAIDE.RAM) a CMOS file with SVGA (800x600) desktop resolution and one IDE drive.
+- [ARCHIE1.ZIP](https://github.com/mist-devel/mist-binaries/blob/master/cores/archimedes/archie1.zip) HDF image with an empty 512MB hard disk drive.
+- [RiscDevIDE.zip](https://github.com/mist-devel/mist-binaries/blob/master/cores/archimedes/RiscDevIDE.zip) Utilities disk for the Risc Developments IDE podule.
+- [RiscDev_IDEHDSystem_UG.pdf](https://github.com/mist-devel/mist-binaries/blob/master/cores/archimedes/RiscDev_IDEHDSystem_UG.pdf) User's manual for the Risc Developments IDE podule.
 
 ---
 
