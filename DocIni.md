@@ -137,7 +137,7 @@ is not explicitely specified in the ini file but appended automaticallc. The exa
 Roms are uploaded in the order they appear in the ini file. The rom option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
 
 # Per core settings override #
-Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name and new value for desired setting.
+Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name (case-insensitive) and new value for desired setting.
 Hardcoded names for specific cores: MINIMIG, ST, PACE, ARCHIE. For 8bit cores use names you see on main page of OSD on the left vertical stripe.
 
 example:
