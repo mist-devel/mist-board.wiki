@@ -175,7 +175,7 @@ Which is in our mapping table:
 Many other combinations are possible - giving you full flexibility on customizing how your HID-compatible controllers work with the MiST.
 
 # Tools #
-There's a [Windows tool](https://github.com/loborec/mist_usb_joystick_mapper/raw/master/mapper.exe) that can help creating these mappings.
+There's a [Windows tool](https://github.com/loborec/mist_usb_joystick_mapper) that can help creating these mappings.
 
 # Example mappings #
 
