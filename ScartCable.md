@@ -3,8 +3,8 @@
 The MIST can be connected to a SCART TV via a VGA to SCART cable. This must
 be supported by the running core and the core must generate a TV compliant 
 RGB signal with the appropriate composite sync signal in order to allow
-the TV to correctly pick up the signal. The video signal must be a 
-15kHz/50Hz PAL signal.
+the TV to correctly pick up the signal. The video signal must be 
+15kHz and can be 50hz or 60hz.
 
 ## Core support ##
 
@@ -16,24 +16,9 @@ scandoubler_disable=1
 
 The scandoubler is the component inside the Core that converts the standard TV signal the original machines generated into a VGA compliant signal. Disabling this component makes cores supporting this to output a signal similar to the one delivered by the original machine.
 
-## Supported cores ##
+You can also switch between 15khz and VGA output by holding down the middle button on the MiST.
 
-Cores know to support this option are:
-
-  - Atari ST
-  - Amiga AGA
-  - C64
-  - ZX Spectrum 
-  - VIC-20 
-  - ... and others ...
-
-Some cores come with their own method of enabling 15khz/TV support. This is
-e.g. true for the PC-Engine and MSX cores which allow to enable TV mode via
-an OSD option (so you need to connect a VGA screen first to be able to use
-the OSD and change mode). Or simply by using a certain core version as the
-Atari XL and Atari 5200 cores do.
-
-Please refer to the core documentation for details (see the links on the right).
+Most cores support this configuration. Some cores such as Plus Too (Mac) don't support 15khz as their output is too high resolution for 15khz. Atari 800 is a special case that requires a certain core version for the output you want.
 
 ## The cable ##
 
