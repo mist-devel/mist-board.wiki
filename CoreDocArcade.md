@@ -12,3 +12,16 @@ Also Jotego's Arcade core collection https://github.com/jotego/jtbin
 # Installation #
 
 The arcade cores are self-contained in their own `*`.rbf file, so it is enough to copy them and a Rom File (if neeeded) to the root of an SD card.
+
+# MRA and ARC files #
+
+Newer updates contains the so-called MRA files (invented in the MiSTer project), which greatly simplifies the creation of the ROM files. Just get a collection of zipped MAME ROM files and grab the [MRA tool](https://github.com/sebdel/mra-tools-c/tree/master/release). An example how to use it:
+
+```
+mra -A -z /path/to/mame/roms Defender.mra
+```
+
+This will create DEFENDER.ROM and Defender.arc files. Copy both of them next to the core's RBF (Defender.rbf in this case). Why need an ARC file? Some cores support more than one arcade machine, and the ARC file contains information about the hardware variant, and the ROM file to load. So instead of having 4 RBFs for the Defender-like hardware, there's only one RBF, and 4 ARC files.
+
+If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only.
+
