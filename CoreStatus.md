@@ -61,7 +61,7 @@ Single-game arcade boards
 
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
-| Gehstock Collection | [documentation](https://github.com/Gehstock/Mist_FPGA/blob/master/Arcade_MiST/README.txt) | [binaries](https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST) | Gehstock |
+| Gehstock Collection | [documentation](https://github.com/mist-devel/mist-board/wiki/CoreDocArcade) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) | Gehstock |
 | Capcom arcades | [documentation](https://github.com/jotego/jt_gng/blob/master/README.txt) | [binaries](https://github.com/jotego/jt_gng/tree/master/releases/mist) | [Jotego](https://www.patreon.com/topapate) |
 
 # Other stuff #
