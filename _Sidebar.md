@@ -65,9 +65,9 @@
 * [Vectrex](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Console_MiST/GCE%20-%20Vectrex_MiST)
 * [Videopac/Odyssey²](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
 ### Arcade cores
+* [Arcade Core overview](CoreDocArcade)
 * [Gehstock's collection (100+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
 * [Jotego's Capcom Arcades](https://github.com/jotego/jtbin)
-* [Arcade Core overview](CoreDocArcade)
 ### Hardware add-ons
 * [Adding a power DC jack](PwrDcJack)
 * [MIDI add-on board](MidiAddon)
