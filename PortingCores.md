@@ -1,5 +1,5 @@
 The MIST is not the first FPGA board and not the first FPGA
-project. [FPGA Projects](../FPGA-Projects) lists FPGA based projects that may be
+project. [FPGA Projects](../wiki/FPGA-Projects) lists FPGA based projects that may be
 interesting for the MIST board as well. The effort of porting depends
 very much on the complexity of the project to be ported.
 
