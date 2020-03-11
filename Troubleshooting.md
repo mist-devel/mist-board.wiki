@@ -47,3 +47,13 @@ Some little debug output is also done via the VGA output. But this is rather lim
 # FPGA debugging #
 
 It is even possible to do live debegging of FPGA internals. This required in-depth know-how of the FPGA, the ability to synthesize special debug versions of the core and a USB-Blaster cable to connect to the core running inside the FPGA.
+
+# MiST fails to power up #
+
+If your MiST fails to power up check up these items:
+
+1. The SD card is correctly inserted
+2. There is no JTAG connector attached. Some JTAG connectors may output a voltage when not used and that can cause problems in MiST
+3. The attached USB devices do not have their own power source. Similar to point 2. This can happen especially with USB hubs or USB switches as they often take power from more than one source and can propagate it. Disconnect those USB devices if MiST doesn't power up
+
+You may need to leave the MiST off for a minute or two before powering it up again if the cause of the problem was 2 or 3.
