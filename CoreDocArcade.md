@@ -21,12 +21,12 @@ Newer updates contains the so-called MRA files (invented in the MiSTer project),
 mra -A -z /path/to/mame/roms Defender.mra
 ```
 
+This will create DEFENDER.ROM and "Defender (Red label).arc" files. Copy both of them next to the core's RBF (Defender.rbf in this case). Why do you need an ARC file? Some cores support more than one arcade machine, and the ARC file contains information about the hardware variant, and the ROM file to load. So instead of having 4 RBFs for the Defender-like hardware, there's only one RBF, and 4 ARC files.
+
 In a bash-like shell, you can create ROMs and ARCs from several MRAs easily:
 ```
 for i in *.mra; do mra -A -z /path/to/mame/roms "$i"; done
 ```
-
-This will create DEFENDER.ROM and "Defender (Red label).arc" files. Copy both of them next to the core's RBF (Defender.rbf in this case). Why do you need an ARC file? Some cores support more than one arcade machine, and the ARC file contains information about the hardware variant, and the ROM file to load. So instead of having 4 RBFs for the Defender-like hardware, there's only one RBF, and 4 ARC files.
 
 If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only.
 
