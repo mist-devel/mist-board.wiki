@@ -27,6 +27,10 @@ In a bash-like shell, you can create ROMs and ARCs from several MRAs easily:
 ```
 for i in *.mra; do mra -A -z /path/to/mame/roms "$i"; done
 ```
+The same in Windows shell:
+```
+for %f in (*.mra) do (mra -A -z /path/to/mame/roms "%f")
+```
 
 If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only.
 
