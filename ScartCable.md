@@ -53,6 +53,9 @@ from noise.
 
 ### Diagram ###
 
+**Beware that this diagram is for building a male SCART cable.**  
+If you want to make a VGA to **female** SCART connector adapter, you have to solder SCART audio pins to 1 and 3 instead of 2 and 6 respectively, and SCART sync signal to 19 instead of 20. This is because **SCART cables are crossed**.
+
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.png' title='mapper supprot' width='640px' />
 
 [PDF](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.pdf)
