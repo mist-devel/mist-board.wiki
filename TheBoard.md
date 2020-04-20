@@ -2,7 +2,7 @@
 
 # Main Components #
 
-  * Altera Cyclone EP3C25 FPGA
+  * Altera Cyclone EP3C25 FPGA (24,624 Logic Elements. 66 M9K blocks)
   * 32 Megabytes 16 bit wide SDR SDRAM
   * AT91SAM7S56 ARM IO controller
   * MAX3421E USB host controller
