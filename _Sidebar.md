@@ -82,6 +82,7 @@
 * [MIST developer tutorials](https://github.com/mist-devel/mist-board/tree/master/tutorials)
 * [Porting cores](PortingCores)
 * [SDRAM details](TG68SDRAM)
+* [ARC files](ARC-Files)
 ### Hardware Development
 * [Compiling firmware](HowToCompileTheFirmware)
 * [Pin usage on the FPGA](Pins)
