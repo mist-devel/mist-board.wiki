@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|02-May-2020 | Don't forget to check your favourite demo in the [C64 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64). Massive fixes in every components, especially in the VIC-II chip!| 
 |31-Jan-2020 | More stunning Arcade cores from Gehstock & Gyurco: Williams Bubbles, Joust, Robotron 2084, Sinistar, Splat, Stargate, (and Defender fixes) in [Gehstock collection](https://github.com/Gehstock/Mist_FPGA_Cores).| 
 |23-Jan-2020 | [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) fixed by gyurco. Haunted House now works! Arcade cores Rampage,Journey,Power Drive,Sarge,Sky Skipper,Max RPM & Tropical Angel released in [Gehstock collection](https://github.com/Gehstock/Mist_FPGA_Cores). Black Tiger released by [Jotego](https://github.com/jotego/jtbin)| 
 |19-Dec-2019 | Even more arcade cores in [Gehstock's collection](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) (Bomb Jack, Spy Hunter, Tapper, Timber, Atari Tetris and many more!)
