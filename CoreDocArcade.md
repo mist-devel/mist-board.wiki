@@ -32,5 +32,5 @@ The same in Windows shell:
 for %f in (*.mra) do (mra -A -z /path/to/mame/roms "%f")
 ```
 
-If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only.
+If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only. Although some games require DIP switch information present only in the ARC file so in case of malfunction when using the RBF directly, try generating the ARC and running from it.
 
