@@ -312,6 +312,8 @@ Also it's possible to have 2 disk "slots", for simultaneous access for 2 images.
 "S0,DSK,Mount A:;S1,DSK,Mount B:;". Beware that slot 0 allows to access the whole SD-Card by
 default, and CoreName.vhd file, if such file exists at the root directory.
 
+**P**age option defines sub-menu items. To define a submenu on the main page, use the the format: "Px,Name;". x is a number from 1 to 9. To put options on the specific page, prefix the normal option with "Px". Example: "P1,DIP switches;P1O3,Service Mode,Off,On;".
+
 **V**ersion string will display a custom string in the OSD.
 
 A full config string may look like this:
