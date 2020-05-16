@@ -153,3 +153,29 @@ scandoubler_disable=1
 ```
 
 "mist" section should be the first section in INI!
+
+# Special sections for Minimig and Atari ST #
+
+```
+[minimig_config]
+kick1x_memory_detection_patch=1
+conf_default="68020 AGA"
+;conf_1="68000 ECS"
+;conf_2="68000 OCS"
+;conf_3=
+;conf_4=
+
+[atarist_config]
+conf_default="STe 2.06"
+;conf_1="STf 1.04"
+;conf_2="MSTe"
+;conf_3="STeroids"
+;conf_4=
+```
+## kick1x_memory_detection_patch ##
+
+Patches Kickstart 1.x to detect the memory size in every boot.
+
+## conf_XXX ##
+
+Displays a friendly name for profiles on the save/load profile OSD page.
