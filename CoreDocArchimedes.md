@@ -4,6 +4,7 @@ This page has operating instructions for the Acorn Archimedes core by Stephen Le
 
   1. Basic internals are implemented.
   1. Two floppy disks with read/write support
+  1. IDE interface with two (master/slave) drive support
   1. Sound support added but may not work in all situations.
   1. The core emulates an A3000 type machine with 4 MiB RAM with an ARM2a with caches disabled for now (has an A3010 style joystick interface).
   1. Core runs at ~91% of an ARM2 @ 8Mhz when using VGA Modes.
@@ -16,11 +17,10 @@ If someone has an MMC/SD card driver/podule then please mention it in the forums
   * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes)
   * [Source code](https://github.com/mist-devel/mist-board/tree/master/cores/archie)
   * [The Amber CPU core](http://opencores.org/project,amber)
-  * [Alternative core binary reportedly working on later MIST revisions](http://www.mediafire.com/file/1myv3d7jvd3jh4v/archimedes140MHZ.rar)
 
 # Installation #
 
-Make sure to upgrade to the [latest MiST firmware](https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware) first (190303 or later).
+Make sure to upgrade to the [latest MiST firmware](https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware) first (200516 or later).
 
 Copy the Archimedes core into the root folder of the SD card. To make the MiST start with this core, rename it to `core.rbf`.
 
@@ -34,7 +34,7 @@ Images named `floppy0.adf` and `floppy1.adf` are auto-inserted into the floppy d
 
 # Hard disk images #
 
-The core supports the RISC Developments IDE interface podule. This allows to attach two IDE hard disk images to the core. They should be put to the root of the SD Card, and should me named as `archie1.hdf` and `archie2.hdf`. To use the images, appropriate CMOS settings should be applied. They can be found in the IDE interface manual. Since the core doesn't allow to save CMOS settings (yet), it's advisable to export the CMOS RAM from an emulator (Arculator's CMOS.RAM files are OK).
+The core supports the RISC Developments IDE interface podule. This allows to attach two IDE hard disk images to the core. They should be put to the root of the SD Card, and should me named as `archie1.hdf` and `archie2.hdf`. To use the images, appropriate CMOS settings should be applied. They can be found in the IDE interface manual. You can export the CMOS RAM from an emulator (Arculator's CMOS.RAM files are OK), or just save it in the OSD menu to the SD Card.
 
 There are some immediately usable files in the binaries folder:
 - [SVGAIDE.RAM](https://github.com/mist-devel/mist-binaries/blob/master/cores/archimedes/SVGAIDE.RAM) a CMOS file with SVGA (800x600) desktop resolution and one IDE drive.
@@ -53,6 +53,8 @@ Press **Print Screen** to open the OSD menu (the MIST usual F12 is used by the A
   * Floppy 0: Choose the floppy disk images to use for floppy 0
   * Floppy 1: Choose the floppy disk images to use for floppy 1
   * OS ROM: Choose the RISC OS rom to use
+  * CMOS RAM: A 256 byte CMOS RAM file to use
+  * Save CMOS RAM: saves the current contents of the CMOS ram on the SD Card
   * Firmware & Core: Change MiST core or upgrade firmware
   * Save config: Save current config for next boot
 
@@ -62,8 +64,8 @@ You can move to other pages of settings by pressing the right arrow key.
 
   * Compatible versions of RISC OS are RISC OS 2, RISC OS 3.10, RISC OS 3.11 and RISC OS 3.19
   * Only RISC OS 3.1x supports (S)VGA compatible output for all screen modes.
-  * Older RISC OS 2.xx versions will need a VGA to SCART cable at present (future versions may have a scandoubler).
-  * To use RGB SCART, keep tapping the 0 numpad key at boot.
+  * Older RISC OS 2.xx versions will need a VGA to SCART cable at present (or use the built-in scandoubler for VGA screens).
+  * To use RGB SCART, keep tapping the 0 numpad key at boot (or set up the CMOS RAM for an appropriate screen mode, and save it).
 
 ## License notes ##
 
