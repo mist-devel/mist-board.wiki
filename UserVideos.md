@@ -37,6 +37,3 @@ Unboxing the MIST
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=DF0XlG4r_B0' target='_blank'><img src='http://img.youtube.com/vi/DF0XlG4r_B0/0.jpg' width='425' height=344 /></a>
 Video and audio enhancements
-
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=6EQryBmATwM' target='_blank'><img src='http://img.youtube.com/vi/6EQryBmATwM/0.jpg' width='425' height=344 /></a>
-A third party core running on the MIST
