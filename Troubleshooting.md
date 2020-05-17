@@ -1,3 +1,9 @@
+1. [LEDs](#leds)
+2. [Troubleshooting the IO controller](#troubleshooting-the-io-controller)
+3. [VGA output](#vga-output)
+4. [FPGA debugging](#fpga-debugging)
+5. [MiST fails to power up](#mist-fails-to-power-up)
+
 # LEDs #
 
 The three LEDs are the most fundamental indicators on the board and may help you find the source of problems. Their meaning is:
@@ -18,7 +24,7 @@ The blink codes consist of a sequence of on-off events with a 1 second pause in 
 
 # Troubleshooting the IO controller #
 
-If the red RED led blinks, then the IO controller is flashed with at least some version of the firmware and is working. The RS232 may give further information on the problem.
+If the red LED blinks, then the IO controller is flashed with at least some version of the firmware and is working. The RS232 may give further information on the problem.
 
 ## RS232 ##
 
@@ -26,9 +32,11 @@ The MIST boards IO controller has a serial interface used mainly for development
 
 In the prototypes this is wired to a real rs232 interface (some jumpers have to be set correctly) and the IO controller uses this to output extensive debug information incl. Firmware version and information about the SD card, the data being uploaded to the FPGA. Just attach a RS232 cable or USB-to-RS232 converter to this port is sufficient.
 
-The series boards don't have the full rs232. Instead the serial port of the ARM io controller is present on connector SV3, a four pin header close to the ARM IO controller next to the SD card slot. If this port is to be used for debugging, development or trouble shooting, then a rs232 converter like [this one](http://www.emartee.com/product/41777/) needs to be used. [Similar devices](http://www.elecfreaks.com/store/usb-to-rs232-converter-p-228.html) exist for use with USB. Another option is the Bus Pirate in [Transparent UART bridge mode](http://dangerousprototypes.com/docs/UART).
+The series boards don't have the full rs232. Instead the serial port of the ARM io controller is present on connector SV3, a four pin header close to the ARM IO controller next to the SD card slot. If this port is to be used for debugging, development or trouble shooting, then a rs232 converter like [this one](http://www.emartee.com/product/41777/) needs to be used. [Similar devices](https://www.adafruit.com/product/954) exist for use with USB. Another option is the Bus Pirate in [Transparent UART bridge mode](http://dangerousprototypes.com/docs/UART).
 
 The parameters used on the RS232 port are 115200 bit/s 8n1.
+
+See also: [[Usb2Serial]]
 
 ## USB ##
 
@@ -46,7 +54,7 @@ Some little debug output is also done via the VGA output. But this is rather lim
 
 # FPGA debugging #
 
-It is even possible to do live debegging of FPGA internals. This required in-depth know-how of the FPGA, the ability to synthesize special debug versions of the core and a USB-Blaster cable to connect to the core running inside the FPGA.
+It is even possible to do live debugging of FPGA internals. This required in-depth know-how of the FPGA, the ability to synthesize special debug versions of the core and a USB-Blaster cable to connect to the core running inside the FPGA.
 
 # MiST fails to power up #
 
@@ -57,3 +65,5 @@ If your MiST fails to power up check up these items:
 3. The attached USB devices do not have their own power source. Similar to point 2. This can happen especially with USB hubs or USB switches as they often take power from more than one source and can propagate it. Disconnect those USB devices if MiST doesn't power up
 
 You may need to leave the MiST off for a minute or two before powering it up again if the cause of the problem was 2 or 3.
+
+If the firmware is broken see [[https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware]] for different methods how to recover the firmware.
