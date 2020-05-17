@@ -66,4 +66,4 @@ If your MiST fails to power up check up these items:
 
 You may need to leave the MiST off for a minute or two before powering it up again if the cause of the problem was 2 or 3.
 
-If the firmware is broken see [[https://github.com/mist-devel/mist-board/wiki/HowToInstallTheFirmware]] for different methods how to recover the firmware.
+If the firmware is broken see [[HowToInstallTheFirmware]] for different methods how to recover the firmware.
