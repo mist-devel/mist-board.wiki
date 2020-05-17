@@ -64,14 +64,15 @@ This list is not exhaustive, but should give you an idea of which controllers wo
 
 | **Brand** | **Description** | **Image** |
 |:----------|:----------------|:----------|
-| iBuffalo  | `SNES` classic controller | [image](http://i.imgur.com/CUBgkJK.jpg)|
 | Buffalo   | 'Famicom' classic controller | [image](http://i.imgur.com/BOoicBv.jpg) |
+| iBuffalo  | `SNES` classic controller | [image](http://i.imgur.com/CUBgkJK.jpg) |
+| iNNEXT    | `SNES` USB controller | [image](http://i.imgur.com/5AVcUfI.jpg) |
 | Retrolink | `NES` gamepad replica (rectangular case) |           |
-| Retrolink | `GameCube` gamepad replica|           |
-| Retrolink | `N64` gamepad replica | [image](http://i.imgur.com/hYIIym0.jpg)   |
+| Retrolink | `GameCube` gamepad replica |           |
+| Retrolink | `N64` gamepad replica | [image](http://i.imgur.com/hYIIym0.jpg) |
 | Retrolink | `Atari2600` joystick replica |           |
 | Speedlink | Competition Pro USB |           |
-| (unbranded) | Cheap SNES gamepad | [image ](http://i.imgur.com/YvuZpqk.jpg)|
+| (unbranded) | Cheap SNES gamepad | [image ](http://i.imgur.com/YvuZpqk.jpg) |
 
 The N64 gamepad replica can act as an analog joystick.
 
@@ -93,6 +94,14 @@ If you plug more than two joysticks the additional ones behave like they were co
 Standard form factor classic SD cards (<= 2GB) as well as SDHC cards (> 2GB) are supported. The use of a 1GB card of a well-known brand is recommended.
 
 The card has to be FAT formatted. If in doubt use a windows PC or even better a device like a digital camera to format the card.
+
+Known working SD cards:
+
+| **Brand** | **Description** | **Source** |
+|:----------|:----------------|:-----------|
+| SanDisk   | Extreme PRO 32 GB SDHC | Retrofun |
+| SanDisk   | Ultra 32GB SDHC | [Forum](http://www.atari-forum.com/viewtopic.php?f=115&t=25341) |
+| SanDisk   | Ultra 128GB SDXC | [Forum](http://www.atari-forum.com/viewtopic.php?f=115&t=25341) |
 
 # VGA screens #
 
