@@ -26,7 +26,7 @@ The MIST boards IO controller has a serial interface used mainly for development
 
 In the prototypes this is wired to a real rs232 interface (some jumpers have to be set correctly) and the IO controller uses this to output extensive debug information incl. Firmware version and information about the SD card, the data being uploaded to the FPGA. Just attach a RS232 cable or USB-to-RS232 converter to this port is sufficient.
 
-The series boards don't have the full rs232. Instead the serial port of the ARM io controller is present on connector SV3, a four pin header close to the ARM IO controller next to the SD card slot. If this port is to be used for debugging, development or trouble shooting, then a rs232 converter like [this one](http://www.emartee.com/product/41777/) needs to be used. [Similar devices](http://www.elecfreaks.com/store/usb-to-rs232-converter-p-228.html) exist for use with USB.
+The series boards don't have the full rs232. Instead the serial port of the ARM io controller is present on connector SV3, a four pin header close to the ARM IO controller next to the SD card slot. If this port is to be used for debugging, development or trouble shooting, then a rs232 converter like [this one](http://www.emartee.com/product/41777/) needs to be used. [Similar devices](http://www.elecfreaks.com/store/usb-to-rs232-converter-p-228.html) exist for use with USB. Another option is the Bus Pirate in [Transparent UART bridge mode](http://dangerousprototypes.com/docs/UART).
 
 The parameters used on the RS232 port are 115200 bit/s 8n1.
 
