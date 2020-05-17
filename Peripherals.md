@@ -2,16 +2,16 @@
 
 The MIST currently supports:
 
-  * Power supply
-  * USB keyboards
-  * USB mice
-  * USB-to-ethernet adaptors
-  * Wireless USB keyboard/mouse combos
-  * Classic C64 style joysticks
-  * SD cards
-  * VGA screens
-  * Speakers
-  * USB joysticks/gamepads
+  * [Power supply](#power-supply)
+  * [USB keyboards](#usb-keyboards)
+  * [USB mice](#usb-mice)
+  * [USB-to-ethernet adaptors](#usb-to-ethernet-adaptors)
+  * [Wireless USB keyboard/mouse combos](#wireless-usb-keyboardmouse-combos)
+  * [Classic C64 style joysticks](#classic-c64-style-joysticks)
+  * [USB joysticks/gamepads](#usb-joysticks-and-gamepads)
+  * [SD cards](#sd-cards)
+  * [VGA screens](#vga-screens)
+  * [Speakers](#speakers)
 
 Currently unsupported are:
 
@@ -23,11 +23,11 @@ Support for these is a matter of firmware support and they may be supported one 
 
 # Power supply #
 
-The board is powered via micro USB. The board draws ca. 300mA/5V. Additional power is required for attached perpherals. A total of 400mA is sufficient. The board can thus easily be powered from any PC USB port (providing 500mA) or standard USB phone charger (providing 1200mA).
+The board is powered via micro USB. The board draws ca. 300mA/5V. Additional power is required for attached peripherals. A total of 400mA is sufficient. The board can thus easily be powered from any PC USB port (providing 500mA) or standard USB phone charger (providing 1200mA).
 
 # USB keyboards #
 
-A USB keyboard to be used with the MIST needs to support the so-called "USB HID Boot mode". This is a simplified mode of communication with the keyboard mainly intended to be used when controlling the BIOS of a PC via USB keyboard. All USB keyboards tested so far support this and work properly on the MIST. This includes the keyboard part of all wireless keyboard mouse combos tested so far (inkl. the Rii and the K400).
+A USB keyboard to be used with the MIST needs to support the so-called "USB HID Boot mode". This is a simplified mode of communication with the keyboard mainly intended to be used when controlling the BIOS of a PC via USB keyboard. All USB keyboards tested so far support this and work properly on the MIST. This includes the keyboard part of all wireless keyboard mouse combos tested so far (incl. the Rii and the K400).
 
 # USB mice #
 
@@ -39,13 +39,15 @@ Only one mouse is presented to the system. If more than one mouse is connected t
 
 [The MiST is able to use certain USB-to-ethernet adaptors](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-10-ethernet) based on certain Asix chips (AX88772 family) to connect to an ethernet. Only a few cores support the ethernet adaptor, e.g. AtariST.
 
-| Product | VendorID:ProductID |
-|:--------|:-------------------|
-| Apple USB Adapter A1277 | 05ac:1402 |
-| D-Link Corp. DUB-E100 Fast Ethernet Adapter (**rev.B1**) | 2001:3c05 |
-| D-Link Corp. DUB-E100 Fast Ethernet Adapter (**rev.C1**) | 2001:1a02 |
-| NoName Wii Adapter | 0b95:7720 |
-| Plugable USB2-E100 | 0b95:7720 |
+These USB-to-ethernet adaptors are known to work:
+
+| Brand | Description | VendorID:ProductID |
+|:------|:------------|:-------------------|
+| Apple | USB Adapter A1277 | 05ac:1402 |
+| D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.B1**) | 2001:3c05 |
+| D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.C1**) | 2001:1a02 |
+| NoName | Wii Adapter | 0b95:7720 |
+| Plugable | USB2-E100 | 0b95:7720 |
 
 # Wireless USB keyboard/mouse combos #
 
@@ -61,7 +63,7 @@ These wireless combo devices are known to work:
 
 # Bluetooth USB and mice #
 
-Bluetooth devies are currently not supported.
+Bluetooth devices are currently not supported.
 
 # Classic C64 style joysticks #
 
@@ -91,7 +93,7 @@ This list is not exhaustive, but should give you an idea of which controllers wo
 The N64 gamepad replica can act as an analog joystick.
 
 
-## USB vs. atari style joysticks using more than two joysticks ##
+## USB vs. Atari style joysticks using more than two joysticks ##
 
 A real Atari ST has two Atari Style joystick ports. Port 0 is used for the mouse and port 1 is used for the joystick. If two joysticks are required the user has to unplug the mouse and use a second joystick in port 0.
 
