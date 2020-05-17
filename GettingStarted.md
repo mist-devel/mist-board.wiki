@@ -27,7 +27,8 @@ You need to place three files in the root directory of your FAT-formatted SD car
 
 Optionally, you can also include:
 
-* `system.fnt`, [the Atari font file](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt), if you want to use it for initial boot messages. Otherwise, it will use the same font as the on-screen display.
+* firmware below 200516: `system.fnt`, [the Atari font file](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/system.fnt), if you want to use it for initial boot messages. Otherwise, it will use the same font as the on-screen display.
+* firmware since 200516: `system.fnt` is the common font file for on-screen display and MiST core. It must contain 8x8 fonts, 768 bytes (ASCII chars 32-127) or 1024 bytes (ASCII chars 0-127) length file. [Fonts_MiSTer](https://github.com/MiSTer-devel/Fonts_MiSTer/blob/master/README.md) repo has a large collection of fonts.
 
 Make sure to name the files exactly as listed above: `core.rbf`, `tos.img`, `disk_a.st`, and optionally `system.fnt`.
 
