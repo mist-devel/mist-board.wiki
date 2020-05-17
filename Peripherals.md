@@ -5,6 +5,8 @@ The MIST currently supports:
   * Power supply
   * USB keyboards
   * USB mice
+  * USB-to-ethernet adaptors
+  * Wireless USB keyboard/mouse combos
   * Classic C64 style joysticks
   * SD cards
   * VGA screens
@@ -32,6 +34,18 @@ A USB keyboard to be used with the MIST needs to support the so-called "USB HID 
 MIST supports standard USB mice. Most simple mice tested so far work fine. Very few mice have been reported not to work. Also the mouse part in some wireless keyboard mouse combos doesn't work properly. If in doubt use a simple wheel mouse of a well-known brand.
 
 Only one mouse is presented to the system. If more than one mouse is connected they all drive the system mouse. From the embedded systems view (Atari ST / Amiga) only one mouse is connected. E.g. it's currently not possible to play two player dual-mouse games like Lemmings for the Amiga this way.
+
+# USB-to-ethernet adaptors #
+
+[The MiST is able to use certain USB-to-ethernet adaptors](https://github.com/mist-devel/mist-board/tree/master/tutorials/soc#lesson-10-ethernet) based on certain Asix chips (AX88772 family) to connect to an ethernet. Only a few cores support the ethernet adaptor, e.g. AtariST.
+
+| Product | VendorID:ProductID |
+|:--------|:-------------------|
+| Apple USB Adapter A1277 | 05ac:1402 |
+| D-Link Corp. DUB-E100 Fast Ethernet Adapter (**rev.B1**) | 2001:3c05 |
+| D-Link Corp. DUB-E100 Fast Ethernet Adapter (**rev.C1**) | 2001:1a02 |
+| NoName Wii Adapter | 0b95:7720 |
+| Plugable USB2-E100 | 0b95:7720 |
 
 # Wireless USB keyboard/mouse combos #
 
@@ -107,7 +121,7 @@ Known working SD cards:
 
 The video timing on the VGA output depends on the core being used (Atari ST / Amiga / whatever) and the compatibility varies from core to core and from screen to screen. Some of the classic TV video modes (e.g. the Atari ST color video modes) use a screen refresh rate that's outside the VGA standard although many screens can display it, anyway.
 
-For further information read e.g. the video section in HowTheAtariStCoreWorks.
+For further information read e.g. the video section in [[HowTheAtariStCoreWorks]].
 
 # Speakers #
 
