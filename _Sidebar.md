@@ -18,6 +18,7 @@
 * [Current core status](CoreStatus)
 * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
 * [MIDI support](Midi)
+* [SD card setup](SDCardSetup)
 * [Startup menu](https://github.com/sorgelig/Menu_MIST)
 ### Cores
 * [Atari ST](GettingStarted)
