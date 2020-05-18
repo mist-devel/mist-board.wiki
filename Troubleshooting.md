@@ -36,7 +36,7 @@ The series boards don't have the full rs232. Instead the serial port of the ARM 
 
 The parameters used on the RS232 port are 115200 bit/s 8n1.
 
-See also: [[Usb2Serial]]
+See also: [Usb2Serial debug board](Usb2Serial)
 
 ## USB ##
 
@@ -66,4 +66,4 @@ If your MiST fails to power up check up these items:
 
 You may need to leave the MiST off for a minute or two before powering it up again if the cause of the problem was 2 or 3.
 
-If the firmware is broken see [[HowToInstallTheFirmware]] for different methods how to recover the firmware.
+If the firmware is broken see [Installing firmware](HowToInstallTheFirmware) for different methods how to recover the firmware.
