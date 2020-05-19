@@ -12,6 +12,8 @@ Copy the following files to the root of the SD card:
 - the FPGA core as ```core.rbf```
 - ROMs and other files
 
+Optionally, add a [mist.ini](DocIni) configuration file.
+
 # SD card with multiple FPGA cores
 
 Common use case: small FPGA cores e.g. Arcade cores with corresponding ROMs.
@@ -23,8 +25,10 @@ To start one of the FPGA cores you need a startup menu:
 - [ManuFerHi's startup menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
 
 Copy the following files to the root of the SD card:
-- the startup menu FPGA core as ```core.rbf```.
+- the startup menu FPGA core as ```core.rbf```
 - the FPGA cores, ROMs and other files
+
+Optionally, add a [mist.ini](DocIni) configuration file.
 
 Since firmware 190601 it is possible to put FPGA cores into subdirectories.
 The subdirectories must have the system attribute set.
