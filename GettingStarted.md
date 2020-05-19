@@ -45,7 +45,7 @@ It should boot into the Atari ST desktop or into the kickstart splash screen.
 
 If you used the wrong core, the video output may be broken or the core may not boot at all, but it will not damage your board at all. To fix it, replace the wrong core on the SD card with the correct version.
 
-For other issues, check out the [troubleshooting page](Troubleshooting.md).
+For other issues, check out the [troubleshooting page](https://github.com/mist-devel/mist-board/wiki/Troubleshooting).
 
 # 3. Update the Firmware and Core
 
