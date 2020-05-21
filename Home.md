@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|21-May-2020 | Experimental General Sound interface in the [ZX Spectrum core](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum). Need to update the ROM file also.| 
 |16-May-2020 | The [Archimedes](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) finally supports saving the CMOS RAM. It needs a [firmware update](https://github.com/mist-devel/mist-binaries/tree/master/firmware), too.| 
 |02-May-2020 | Don't forget to check your favourite demo in the [C64 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64). Massive fixes in every components, especially in the VIC-II chip!| 
 |31-Jan-2020 | More stunning Arcade cores from Gehstock & Gyurco: Williams Bubbles, Joust, Robotron 2084, Sinistar, Splat, Stargate, (and Defender fixes) in [Gehstock collection](https://github.com/Gehstock/Mist_FPGA_Cores).| 
