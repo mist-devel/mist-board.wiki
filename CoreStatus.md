@@ -62,13 +62,13 @@ Single-game arcade boards
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
 | Gehstock Collection | [documentation](https://github.com/mist-devel/mist-board/wiki/CoreDocArcade) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) | Gehstock |
-| Capcom arcades | [documentation](https://github.com/jotego/jt_gng/blob/master/README.txt) | [binaries](https://github.com/jotego/jt_gng/tree/master/releases/mist) | [Jotego](https://www.patreon.com/topapate) |
+| Capcom arcades | [documentation](https://github.com/jotego/jtbin/blob/master/README.md) | [binaries](https://github.com/jotego/jtbin/tree/master/mist) | [Jotego](https://www.patreon.com/topapate) |
 
 # Other stuff #
 New HDL designs that don't re-implement or emulate an existing machine
 
 | **Platform** | **Source** | **Link** |
 |:-------------|:-----------|:---------|
-| Multicomp    | https://github.com/wsoltys/multicomp | [link](http://searle.hostei.com/grant/Multicomp/index.html) |
+| Multicomp    | https://github.com/wsoltys/multicomp | [link](https://ws0.org/tag/multicomp/) |
 | TG68MiniSOC  |            | [link](https://github.com/robinsonb5/TG68_MiniSOC) |
 | ZPUFlex      |            | [link](http://retroramblings.net/?page_id=832) |
