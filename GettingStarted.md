@@ -1,4 +1,4 @@
-This page covers the initial setup of a MIST FPGA board.
+This page covers the initial setup of a MiST FPGA board.
 
 # What You Need
 
@@ -84,6 +84,7 @@ Once the board works there are many things to explore:
 * Press `F12` or the menu key on the connected keyboard to explore the on-screen display.
 * Connect a USB mouse or speakers.
 * Explore [other MIST cores](https://github.com/mist-devel/mist-board/wiki/CoreStatus).
+* Learn how to put [multiple FPGA cores on a SD card](SDCardSetup) and how to start them via [Startup menu](https://github.com/sorgelig/Menu_MIST).
 * Visit the [MIST section in the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101).
 * Visit the [MIST thread in the Minimig Forum](http://www.minimig.net/viewtopic.php?f=3&t=546).
 
