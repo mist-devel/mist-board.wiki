@@ -20,7 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
-|23-May-2020 | [Capcom CPS Arcade](https://github.com/jotego/jtbin) core released by Jotego. Use the [MRA tool](https://github.com/sebdel/mra-tools-c/tree/master/release) to create ROMS for it. Upgrade to the latest firmware. |
+|23-May-2020 | [Capcom CPS Arcade](https://github.com/jotego/jtbin) core released by Jotego. Use the [MRA tool](https://github.com/sebdel/mra-tools-c/tree/master/release) to create ROMS for it and get the MRA files from Jotego's site. Upgrade to the latest firmware. |
 |21-May-2020 | Experimental General Sound interface in the [ZX Spectrum core](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum). Need to update the ROM file also.| 
 |16-May-2020 | The [Archimedes](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) finally supports saving the CMOS RAM. It needs a [firmware update](https://github.com/mist-devel/mist-binaries/tree/master/firmware), too.| 
 |02-May-2020 | Don't forget to check your favourite demo in the [C64 core](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64). Massive fixes in every components, especially in the VIC-II chip!| 
