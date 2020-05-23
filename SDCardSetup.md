@@ -4,7 +4,7 @@ The SD card has to be FAT formatted. If in doubt use a Windows PC or even better
 
 # SD card with one FPGA core
 
-Common use case: FPGA cores with many files e.g. Computer cores with program, demo and games collections.
+Common use case: FPGA cores with many files e.g. Computer cores with programs, demos, games collections.
 
 This is for users that want several SD cards with only one system on each of them, e.g. one card for C64, one card for Amiga, ...
 
