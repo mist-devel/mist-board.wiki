@@ -84,6 +84,7 @@
 * [Porting cores](PortingCores)
 * [SDRAM details](TG68SDRAM)
 * [ARC files](ARC-Files)
+* [MRA files](CoreDocArcade#mra-and-arc-files)
 ### Hardware Development
 * [Compiling firmware](HowToCompileTheFirmware)
 * [Pin usage on the FPGA](Pins)
