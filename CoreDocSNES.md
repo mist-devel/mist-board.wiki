@@ -16,7 +16,7 @@
 Copy the `*.rbf` file at the root of the SD card.
 You can rename the file to core.rbf if you want the MIST to load it automatically at startup.
 
-Roms can be copied anywhere on the SD card (but SNES directory is preferred) and are selected via the OSD menu. They should be .SFC or .BIN ROM format. SMC ROMS will need to be converted to .SFC (easily done online). SMC only difference compared to SFC is that they have a 512byte header, the conversion tools will remove this. If there is no header on the SMC ROM you can simply rename it to SFC.
+Roms can be copied anywhere on the SD card (but SNES directory is preferred) and are selected via the OSD menu. They should be .SFC, .SMC or .BIN ROM format. SMC only difference compared to SFC is that they have a 512byte header, the core detects that from the file size.
 
 If a ROM doesn't work it's possible it uses one of the unsupported enhancement chips. Currently only DSPn variants (the most common chip), S-RTC1 and OBC-1 are supported .
 
