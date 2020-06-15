@@ -33,6 +33,7 @@
 | Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
 | TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80/output_files) | sebdel |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
+| Video Technology Laser 500 | [documentation](https://github.com/nippur72/Laser500_MiST/README.md)| [binaries](https://github.com/nippur72/Laser500_MiST/README.md/releases) | [nippur72](https://github.com/nippur72/Laser500_MiST) |
 | ZX Spectrum| [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 | ZX Spectrum 48K (alternative) | [documentation](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | [binaries](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | joco |
 | ZX80/ZX81  | [documentation](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZX8X](https://github.com/gyurco/ZX8X_MiST) |
