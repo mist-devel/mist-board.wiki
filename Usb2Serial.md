@@ -1,6 +1,6 @@
 # Overview #
 
-The USB2Serial debugging board allows you to watch the debug output of the ARM IO Controller. This is useful mainly for development and debugging, but may also help to trace problems.
+The USB2Serial debugging board allows you to watch the [serial port](https://github.com/mist-devel/mist-board/wiki/Troubleshooting#RS232) debug output of the ARM IO Controller. This is useful mainly for development and debugging, but may also help to trace problems.
 
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board//serial_connected.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/serial_connected.jpg)
 
