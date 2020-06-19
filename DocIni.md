@@ -1,8 +1,8 @@
 # Using mist.ini #
 
-The MiST firmware has a few configuration options available, which can be set by adding  a "mist.ini" file to the root of the SD card.
+The MiST firmware has a few configuration options available, which can be set by adding a ```mist.ini``` file to the root of the SD card.
 
-Overall the file should contain a "mist" tag at the top:
+Overall the file should contain a ```[mist]``` tag at the top:
 
 ```
 [mist]
@@ -44,7 +44,7 @@ If set to 1, some cores will disable their scandoubler to produce a 15khz video 
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
-Holding the middle (OSD) button for some seconds toggle this setting, too. This can be used to temporary switch displays without the need to edit mist.ini.
+Holding the middle (OSD) button for some seconds toggle this setting, too. This can be used to temporary switch displays without the need to edit ```mist.ini```.
 
 For more details see [Scart cable](ScartCable).
 
@@ -74,9 +74,13 @@ You can then use joystick_remap to remap that L2 button to any button on your jo
 
 Setting this to 1 will always emulate joystick 0 and 1 if controller emulation turned on (via Num Lock). Default is to follow the reordering of the DB9 ports.
 
+## joystick_db9_fixed_index ##
+
+Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 200614).
+
 ## led_animation ##
 
-If set to 1, the four LEDs on the bottom side of the MIST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
+If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
 
 ## ypbpr ##
 
@@ -105,12 +109,12 @@ Set to 1 to revert back to an old mouse handler which may solve compatibility is
 
 ## joystick\_ignore\_hat ##
 
-If set to 1, the firmware will revert to old behavior of using analog axes instead of the digital direction pad, which is the default behaviour for newer firmwares (since firmware\_150524).
+If set to 1, the firmware will revert to old behavior of using analog axes instead of the digital direction pad, which is the default behaviour for newer firmwares (since firmware 150524).
 
 ## key\_remap ##
 
 This allows you to remap USB HID keycodes reported to the cores. For example, if you want to exchange the keys 'a' and 'b' on your keyboard you'd want to have the USB HID keycodes 04 (the USB Usage ID of the key labeled 'a') and 05
-to be exchanged the mist.ini would look like:
+to be exchanged the ```mist.ini``` would look like:
 
 ```
 [mist]
@@ -122,10 +126,10 @@ This makes key 04 to be reported as key 05 and vice versa.
 
 ## rom ##
 
-Most cores allow to upload a default rom named `<corename>.rom`. For some cores like the c16 core this file
-includes several rom files. In case of the c16 this file e.g. includes the 16 kBytes floppy rom, the 16 kBytes
-kernal rom and the 16 kBytes basic rom. These are usually only available as seperate files and the user
-would have to combine them into one file for MIST upload.
+Most cores allow to upload a default ROM named `<corename>.rom`. For some cores like the c16 core this file
+includes several ROM files. In case of the c16 this file e.g. includes the 16 kBytes floppy ROM, the 16 kBytes
+kernal ROM and the 16 kBytes basic ROM. These are usually only available as seperate files and the user
+would have to combine them into one file for MiST upload.
 
 The rom option allows to specify several file names for upload like so:
 
@@ -140,19 +144,19 @@ short (max 8 characters) and they must only consist of uppercase letters and num
 is not explicitely specified in the ini file but appended automaticallc. The example above would load the
 16 kBtyes 1541KRNL.ROM file and the 16 kBytes KERNAL.ROM file whenever the c16 core is being loaded.
 
-Roms are uploaded in the order they appear in the ini file. The rom option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
+ROMs are uploaded in the order they appear in the ini file. The ROM option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
 
 # Per core settings override #
 Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name (case-insensitive) and new value for desired setting.
 Hardcoded names for specific cores: MINIMIG, ST, PACE, ARCHIE. For 8bit cores use names you see on main page of OSD on the left vertical stripe.
 
-example:
+Example:
 ```
 [minimig]
 scandoubler_disable=1
 ```
 
-"mist" section should be the first section in INI!
+```[mist]``` section should be the first section in ```mist.ini```!
 
 # Special sections for Minimig and Atari ST #
 
