@@ -28,6 +28,7 @@
 | HT 1080Z | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z) | joco (TRS-80 clone)|
 | Mattel Aquarius| TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |  |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
+| Oric       | [documentation](https://github.com/rampa069/Oric_Mist_48K/blob/master/ReadMe.md) | [binaries](https://github.com/rampa069/Oric_Mist_48K/tree/master/Release) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| (tba)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
