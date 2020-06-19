@@ -53,6 +53,7 @@
 * [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md)
 * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
 * [Vector06](https://github.com/sorgelig/Vector06_MIST)
+* [Video Technology Laser 350/500/700](https://github.com/nippur72/Laser500_MiST)
 ### Console cores
 * [Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade)
 * [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600)
