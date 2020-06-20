@@ -23,10 +23,10 @@ key_remap=05,04
 hid_button_remap=
 joystick_remap=
 joy_key_map=
+
 [c16]
 rom=1541KRNL
 rom=KERNAL
-
 ```
 
 Comments can be added after each setting by using ; e.g.:
@@ -40,7 +40,11 @@ scandoubler_disable=0 ; leave at 0 if not sure
 
 ## scandoubler\_disable ##
 
-If set to 1, some cores will disable their scandoubler to produce a 15khz video signal. This works better for upscalers and arcade displays. Also if you want to use a VGA-to-SCART cable with MiST, you need to set this option to 1.
+```scandoubler_disable=<0,1>```
+
+Default: 0
+
+If set to 1, some cores will disable their scandoubler to produce a 15 kHz video signal. This works better for upscalers and arcade displays. Also if you want to use a VGA-to-SCART cable with MiST, you need to set this option to 1.
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
@@ -50,47 +54,91 @@ For more details see [Scart cable](ScartCable).
 
 ## csync\_disable ##
 
+```cysync_disable=<0,1>```
+
+Default: 0
+
 In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and constant high level on Pin 14. Some older, non-VGA monitor, which accepts a 15 kHz video signal doesn't work with that properly, they need separate HSync and VSync. Set this to 1 to enable these monitors to work. Core support for this setting is only at the beginning (as of Feb 2020).
 
 ## joystick0_prefer_db9 ##
+
+```joystick_prefer_db9=<0,1>```
+
+Default: 0
 
 If set to 1, it disables joystick0 reordering. Default value is 0.
 Joystick reordering is used when one or more USB joystick devices are detected, and it moves any DB9 - connected devices to joystick numbers 3, 4, etc. When this setting is enabled, it allows use of a real Amiga DB9 mouse even if USB devices are present.
 
 ## joystick_remap ##
 
-Joystick remapping allows to rearrange the joystick/gamepad buttons. More information can be found [here](USBJoystickMapping).
+```joystick_remap=<VendorID,ProductID,input mapping[,input mapping[,...]]>```
+
+Joystick remapping allows to rearrange the joystick/gamepad buttons. For more information see [USB Joystick Mapping](USBJoystickMapping).
 
 ## joy_key_map ##
 
-This allows you to [USB HID keycodes](http://www.freebsddiary.org/APC/usb_hid_usages.php) (keyboard keys) to a joystick button. For example to map F1 key to Joystick L2 (1000) use:
+```joy_key_map=<joystick button code>,<USB HID keycode>```
+
+This allows you to map [USB HID keycodes](http://www.freebsddiary.org/APC/usb_hid_usages.php) (keyboard keys) to a joystick button. For example to map F1 key to Joystick L2 (1000) use:
 ```
 [mist]
 joy_key_map=1000,3A
 ```
-You can then use joystick_remap to remap that L2 button to any button on your joystick/gamepad.
+You can then use ```joystick_remap``` to remap that L2 button to any button on your joystick/gamepad.
 
 ## joystick_emu_fixed_index ##
+
+```joystick_emu_fixed_index=<0,1>```
+
+Default: 0
 
 Setting this to 1 will always emulate joystick 0 and 1 if controller emulation turned on (via Num Lock). Default is to follow the reordering of the DB9 ports.
 
 ## joystick_db9_fixed_index ##
 
+```joystick_db9_fixed_index=<0,1>```
+
+Default: 0
+
 Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 200614).
 
 ## led_animation ##
 
-If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
+```led_animation=<0,1>```
+
+Default: 0
+
+If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sold in clear cases) show some Knight Rider like animation.
 
 ## ypbpr ##
+
+```ypbpr=<0,1>```
+
+Default: 0
 
 If set to 1, some cores will enable component (YPbPr) video output. For more details see [YPbPr/RGsB cable](YPbPr_Cable).
 
 ## keep_video_mode ##
 
+```keep_video_mode=<0,1>```
+
+Default: 0
+
 If set to 1, YPbPr and/or Scandoubler modes will be preserved between cores till reset button is pressed (either on MiST board, or hard reset key combination).
 
+## key_menu_as_rgui ##
+
+```key_menu_as_rgui=<0,1>```
+
+Default: 0
+
+If set to 1, bind Menu USB key to RGUI (Right Amiga key in Minimig). For reduced keyboards without physical key.
+
 ## reset_combo ##
+
+```reset_combo=<0,1,2>```
+
+Default: 0
 
 Choose key combination for reset:
 ```
@@ -101,17 +149,33 @@ Choose key combination for reset:
 
 ## keyrah_mode ##
 
-If set to 0 then keyrah v2 converter will have special tweaks for convenient usage in Minimig and other cores. Please note it requires ISO US/UK type of keyboard (with two blank keys). For ANSI and localized keyboards set this option to 1 to disable all keyrah tweaks.
+```keyrah_mode=<KeyrahVIDPID>```
 
-## mouse\_boot\_mode ##
+KeyrahVIDPID:  
+```18d80002```: VendorID+ProductID for [Keyrah](http://wiki.icomp.de/wiki/Keyrah) v2  
+```23418037```:  VendorID+ProductID for Arduino Micro based Keyrah like [AMIGA 500/1000/2000 Keyboard Interface](https://forum.arduino.cc/index.php?topic=139358.0)  
+
+If set then  Keyrah v2 converter will have special tweaks for convenient usage in Minimig and other cores. Please note it requires ISO US/UK type of keyboard (with two blank keys). For ANSI and localized keyboards disable all Keyrah tweaks.
+
+## mouse_boot_mode ##
+
+```mouse_boot_mode=<0,1>```
+
+Default: 0
 
 Set to 1 to revert back to an old mouse handler which may solve compatibility issues with some mice (the default handler is much more compatible with keyboard/mouse wireless devices, though).
 
-## joystick\_ignore\_hat ##
+## joystick_ignore_hat ##
+
+```joystick_ignore_hat=<0,1>```
+
+Default: 0
 
 If set to 1, the firmware will revert to old behavior of using analog axes instead of the digital direction pad, which is the default behaviour for newer firmwares (since firmware 150524).
 
-## key\_remap ##
+## key_remap ##
+
+```key_remap=<USB HID keycode>,<USB HID keycode>```
 
 This allows you to remap USB HID keycodes reported to the cores. For example, if you want to exchange the keys 'a' and 'b' on your keyboard you'd want to have the USB HID keycodes 04 (the USB Usage ID of the key labeled 'a') and 05
 to be exchanged the ```mist.ini``` would look like:
@@ -124,7 +188,19 @@ key_remap=05,04
 
 This makes key 04 to be reported as key 05 and vice versa.
 
+## hid_button_remap ##
+
+```hid_button_remap=<vid>,<pid>,<offset>,<button>```
+
+Overrides the mapping of a USB HID code to a button of the MiST virtual gamepad for Device with VendorID ```vid``` and ProductID ```pid```. One has to know what is the bit location of buttons in the HID message, provide an offset, and then list the buttons to assign. 
+
+For more information see [this post](https://www.atari-forum.com/viewtopic.php?p=359712#p359712) on Atari-Forum.
+
 ## rom ##
+
+```rom=<DOS short filename>```
+
+```DOS short filename```: [filename](https://en.wikipedia.org/wiki/8.3_filename), max. 8 chars without ROM extension
 
 Most cores allow to upload a default ROM named `<corename>.rom`. For some cores like the c16 core this file
 includes several ROM files. In case of the c16 this file e.g. includes the 16 kBytes floppy ROM, the 16 kBytes
@@ -141,13 +217,13 @@ rom=KERNAL
 
 In this case a file named 1541KRNL.ROM and a file named KERNAL.ROM are uploaded. The files names must be
 short (max 8 characters) and they must only consist of uppercase letters and numbers. Also the .ROM extension
-is not explicitely specified in the ini file but appended automaticallc. The example above would load the
+is not explicitely specified in the ini file but appended automatically. The example above would load the
 16 kBtyes 1541KRNL.ROM file and the 16 kBytes KERNAL.ROM file whenever the c16 core is being loaded.
 
 ROMs are uploaded in the order they appear in the ini file. The ROM option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
 
 # Per core settings override #
-Each core may need some different settings like key remap or scandoubler enable/disable. Any option from "mist" section can be overridden for specific core. Just add another section with core name (case-insensitive) and new value for desired setting.
+Each core may need some different settings like key remap or scandoubler enable/disable. Any option from ```[mist]``` section can be overridden for specific core. Just add another section with core name (case-insensitive) and new value for desired setting.
 Hardcoded names for specific cores: MINIMIG, ST, PACE, ARCHIE. For 8bit cores use names you see on main page of OSD on the left vertical stripe.
 
 Example:
@@ -156,7 +232,7 @@ Example:
 scandoubler_disable=1
 ```
 
-```[mist]``` section should be the first section in ```mist.ini```!
+Keep in mind: ```[mist]``` section should be the first section in ```mist.ini```!
 
 # Special sections for Minimig and Atari ST #
 
@@ -178,8 +254,22 @@ conf_default="STe 2.06"
 ```
 ## kick1x_memory_detection_patch ##
 
+```kick1x_memory_detection_patch=<0,1```
+
+Default: 1
+
 Patches Kickstart 1.x to detect the memory size in every boot.
 
 ## conf_XXX ##
+
+```
+conf_default=<profile name>
+conf_1=<profile name>
+conf_2=<profile name>
+conf_3=<profile name>
+conf_4=<profile name>
+```
+
+```profile name``` length: 1...10 chars.
 
 Displays a friendly name for profiles on the save/load profile OSD page.
