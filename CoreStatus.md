@@ -26,6 +26,7 @@
 | Commodore PET| TBA | [binaries](https://github.com/sorgelig/PET2001_MIST/tree/master/releases) | [PET2001](https://github.com/skibo/Pet2001_Nexys3) |
 | Commodore VIC-20 | (tba)    | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](http://fpgaarcade.com/?q=node/19) |
 | HT 1080Z | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z) | joco (TRS-80 clone)|
+| LM80C      | [documentation](https://github.com/nippur72/LM80C_MiST/tree/master/docs) | [binaries](https://github.com/nippur72/LM80C_MiST/tree/master/releases) | [LM80C](https://www.leonardomiliani.com/en/lm80c/) |
 | Mattel Aquarius| TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) |  |
 | MSX        | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) |  |
 | Oric       | [documentation](https://github.com/rampa069/Oric_Mist_48K/blob/master/ReadMe.md) | [binaries](https://github.com/rampa069/Oric_Mist_48K/tree/master/Release) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
