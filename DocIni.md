@@ -40,7 +40,7 @@ scandoubler_disable=0 ; leave at 0 if not sure
 
 ## scandoubler\_disable ##
 
-```scandoubler_disable=<0,1>```
+```scandoubler_disable=<0|1>```
 
 Default: 0
 
@@ -54,7 +54,7 @@ For more details see [Scart cable](ScartCable).
 
 ## csync\_disable ##
 
-```cysync_disable=<0,1>```
+```cysync_disable=<0|1>```
 
 Default: 0
 
@@ -62,7 +62,7 @@ In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and
 
 ## joystick0_prefer_db9 ##
 
-```joystick_prefer_db9=<0,1>```
+```joystick_prefer_db9=<0|1>```
 
 Default: 0
 
@@ -88,7 +88,7 @@ You can then use ```joystick_remap``` to remap that L2 button to any button on y
 
 ## joystick_emu_fixed_index ##
 
-```joystick_emu_fixed_index=<0,1>```
+```joystick_emu_fixed_index=<0|1>```
 
 Default: 0
 
@@ -96,7 +96,7 @@ Setting this to 1 will always emulate joystick 0 and 1 if controller emulation t
 
 ## joystick_db9_fixed_index ##
 
-```joystick_db9_fixed_index=<0,1>```
+```joystick_db9_fixed_index=<0|1>```
 
 Default: 0
 
@@ -104,7 +104,7 @@ Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 2
 
 ## led_animation ##
 
-```led_animation=<0,1>```
+```led_animation=<0|1>```
 
 Default: 0
 
@@ -112,7 +112,7 @@ If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sol
 
 ## ypbpr ##
 
-```ypbpr=<0,1>```
+```ypbpr=<0|1>```
 
 Default: 0
 
@@ -120,7 +120,7 @@ If set to 1, some cores will enable component (YPbPr) video output. For more det
 
 ## keep_video_mode ##
 
-```keep_video_mode=<0,1>```
+```keep_video_mode=<0|1>```
 
 Default: 0
 
@@ -128,7 +128,7 @@ If set to 1, YPbPr and/or Scandoubler modes will be preserved between cores till
 
 ## key_menu_as_rgui ##
 
-```key_menu_as_rgui=<0,1>```
+```key_menu_as_rgui=<0|1>```
 
 Default: 0
 
@@ -136,7 +136,7 @@ If set to 1, bind Menu USB key to RGUI (Right Amiga key in Minimig). For reduced
 
 ## reset_combo ##
 
-```reset_combo=<0,1,2>```
+```reset_combo=<0|1|2>```
 
 Default: 0
 
@@ -159,7 +159,7 @@ If set then  Keyrah v2 converter will have special tweaks for convenient usage i
 
 ## mouse_boot_mode ##
 
-```mouse_boot_mode=<0,1>```
+```mouse_boot_mode=<0|1>```
 
 Default: 0
 
@@ -167,7 +167,7 @@ Set to 1 to revert back to an old mouse handler which may solve compatibility is
 
 ## joystick_ignore_hat ##
 
-```joystick_ignore_hat=<0,1>```
+```joystick_ignore_hat=<0|1>```
 
 Default: 0
 
@@ -192,7 +192,7 @@ This makes key 04 to be reported as key 05 and vice versa.
 
 ```hid_button_remap=<vid>,<pid>,<offset>,<button>```
 
-Overrides the mapping of a USB HID code to a button of the MiST virtual gamepad for Device with VendorID ```vid``` and ProductID ```pid```. One has to know what is the bit location of buttons in the HID message, provide an offset, and then list the buttons to assign. 
+Overrides the mapping of a USB HID code to a button of the MiST virtual gamepad for device with VendorID ```vid``` and ProductID ```pid```. One has to know what is the bit location of buttons in the HID message, provide an offset, and then list the buttons to assign. 
 
 For more information see [this post](https://www.atari-forum.com/viewtopic.php?p=359712#p359712) on Atari-Forum.
 
@@ -254,7 +254,7 @@ conf_default="STe 2.06"
 ```
 ## kick1x_memory_detection_patch ##
 
-```kick1x_memory_detection_patch=<0,1```
+```kick1x_memory_detection_patch=<0|1>```
 
 Default: 1
 
