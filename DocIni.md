@@ -38,7 +38,7 @@ scandoubler_disable=0 ; leave at 0 if not sure
 ```
 # Description #
 
-## scandoubler\_disable ##
+## scandoubler_disable ##
 
 ```scandoubler_disable=<0|1>```
 
@@ -52,7 +52,7 @@ Holding the middle (OSD) button for some seconds toggle this setting, too. This 
 
 For more details see [Scart cable](ScartCable).
 
-## csync\_disable ##
+## csync_disable ##
 
 ```cysync_disable=<0|1>```
 
@@ -62,7 +62,7 @@ In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and
 
 ## joystick0_prefer_db9 ##
 
-```joystick_prefer_db9=<0|1>```
+```joystick0_prefer_db9=<0|1>```
 
 Default: 0
 
@@ -207,7 +207,7 @@ includes several ROM files. In case of the c16 this file e.g. includes the 16 kB
 kernal ROM and the 16 kBytes basic ROM. These are usually only available as seperate files and the user
 would have to combine them into one file for MiST upload.
 
-The rom option allows to specify several file names for upload like so:
+The ```rom``` option allows to specify several file names for upload like so:
 
 ```
 [c16]
@@ -258,7 +258,7 @@ conf_default="STe 2.06"
 
 Default: 1
 
-Patches Kickstart 1.x to detect the memory size in every boot.
+Patches Kickstart 1.2/1.3 to detect the memory size in every boot.
 
 ## conf_XXX ##
 
