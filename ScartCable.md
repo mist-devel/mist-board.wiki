@@ -56,7 +56,7 @@ from noise.
 **Beware that this diagram is for building a male SCART cable.**  
 If you want to make a VGA to **female** SCART connector adapter, you have to solder SCART audio pins to 1 and 3 instead of 2 and 6 respectively, and SCART sync signal to 19 instead of 20. This is because **SCART cables are crossed**.
 
-<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.png' title='mapper supprot' width='640px' />
+<img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.png' title='mapper support' width='640px' />
 
 [PDF](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/scart.pdf)
 
@@ -70,6 +70,7 @@ Fortunately these cables **can be fixed**. SCART connectors can usually easily b
 
 - [Compatible cables from Lotharek](https://lotharek.pl/productdetail.php?id=171)
 - [Compatible cables from AMedia](https://www.amedia-computer.com/en/accessories/2-vga-to-scart-cable-for-minimig.html)
-- [DIY instructions for the original Minimig SCART cable](http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html)
+- [Compatible cables from Dragonbox](https://www.dragonbox.de/de/zubehoer/kabel/mist-scart-kabel-2m-kabel)
+- [DIY instructions for the original Minimig SCART cable](https://web.archive.org/web/20180916151157/http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html)
 - [Wikipedia: SCART](https://en.wikipedia.org/wiki/SCART)
 - [Wikipedia: VGA Connector](https://en.wikipedia.org/wiki/VGA_connector)
