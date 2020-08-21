@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|21-Aug-2020 | Lots of work done in recent months on many cores. Improvements/fixes for ZX Spectrum, Amiga, C64, A2600, MiSTery. Audio clock fixes in Archimedes. Alternative Amstrad CPC core. Jotego releases arcade cores [Bubble Bobble & Tokio.](https://github.com/jotego/jtbin) |
 |30-May-2020 | [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) core has been updated with Master 128 mode & floppy disc, better video and improved timings. Mode 7 now displays using interlaced output (like the original hardware) |
 |23-May-2020 | [Capcom CPS Arcade](https://github.com/jotego/jtbin) core released by Jotego. Use the [MRA tool](https://github.com/sebdel/mra-tools-c/tree/master/release) to create ROMS & ARC files for it and get the MRA files from Jotego's site. Upgrade to the latest firmware. |
 |21-May-2020 | Experimental General Sound interface in the [ZX Spectrum core](https://github.com/mist-devel/mist-binaries/tree/master/cores/spectrum). Need to update the ROM file also.| 
