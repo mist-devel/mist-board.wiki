@@ -48,7 +48,7 @@ If set to 1, some cores will disable their scandoubler to produce a 15 kHz video
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
-Holding the middle (OSD) button for some seconds toggle this setting, too. This can be used to temporary switch displays without the need to edit ```mist.ini```.
+Holding the middle (OSD) button for some seconds toggles this setting, too. This can be used to temporary switch displays without the need to edit ```mist.ini```.
 
 For more details see [Scart cable](ScartCable).
 
@@ -117,6 +117,7 @@ If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sol
 Default: 0
 
 If set to 1, some cores will enable component (YPbPr) video output. For more details see [YPbPr/RGsB cable](YPbPr_Cable).
+Pressing the middle (OSD) button & the right button toggles this setting, too.
 
 ## keep_video_mode ##
 
