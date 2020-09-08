@@ -31,7 +31,7 @@
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ql/readme.md)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
-| TI-99/4A | [documentation](https://github.com/gyurco/colecovision_fpga/blob/master/README) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a) | [gyurco](https://github.com/gyurco/colecovision_fpga/)
+| TI-99/4A | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ti994a/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a) | [gyurco](https://github.com/gyurco/colecovision_fpga/)
 | TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80/output_files) | sebdel |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
 | Video Technology Laser 500 | [documentation](https://github.com/nippur72/Laser500_MiST/blob/master/README.md)| [binaries](https://github.com/nippur72/Laser500_MiST/tree/master/releases) | [nippur72](https://github.com/nippur72/Laser500_MiST) |
