@@ -62,8 +62,8 @@ Single-game arcade boards
 
 | **System** | **Docs** | **Binary URL** | **Core Project** | **All Cores Single File Download** |
 |:-----------|:---------|:---------------|:-----------------|------------------------------------|
-| Gehstock Collection | [documentation](https://github.com/mist-devel/mist-board/wiki/CoreDocArcade) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) | Gehstock | [Mist_FPGA_Cores repo]https://codeload.github.com/Gehstock/Mist_FPGA_Cores/legacy.tar.gz/master |
-| Capcom arcades | [documentation](https://github.com/jotego/jtbin/blob/master/README.md) | [binaries](https://github.com/jotego/jtbin/tree/master/mist) | [Jotego](https://www.patreon.com/topapate) | [jtbin repo]https://codeload.github.com/jotego/jtbin/legacy.tar.gz/master |
+| Gehstock Collection | [documentation](https://github.com/mist-devel/mist-board/wiki/CoreDocArcade) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) | Gehstock | [Mist_FPGA_Cores repo](https://codeload.github.com/Gehstock/Mist_FPGA_Cores/legacy.tar.gz/master) |
+| Capcom arcades | [documentation](https://github.com/jotego/jtbin/blob/master/README.md) | [binaries](https://github.com/jotego/jtbin/tree/master/mist) | [Jotego](https://www.patreon.com/topapate) | [jtbin repo](https://codeload.github.com/jotego/jtbin/legacy.tar.gz/master) |
 
 # Other stuff #
 
