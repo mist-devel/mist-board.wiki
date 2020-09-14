@@ -20,6 +20,8 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|14-Sep-2020 | Minimig-AGA got RTG and C2P support by Alastair M. Robinson! Get it from [retroramblings.net](https://retroramblings.net/?p=1453). |
+|08-Sep-2020 | New core: [TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a). |
 |21-Aug-2020 | Lots of work done in recent months on many cores. Improvements/fixes for ZX Spectrum, Amiga, C64, A2600, MiSTery. Audio clock fixes in Archimedes. Alternative Amstrad CPC core. Jotego releases arcade cores [Bubble Bobble & Tokio.](https://github.com/jotego/jtbin) |
 |30-May-2020 | [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) core has been updated with Master 128 mode & floppy disc, better video and improved timings. Mode 7 now displays using interlaced output (like the original hardware) |
 |23-May-2020 | [Capcom CPS Arcade](https://github.com/jotego/jtbin) core released by Jotego. Use the [MRA tool](https://github.com/sebdel/mra-tools-c/tree/master/release) to create ROMS & ARC files for it and get the MRA files from Jotego's site. Upgrade to the latest firmware. |
