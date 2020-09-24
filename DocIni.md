@@ -13,6 +13,8 @@ joystick_ignore_hat=0
 joystick_ignore_osd=0
 joystick_disable_shortcuts=0
 joystick0_prefer_db9=0
+joystick_db9_fixed_index=0
+joystick_emu_fixed_index=0
 key_menu_as_rgui=0
 reset_combo=0
 ypbpr=0
@@ -67,7 +69,7 @@ In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and
 Default: 0
 
 If set to 1, it disables joystick0 reordering. Default value is 0.
-Joystick reordering is used when one or more USB joystick devices are detected, and it moves any DB9 - connected devices to joystick numbers 3, 4, etc. When this setting is enabled, it allows use of a real Amiga DB9 mouse even if USB devices are present.
+Joystick reordering is used when one or more USB joystick devices are detected, and it moves any DB9 - connected devices to joystick numbers 3, 4, etc. When this setting is enabled, it allows use of a real Amiga or Atari DB9 mouse even if USB devices are present.
 
 ## joystick_remap ##
 
@@ -100,7 +102,7 @@ Setting this to 1 will always emulate joystick 0 and 1 if controller emulation t
 
 Default: 0
 
-Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 200614).
+Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 200614). It's best to use it a per-core basis, since activating this setting will prevent using USB joysticks.
 
 ## led_animation ##
 
