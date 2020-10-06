@@ -199,6 +199,15 @@ iBuffalo SNES gamepad
 Dragonrise SNES gamepad  
 ```joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80```
 
+Since firmware 201006:
+
+To map DB9 joystick port 1 BTN2 to UP for Jotego's Bubble Bobble Arcade:
+
+```
+[bublbblr]
+joystick_remap=00db,0001,1,2,4,20,10
+```
+
 ## SNES iBuffalo - advanced examples ##
 ```
 # 90-degree rotation of gamepad (left = "up") 
