@@ -56,7 +56,7 @@ For more details see [Scart cable](ScartCable).
 
 ## csync_disable ##
 
-```cysync_disable=<0|1>```
+```csync_disable=<0|1>```
 
 Default: 0
 
@@ -76,6 +76,8 @@ Joystick reordering is used when one or more USB joystick devices are detected, 
 ```joystick_remap=<VendorID,ProductID,input mapping[,input mapping[,...]]>```
 
 Joystick remapping allows to rearrange the joystick/gamepad buttons. For more information see [USB Joystick Mapping](USBJoystickMapping).
+
+Since firmware 201006: to remap DB9 joysticks use the special vendor ID ```00db``` and product IDs ```0000``` for DB9 port 0 or ```0001``` for DB9 port 1.
 
 ## joy_key_map ##
 
@@ -247,6 +249,7 @@ conf_default="68020 AGA"
 ;conf_2="68000 OCS"
 ;conf_3=
 ;conf_4=
+clock_freq=0                   ; 0 - choose in OSD, 1 - pal 2 - ntsc
 
 [atarist_config]
 conf_default="STe 2.06"
@@ -276,3 +279,13 @@ conf_4=<profile name>
 ```profile name``` length: 1...10 chars.
 
 Displays a friendly name for profiles on the save/load profile OSD page.
+
+## clock_freq ##
+
+```clock_freq=<0|1|2>```
+
+Default: 0
+
+Setting to override Minimig master clock, since firmware 201006.
+
+0 - choose in OSD, 1 - PAL, 2 - NTSC.
