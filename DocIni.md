@@ -9,6 +9,7 @@ Overall the file should contain a ```[mist]``` tag at the top:
 keyrah_mode=0
 scandoubler_disable=0
 mouse_boot_mode=0
+mouse_speed=100
 joystick_ignore_hat=0
 joystick_ignore_osd=0
 joystick_disable_shortcuts=0
@@ -169,6 +170,14 @@ If set then  Keyrah v2 converter will have special tweaks for convenient usage i
 Default: 0
 
 Set to 1 to revert back to an old mouse handler which may solve compatibility issues with some mice (the default handler is much more compatible with keyboard/mouse wireless devices, though).
+
+## mouse_speed ##
+
+```mouse_speed=<percentage>```
+
+Default: 100
+
+Set to scale mouse speed in percentage (since firmware 201011).
 
 ## joystick_ignore_hat ##
 
