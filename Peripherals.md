@@ -69,7 +69,9 @@ Bluetooth devices are currently not supported.
 
 Two classic C64/Atari/Amiga style joysticks with standard DB9 connector are fully supported. Two fire buttons are also supported on systems that support this. The joystick ports are provided with up to 100mA each so that auto fire functions and LEDs are supposed to work as expected.
 
-Not supported on these ports are mice (Atari ST nor Amiga mice), light guns or analog paddles.
+Original Atari and Amiga mice are also working in the Minimig-AGA and MiSTery cores.
+
+Not supported on these ports are light guns, analog paddles, SEGA controllers (anything which requires to switch some pins to output mode).
 
 # USB joysticks and gamepads #
 
