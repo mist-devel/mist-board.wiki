@@ -153,6 +153,8 @@ Choose key combination for reset:
 2 - LCtrl-LAlt-Delete
 ```
 
+LShift + reset key combination resets the MiST. This is the same as pressing the left button.
+
 ## keyrah_mode ##
 
 ```keyrah_mode=<KeyrahVIDPID>```
