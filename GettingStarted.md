@@ -20,7 +20,7 @@ You need to place three files in the root directory of your FAT-formatted SD car
 
 * `core.rbf`, the Atari ST FPGA core. Choose the appropriate one based on when you got your MiST: [for boards purchased before May 2015](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/core.rbf) or [for boards purchased May 2015 or later](https://github.com/mist-devel/mist-binaries/raw/master/cores/mist/core_181017.rbf). If either of these links are broken, just use the latest core_<something>.rbf, available [here](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist).
 
-> **A note about the Atari ST core versions:** The MIST board uses permanently-installed firmware in on-board flash as well as the FPGA core file on the SD card. If the versions of the firmware and the core differ too much, then the core may not boot. There have been two firmware versions installed on MiST boards before shipment, which is why there are two options for the core. Boards with the newer firmware from April 2015 started shipping in May 2015.
+> **A note about the Atari ST core versions:** The MiST board uses permanently-installed firmware in on-board flash as well as the FPGA core file on the SD card. If the versions of the firmware and the core differ too much, then the core may not boot. There have been two firmware versions installed on MiST boards before shipment, which is why there are two options for the core. Boards with the newer firmware from April 2015 started shipping in May 2015.
 
 * `tos.img`, the ATARI ST operating system. You can use the latest [EmuTOS](https://sourceforge.net/projects/emutos/files/emutos/) or [a real TOS image](http://www.atariworld.org/tos-rom/). TOS 1.00, 1.02, 1.04, and 2.06 will all work in any language. Please note that copyright still applies to real TOS images.
 * `disk_a.st`, [a default floppy disk image for drive A:](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/disk_a.st). Without a floppy disk enabled, booting may be very slow. TOS will automatically recognize this file and boot times will be much faster.
@@ -36,7 +36,7 @@ Make sure to name the files exactly as listed above: `core.rbf`, `tos.img`, `dis
 
 Once your SD card is ready, connect the components in the following order:
 
-1. Insert the SD card into the MIST.
+1. Insert the SD card into the MiST.
 2. Connect the VGA screen and USB keyboard.
 3. Connect the micro USB power source.
 4. Switch the board on.
@@ -51,7 +51,7 @@ For other issues, check out the [troubleshooting page](https://github.com/mist-d
 
 Once you've verified that your board is working and the Atari ST boots, you can update your board to the latest firmware and core. All boards are physically the same, so you can update regardless of the initial core you used.
 
-You can find some information about the updates and changes in [the firmware and core changelog thread](http://www.atari-forum.com/viewtopic.php?f=101&t=26513).
+You can find some information about the updates and changes in [the firmware and core changelog thread](http://www.atari-forum.com/viewtopic.php?f=115&t=26513).
 
 ### Firmware
 
@@ -83,10 +83,10 @@ Once the board works there are many things to explore:
 
 * Press `F12` or the menu key on the connected keyboard to explore the on-screen display.
 * Connect a USB mouse or speakers.
-* Explore [other MIST cores](https://github.com/mist-devel/mist-board/wiki/CoreStatus).
+* Explore [other MiST cores](https://github.com/mist-devel/mist-board/wiki/CoreStatus).
 * Learn how to put [multiple FPGA cores on a SD card](SDCardSetup) and how to start them via [Startup menu](https://github.com/sorgelig/Menu_MIST).
-* Visit the [MIST section in the Atari Forum](http://www.atari-forum.com/viewforum.php?f=101).
-* Visit the [MIST thread in the Minimig Forum](http://www.minimig.net/viewtopic.php?f=3&t=546).
+* Visit the [MiST section in the Atari Forum](http://www.atari-forum.com/viewforum.php?f=115).
+* Visit the [MiST thread in the Minimig Forum](http://www.minimig.net/viewtopic.php?f=3&t=546).
 
 If you prefer video tutorials, you can check out:
 
