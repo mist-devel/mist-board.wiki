@@ -47,6 +47,7 @@ These USB-to-ethernet adaptors are known to work:
 | D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.B1**) | 2001:3c05 |
 | D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.C1**) | 2001:1a02 |
 | NoName | Wii Adapter | 0b95:7720 |
+| NoName | Adapter 88772B | 0b95:772b |
 | Plugable | USB2-E100 | 0b95:7720 |
 
 # Wireless USB keyboard/mouse combos #
