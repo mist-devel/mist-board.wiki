@@ -95,6 +95,29 @@ This list is not exhaustive, but should give you an idea of which controllers wo
 
 The N64 gamepad replica can act as an analog joystick.
 
+### Recognized USB joysticks and gamepads ###
+
+Firmware 201126:
+
+| **VendorID:ProductID** | **Description** |
+|:-----------------------|:----------------|
+| 0f30:1012 | Qanba Q4RAF |
+| 081f:e401 | SNES Generic Pad |
+| 0583:2060 | iBuffalo SFC BSGP801 
+| 0411:00c6 | iBuffalo SFC BSGP801|
+| 0079:0006 | Retrolink N64/GC |
+| 0079:0011 | Retrolink NES |
+| 1f4f:0003 | ROYDS Stick.EX |
+| 04d8:f947 | 2600-daptor II |
+| 04d8:f421 | NEOGEO-daptor |
+| 04d8:f6ec | NEOGEO-daptor |
+| 04d8:f672 | Vision-daptor |
+| 1345:1030 | Retro Freak gamepad |
+| 1235:ab11 | 8BitDo SFC30 |
+| 1235:ab21 | 8BitDo SFC30 |
+| 1002:9000 | 8BitDo FC30 |
+| 040b:6533 | Speedlink Competition Pro |
+| 0738:2217 | Speedlink Competition Pro |
 
 ## USB vs. Atari style joysticks using more than two joysticks ##
 
