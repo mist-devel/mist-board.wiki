@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_        |  _News_ |
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
+|23-Dec-2020 | The latest firmware supports saving NVRAM from cores into .RAM files. Midway MCR2/MCR3/Spy Hunter, Williams Defender/Robotron and Jotegos' CPS15 got support for saving service menu settings and high scores. |
 |14-Sep-2020 | Minimig-AGA got RTG and C2P support by Alastair M. Robinson. Get it from [retroramblings.net](https://retroramblings.net/?p=1453), then prepare for [Doom Attack](http://aminet.net/package/game/shoot/DoomAttack-AIO)! |
 |08-Sep-2020 | New core: [TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a). |
 |21-Aug-2020 | Lots of work done in recent months on many cores. Improvements/fixes for ZX Spectrum, Amiga, C64, A2600, MiSTery. Audio clock fixes in Archimedes. Alternative Amstrad CPC core. Jotego releases arcade cores [Bubble Bobble & Tokio.](https://github.com/jotego/jtbin) |
