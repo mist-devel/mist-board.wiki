@@ -31,7 +31,7 @@
   * [How the core works](HowTheMinimigCoreWorks)
   * [Mass Storage](MinimigMassStorage)
 * [Amstrad](CoreDocAmstrad)
-* [Amstrad - alternative](https://github.com/sorgelig/Amstrad_MiST)
+* [Amstrad - alternative](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad_alt)
 * [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST)
 * [Apple II+](CoreDocApple2)
 * [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe)
