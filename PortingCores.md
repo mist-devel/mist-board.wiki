@@ -251,11 +251,11 @@ afterwards.
 
 ### The status word ###
 
-The IO controller provides a 32 bit "status word" via user\_io.v. The lsb of
+The IO controller provides a 64 bit "status word" via user\_io.v. The lsb of
 this is set to 1 for a few milliseconds whenever the IO controller
 reboots. It's good practice to also reset the core then. Thus
 status(0) is connected to the internal reset in nearly all cores.
-The other 31 bit are user defined as explained below.
+The other 63 bits are user defined as explained below.
 
 The status byte can be saved to SD card through the OSD and is
 restored whenever a core of the same name is reloaded.
@@ -314,6 +314,8 @@ Also it's possible to have 2 disk "slots", for simultaneous access for 2 images.
 default, and CoreName.vhd file, if such file exists at the root directory.
 
 **P**age option defines sub-menu items. To define a submenu on the main page, use the the format: "Px,Name;". x is a number from 1 to 9. To put options on the specific page, prefix the normal option with "Px". Example: "P1,DIP switches;P1O3,Service Mode,Off,On;".
+
+**R**AM option allows the core to send arbitrary  data (usually the contents of a small NVRAM) to the IO Controller, and it'll save that into a file called __CORENAME.RAM__. Example: "R1024,Save NVRAM" will ask the core for 1024 bytes via data_io, then creates a .RAM file in the SD-Card's root directory.
 
 **V**ersion string will display a custom string in the OSD.
 
