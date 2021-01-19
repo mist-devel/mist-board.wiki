@@ -22,7 +22,7 @@ Videos (click to view):
 |:------------|:----------------------------------------------------------------------------------------------------------------------|
 |19-Jan-2021 | Had to change the 100+ Arcade games to 200+ Arcade games. |
 |23-Dec-2020 | The latest firmware supports saving NVRAM from cores into .RAM files. Midway MCR2/MCR3/Spy Hunter, Williams Defender/Robotron and Jotegos' CPS15 got support for saving service menu settings and high scores. |
-|14-Sep-2020 | Minimig-AGA got RTG and C2P support by Alastair M. Robinson. Get it from [retroramblings.net](https://retroramblings.net/?p=1453), then prepare for [Doom Attack](http://aminet.net/package/game/shoot/DoomAttack-AIO)! |
+|14-Sep-2020 | Minimig-AGA got RTG and C2P support by Alastair M. Robinson. Get it from [retroramblings.net](https://retroramblings.net/?p=1453), then prepare for [Doom Attack](http://aminet.net/package/game/shoot/DoomAttack-AIO)! **Update:** the core binary is at the [usual place](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga).|
 |08-Sep-2020 | New core: [TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a). |
 |21-Aug-2020 | Lots of work done in recent months on many cores. Improvements/fixes for ZX Spectrum, Amiga, C64, A2600, MiSTery. Audio clock fixes in Archimedes. Alternative Amstrad CPC core. Jotego releases arcade cores [Bubble Bobble & Tokio.](https://github.com/jotego/jtbin) |
 |30-May-2020 | [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) core has been updated with Master 128 mode & floppy disc, better video and improved timings. Mode 7 now displays using interlaced output (like the original hardware) |
