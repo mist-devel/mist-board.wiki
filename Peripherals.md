@@ -41,14 +41,15 @@ Only one mouse is presented to the system. If more than one mouse is connected t
 
 These USB-to-ethernet adaptors are known to work:
 
-| Brand | Description | VendorID:ProductID |
-|:------|:------------|:-------------------|
-| Apple | USB Adapter A1277 | 05ac:1402 |
-| D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.B1**) | 2001:3c05 |
-| D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.C1**) | 2001:1a02 |
-| NoName | Wii Adapter | 0b95:7720 |
-| NoName | Adapter 88772B | 0b95:772b |
-| Plugable | USB2-E100 | 0b95:7720 |
+| VendorID:ProductID | Brand | Description |
+|:-------------------|:------|:------------|
+| 05ac:1402 | Apple | USB Adapter A1277 |
+| 2001:3c05 | D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.B1**) |
+| 2001:1a02 | D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.C1**) |
+| 0b95:7720 | NoName | Wii Adapter |
+| 0b95:7720 | Plugable | USB2-E100 |
+| 0b95:772a | Asix | Fast Ethernet Adapter |
+| 0b95:772b | NoName | Adapter 88772B |
 
 # Wireless USB keyboard/mouse combos #
 
