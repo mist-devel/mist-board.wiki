@@ -8,9 +8,15 @@ This page has operating instructions for the Amiga core, which is a version of [
   * Minimig AGA Source Code
     * [github.com/rkrajnc](https://github.com/rkrajnc/minimig-mist)
     * [github.com/mist-devel](https://github.com/mist-devel/minimig-mist)
-  * Minimig AGA [RTG](https://en.wikipedia.org/wiki/Retargetable_graphics) Source Code
+  * Minimig AGA+[RTG](https://en.wikipedia.org/wiki/Retargetable_graphics)+[Akiko](https://en.wikipedia.org/wiki/Amiga_custom_chips#Akiko) Source Code
     * [github.com/robinsonb5](https://github.com/robinsonb5/MinimigAGA_TC64)
   * [INI file to disable scandoubler](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist.ini)
+  * [MinimigUtils](https://github.com/mist-devel/mist-binaries/blob/master/cores/minimig-aga/MinimigUtils.adf), a floppy disk image with utilities & drivers:
+    * wheel mouse support: _WheelDriver_, _FreeWheel_
+    * Picasso96 driver for RTG
+    * _SetAkiko_ to enable C2P hardware conversion
+    * FAT95 driver and Mount File for SD card
+    * Keymaps
 
 # Installation #
 
@@ -49,7 +55,7 @@ You can move to other pages of settings by pressing the right arrow key:
 
   * **Load/Save config**: store up to 5 different configurations (and define startup config)
   * **Chipset settings**: configure CPU (68000/68010/68020), turbo mode, video mode (PAL/NTSC), Amiga chipset (OCS/ECS/AGA) and CD32Pad
-  * **Memory settings**: configure RAM (Chip, Slow, Fast), ROM file and Debug Monitor HRTmon
+  * **Memory settings**: configure RAM (Chip, Slow, Fast), ROM file and debug monitor HRTmon
   * **Video settings**: scanline and smoothing options (Lores Filter, Hires Filter, Scanlines, Dither)
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/amiga_osd3.jpg' title='OSD Menu 3' /> <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/amiga_osd4.jpg' title='OSD Menu 3' />
