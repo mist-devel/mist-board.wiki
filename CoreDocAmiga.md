@@ -1,6 +1,6 @@
 # Introduction #
 
-This page has operating instructions for the Amiga core, which is a version of _Minimig_ customized for the MiST.
+This page has operating instructions for the Amiga core, which is a version of [_Minimig_](https://www.techtravels.org/wp-content/uploads/pefiles/minimig/weeren001/minimig.html) customized for the MiST.
 
 # Links #
 
@@ -8,6 +8,8 @@ This page has operating instructions for the Amiga core, which is a version of _
   * Minimig AGA Source Code
     * [github.com/rkrajnc](https://github.com/rkrajnc/minimig-mist)
     * [github.com/mist-devel](https://github.com/mist-devel/minimig-mist)
+  * Minimig AGA [RTG](https://en.wikipedia.org/wiki/Retargetable_graphics) Source Code
+    * [github.com/robinsonb5](https://github.com/robinsonb5/MinimigAGA_TC64)
   * [INI file to disable scandoubler](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist.ini)
 
 # Installation #
@@ -45,10 +47,10 @@ You can move to other pages of settings by pressing the right arrow key:
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/amiga_osd2.jpg' title='OSD Menu 2' width='320px' />
 
-  * **Load/Save config**: store up to 5 different configuration (and define startup config)
-  * **Chipset settings**: configure CPU and Amiga type (ECS/AGA)
-  * **Memory settings**: configure RAM and ROM file
-  * **Video settings**: scanline and smoothing options
+  * **Load/Save config**: store up to 5 different configurations (and define startup config)
+  * **Chipset settings**: configure CPU (68000/68010/68020), turbo mode, video mode (PAL/NTSC), Amiga chipset (OCS/ECS/AGA) and CD32Pad
+  * **Memory settings**: configure RAM (Chip, Slow, Fast), ROM file and Debug Monitor HRTmon
+  * **Video settings**: scanline and smoothing options (Lores Filter, Hires Filter, Scanlines, Dither)
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/amiga_osd3.jpg' title='OSD Menu 3' /> <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/amiga_osd4.jpg' title='OSD Menu 3' />
 
