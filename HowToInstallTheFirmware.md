@@ -9,11 +9,11 @@ The firmware comes in two formats:
 
 These are required for the various ways to update the firmware. There are three methods to update the firmware:
 
-  * Update via OSD: This is the easiest way and is recommanded. But this requires a working firmware to be already present
+  * Update via OSD: This is the easiest way and is recommended. But this requires a working firmware to be already present
   * Update via Sam-BA: This requires a micro USB cable and is a little bit more tricky, but it even works if there's no working firmware present. This can thus be used for emergency flashing--e.g. after an unsuccessful flash attempt.
   * Update via JTAG: This is the fastest approach, but it needs a special JTAG interface. This is mainly used during development, but this can also be used for emergency flashing.
 
-# Can i brick my MIST with this? #
+# Can I brick my MIST with this? #
 
 No, with a flash update you cannot bring the MIST into a state where it cannot be flashed with a working firmware again. If you broke the firmware (by e.g. unplugging the board while flashing it) you can always use the Sam-Ba approach. No further hardware (besides a USB cable) is required for that.
 
@@ -47,7 +47,7 @@ The following steps are necessary to update the MIST firmware under Windows:
   1. Switch the board on, wait 10 seconds and switch it off again. The SAM-BA boot loader is now installed
   1. Remove the jumper and connect the board to the PC using a USB cable
     * on early dev boards: use a normal cable connected to the square USB plug next to the three push buttons
-    * on the series boards: use a micro usb cable connected to the micro usb power input (the PC will then also power the board)
+    * on the series boards: use a micro USB cable connected to the micro USB power input (the PC will then also power the board)
   1. Power the board on. The PC should recognize the board and install install a COM port for it (it will display the COM port number)
   1. Start SAM.BA on the PC. Select the COM device and set board type to _at91sam7s256-ek_ as depicted below
 
@@ -67,24 +67,23 @@ The following steps are necessary to update the MIST firmware under Windows:
 
 # Updating the IO controller via SAM-BA under Linux #
 
-Some people have problems to get the Linux version of SAM-BA to work. Instead Sam\_I\_Am under Linux works fine. The firmware source archive comes with a matching Makefile entry. Install the SAM-BA boot loader as explained above in the Windows section. Then just type make flash\_sam to flash the new firmware. The installation of Sam\_I\_Am on a recent Ubuntu machine required some moving around of files which i don't exactly remember. If in doubt use the windows installer as explained above. [See this post for more information on using Sam_I_Am](http://www.atari-forum.com/viewtopic.php?f=101&t=29957&p=295905#p295905).
+Some people have problems to get the Linux version of SAM-BA to work. Instead [Sam\_I\_Am](https://web.archive.org/web/20131005140705/http://claymore.engineer.gvsu.edu/~steriana/Software/index.html) under Linux works fine. The firmware source archive comes with a matching Makefile entry. Install the SAM-BA boot loader as explained above in the Windows section. Then just type make flash\_sam to flash the new firmware. The installation of Sam\_I\_Am on a recent Ubuntu machine required some moving around of files which I don't exactly remember. If in doubt use the windows installer as explained above. [See this post for more information on using Sam_I_Am](http://www.atari-forum.com/viewtopic.php?f=101&t=29957&p=295905#p295905).
 
 # Updating the IO controller in Windows 10 #
 
-SAM-BA does not yet work with Win10, but the Linux method works by setting up a VirtualBox virtual machine and configuring it to access the physical USB port connected to the MiST. It should appear in the USB device list as "Atmel Corp. at91sam SAMBA bootloader". If successful the device should be visible in Linux; you can verify it by typing "dmesg | grep tty", and it shoud appear as something like "ttyACM0: USB ACM device". The rest of the process is identical to the Linux approach above.
-
+SAM-BA does not yet work with Win10, but the Linux method works by setting up a VirtualBox virtual machine and configuring it to access the physical USB port connected to the MiST. It should appear in the USB device list as "Atmel Corp. at91sam SAMBA bootloader". If successful the device should be visible in Linux; you can verify it by typing "dmesg | grep tty", and it should appear as something like "ttyACM0: USB ACM device". The rest of the process is identical to the Linux approach above.
 
 # Updating the IO controller via JTAG #
 
-Another way to flash the IO controller is via an ARM JTAG cable connected to the 20 pin JTAG header. You need an ARM JTAG cable and the apropriate software. The Makefile in the firmware source code comes with a flash target, so a simple `make flash` will use the ARM JTAG interface to flash the IO controller. No manual interaction is required besides connecting the JTAG cable.
+Another way to flash the IO controller is via an ARM JTAG cable connected to the 20 pin JTAG header. You need an ARM JTAG cable and the appropriate software. The Makefile in the firmware source code comes with a flash target, so a simple `make flash` will use the ARM JTAG interface to flash the IO controller. No manual interaction is required besides connecting the JTAG cable.
 
 This is primarily intended for developers or for bulk flashing several devices.
 
-Two types of arm jtag adapters have so far been tested. The [Olimex arm-usb-tiny-h](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-TINY-H/) and the [busblaster](http://dangerousprototypes.com/docs/Bus_Blaster), both depicted below.
+Two types of ARM JTAG adapters have so far been tested. The [Olimex arm-usb-tiny-h](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-TINY-H/) and the [Bus Blaster](http://dangerousprototypes.com/docs/Bus_Blaster), both depicted below.
 
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/arm_jtag.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/arm_jtag.jpg)
 
-The arm-usb-tiny-h (in the grey db25 case) worked out of the box. The busblaster (the red pcb in the front) needed some tweaking as explained in the [dangerous prototypes forum](http://dangerousprototypes.com/forum/viewtopic.php?f=37&t=5598). Once successfully setup both devices perform equally well. The busblaster is a little cheaper but doesn't come with a case and without the 20 pin ribbon cable required to connect to the MIST.
+The arm-usb-tiny-h (in the grey db25 case) worked out of the box. The Bus Blaster (the red pcb in the front) needed some tweaking as explained in the [dangerous prototypes forum](http://dangerousprototypes.com/forum/viewtopic.php?f=37&t=5598). Once successfully setup both devices perform equally well. The Bus Blaster is a little cheaper but doesn't come with a case and without the 20 pin ribbon cable required to connect to the MIST.
 
 ## Installing openocd ##
 
@@ -108,7 +107,7 @@ If you encounter an error message like `Error: The specified debug interface was
 sudo cp /usr/share/openocd/scripts/interface/ftdi/olimex-arm-usb-tiny-h.cfg /usr/share/openocd/scripts/interface/
 ```
 
-The command to flash the firmware from **firmware.bin** via busblaster under Linux is:
+The command to flash the firmware from **firmware.bin** via Bus Blaster under Linux is:
 
 ```
 openocd -f interface/busblaster.cfg -f target/at91sam7sx.cfg --command "adapter_khz 10000; init; reset init;  flash protect 0 0 7 off; sleep 1; arm7_9 fast_memory_access enable; flash write_bank 0 firmware.bin 0x0; resume; shutdown"
