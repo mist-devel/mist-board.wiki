@@ -53,6 +53,7 @@
 * [Sinclair ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
 * [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md)
 * [Sinclair ZX Spectrum - alternative](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html)
+* [Sinclair ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn)
 * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
 * [TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a)
 * [Vector06](https://github.com/sorgelig/Vector06_MIST)
