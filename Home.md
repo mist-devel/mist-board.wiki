@@ -18,9 +18,9 @@ Videos (click to view):
 
 ### Latest news ###
 
-| _Date_        |  _News_ |
-|:------------|:----------------------------------------------------------------------------------------------------------------------|
-|08-Mar-2021 | ZX Spectrum Next core ported by Gyurco. |
+| _Date_ |  _News_ |
+|:----|:----------------------------------------------------------------------------------------------------------------------|
+|08-Mar-2021 | [ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn) core ported by Gyurco. |
 |19-Jan-2021 | Had to change the 100+ Arcade games to 200+ Arcade games. |
 |23-Dec-2020 | The latest firmware supports saving NVRAM from cores into .RAM files. Midway MCR2/MCR3/Spy Hunter, Williams Defender/Robotron and Jotegos' CPS15 got support for saving service menu settings and high scores. |
 |14-Sep-2020 | Minimig-AGA got RTG and C2P support by Alastair M. Robinson. Get it from [retroramblings.net](https://retroramblings.net/?p=1453), then prepare for [Doom Attack](http://aminet.net/package/game/shoot/DoomAttack-AIO)! **Update:** the core binary is at the [usual place](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga).|
