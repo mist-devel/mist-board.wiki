@@ -311,7 +311,9 @@ Handling of such an image is done via the sd_* signals of user\_io.
 The syntax of such an option: "S,DSK,Mount;". This will display a menu entry "Mount *.DSK".
 Also it's possible to have 2 disk "slots", for simultaneous access for 2 images. Example:
 "S0,DSK,Mount A:;S1,DSK,Mount B:;". Beware that slot 0 allows to access the whole SD-Card by
-default, and CoreName.vhd file, if such file exists at the root directory.
+default, and CoreName.vhd file, if such file exists at the root directory. An optional "U" after
+the slot index makes it possible to umount the image from the OSD menu via the backspace key.
+Umounting will create a mount event with an image size of 0.
 
 **P**age option defines sub-menu items. To define a submenu on the main page, use the the format: "Px,Name;". x is a number from 1 to 9. To put options on the specific page, prefix the normal option with "Px". Example: "P1,DIP switches;P1O3,Service Mode,Off,On;".
 
