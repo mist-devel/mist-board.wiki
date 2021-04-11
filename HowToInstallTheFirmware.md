@@ -37,7 +37,7 @@ Alternally the SAM.BA self programming capabilities of the AT91SAM7 based IO con
 
 The following steps are necessary to update the MIST firmware under Windows:
 
-  1. Install [Atmel SAM-BA for Windows](http://www.atmel.com/tools/ATMELSAM-BAIN-SYSTEMPROGRAMMER.aspx) on your PC
+  1. Install [Atmel SAM-BA for Windows](https://www.microchip.com/developmenttools/ProductDetails/SAM-BA%20In-system%20Programmer) on your PC
   1. Switch the board off and remove the SD card
   1. Close the JP1 jumper
     * on early dev boards: next to the three push buttons
