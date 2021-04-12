@@ -10,7 +10,7 @@ years ago i built a usb to i2c converter named  [I2C-Tiny-USB](http://www.harbau
 
 ### Using the device on the MiST ###
 
-The latest firmware supports this device out of the box. Just plug it in and it will be used. No configuration required. The supported cores so far are the Atari ST (both the original and MiSTery), Minimig-AGA, Archimedes, MSX, Plus Too, ZXN.
+The latest firmware supports this device out of the box. Just plug it in and it will be used. No configuration required. The supported cores so far are the Atari ST (both the original and MiSTery), Minimig-AGA, Archimedes, MSX, Plus Too, ZXN, BBC Micro (in Master mode).
 
 ### Using the device under Linux ###
 
