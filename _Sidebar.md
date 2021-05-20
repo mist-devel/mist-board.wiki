@@ -9,6 +9,7 @@
 * [Projects it is based on](ContriButions)
 * [Rom Management](RomManagement)
 * [Setting up a mist.ini file](DocIni)
+* [Using a custom font](ChangingBootAndOSDFont)
 * [Tested Displays/Upscalers](Displays)
 * [Troubleshooting](Troubleshooting)
 * [Videos](VideoLinks)
