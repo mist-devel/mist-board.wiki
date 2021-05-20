@@ -14,7 +14,7 @@ For potential compatibility issues, see the [peripherals wiki page](https://gith
 
 # 1. Prepare the SD card
 
-To set up your MiST FPGA board for the first time, we recommend using an Atari ST setup. Afterwards, you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
+To set up your MiST FPGA board for the first time, we will use here an Atari ST setup. Afterwards, you can continue [updating your board to the latest firmware and core](HowToInstallTheFirmware) or start using other cores.
 
 You need to place three files in the root directory of your FAT-formatted SD card:
 
@@ -41,7 +41,7 @@ Once your SD card is ready, connect the components in the following order:
 3. Connect the micro USB power source.
 4. Switch the board on.
 
-It should boot into the Atari ST desktop or into the kickstart splash screen.
+It should boot into the Atari ST desktop.
 
 If you used the wrong core, the video output may be broken or the core may not boot at all, but it will not damage your board at all. To fix it, replace the wrong core on the SD card with the correct version.
 
