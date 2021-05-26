@@ -155,6 +155,20 @@ Choose key combination for reset:
 
 LShift + reset key combination resets the MiST. This is the same as pressing the left button.
 
+## amiga_mod_keys ##
+
+```amiga_mod_keys=<0|1>```
+
+Default: 0
+
+Since firmware 210525.
+
+This option swaps the Caps Lock - LCtrl, LGui - LAlt, RAlt - RGui keys of the keyboard to resemble an Amiga keyboard:
+
+![Keyboard layout with amiga_mod_keys](https://i.imgur.com/QQ2wcuu.png)
+
+For the correct reset key combination LCtrl-LGui-RGui (Ctrl-LAmiga-RAmiga) set ```reset_combo=1```.
+
 ## keyrah_mode ##
 
 ```keyrah_mode=<KeyrahVIDPID>```
