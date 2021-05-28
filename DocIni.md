@@ -7,6 +7,7 @@ Overall the file should contain a ```[mist]``` tag at the top:
 ```
 [mist]
 keyrah_mode=0
+sdram64=0
 scandoubler_disable=0
 mouse_boot_mode=0
 mouse_speed=100
@@ -62,6 +63,14 @@ For more details see [Scart cable](ScartCable).
 Default: 0
 
 In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and constant high level on Pin 14. Some older, non-VGA monitor, which accepts a 15 kHz video signal doesn't work with that properly, they need separate HSync and VSync. Set this to 1 to enable these monitors to work. Core support for this setting is only at the beginning (as of Feb 2020).
+
+## sdram64 ##
+
+```sdram64=<0|1>```
+
+Default: 0
+
+Set to 1 if your MiST/Mystica have a 64Mb SDRAM, 0 for Stock 32Mb
 
 ## joystick0_prefer_db9 ##
 
