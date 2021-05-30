@@ -136,7 +136,7 @@ If you plug more than two joysticks the additional ones behave like they were co
 
 Standard form factor classic SD cards (<= 2GB) as well as SDHC cards (> 2GB) are supported. The use of a 1GB card of a well-known brand is recommended.
 
-The card has to be FAT formatted. If in doubt use a windows PC or even better a device like a digital camera to format the card.
+The card has to be FAT or exFAT formatted. exFAT is required if you want to use big (>4GiB) hardfiles. Otherwise FAT32 is good option. If in doubt use a windows PC or even better a device like a digital camera to format the card.
 
 Known working SD cards:
 
