@@ -315,6 +315,10 @@ default, and CoreName.vhd file, if such file exists at the root directory. An op
 the slot index makes it possible to umount the image from the OSD menu via the backspace key.
 Umounting will create a mount event with an image size of 0.
 
+**SC** option will parse a CUE file and stores the parsed TOC structure. The TOC is not available for the FPGA,
+so special firmware code must be written to use it. It's currently used in the PC-Engine core. 
+The opened CD-image file occupies slot 1, thus don't use S1 together with this option.
+
 **P**age option defines sub-menu items. To define a submenu on the main page, use the the format: "Px,Name;". x is a number from 1 to 9. To put options on the specific page, prefix the normal option with "Px". Example: "P1,DIP switches;P1O3,Service Mode,Off,On;".
 
 **R**AM option allows the core to send arbitrary  data (usually the contents of a small NVRAM) to the IO Controller, and it'll save that into a file called __CORENAME.RAM__. Example: "R1024,Save NVRAM" will ask the core for 1024 bytes via data_io, then creates a .RAM file in the SD-Card's root directory. The .RAM file will sent to the core when it's loaded next time, just after the .ROM with an index of -1 (0xff).
