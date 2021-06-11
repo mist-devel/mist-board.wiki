@@ -34,3 +34,23 @@ for %f in (*.mra) do (mra -A -z /path/to/mame/roms "%f")
 
 If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only. Although some games require DIP switch information present only in the ARC file so in case of malfunction when using the RBF directly, try generating the ARC and running from it.
 
+If you don't want to see the RBF file in the core list, you can set the hidden attribute on it (very handy if you created a separate [Arcade directory](https://github.com/mist-devel/mist-board/wiki/SDCardSetup#sd-card-with-multiple-fpga-cores):
+
+```
+fatattr +h Defender.rbf
+```
+on Linux
+```
+attrib +h Defender.rbf
+```
+on Windows.
+
+Or simply hide all RBFs in one directory:
+```
+fatattr +h *rbf
+```
+or
+```
+attrib +h *.RBF
+```
+
