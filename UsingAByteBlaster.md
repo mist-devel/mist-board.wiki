@@ -47,3 +47,15 @@ When being switched `ON` the DIP switch 1 causes several things:
 
 With the DIP switch 1 in the `ON` position using a Byte Blaster cable
 becomes very easy.
+
+## Steps to program MiST from Quartus ##
+* If using the webedition of Quartus 13.1 make sure Talkback is enabled in options
+* Connect USB Byte Blaster to the JTAG on the MiST, and connect to the PC. Drivers should automatically be installed.
+* Set DIP switch 1 to 'ON' on the MiST.
+* Compile the core in Quartus
+* Quartus > Tools > Programmer, select USB Blaster in Hardware Setup, make sure the core sof is listed and press 'Start' to program the MiST.
+* Use Quartus "SignalTap II Logic Analyzer" to debug the core using the USB Blaster.
+
+## Troubleshooting ##
+
+On Linux if you get errors trying to do anything from Quartus or Programmer check the permissions on the USB Byte Blaster device drivers. A fix is [here](https://wiki.archlinux.org/title/Altera_Design_Software#USB-Blaster_Download_Cable_Driver)
