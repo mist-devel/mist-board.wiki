@@ -22,6 +22,8 @@ The additional disk images from the workbench 3.1 setup are required (install di
 
 There exists a [patch for Kickstart 1.3](https://aminet.net/package/util/boot/kick13scsipatch) to include a scsi.device from Kickstart 3.x for booting from IDE disks which also works with MiST/Minimig.
 
+Since firmware 210618 and minimig_mist_rtg 210618 core 4 IDE drives are supported. This requires [IDEfix](http://aminet.net/package/driver/media/IDEfix97)/[AtapiMagic](http://aminet.net/package/driver/media/AtapiMagic)
+
 ## Harddisk image file ##
 
 Also required is a big file to be used as the harddisk. Under Linux these can easily be created using the dd command:
