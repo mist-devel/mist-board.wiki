@@ -1,6 +1,6 @@
 # Overview #
 
-The MiST features a _virtual gamepad_ that USB controllers translate to, in order to standardize the many different existing gamepad layouts. It will accept devices that support HID with a default mapping, that can be overridden via the [mist.ini](DocIni) file. 
+The MiST features a _virtual gamepad_ that USB and DB9 controllers translate to, in order to standardize the many different existing gamepad layouts. It will accept devices that support HID with a default mapping, that can be overridden via the [mist.ini](DocIni) file. 
 
 This virtual gamepad features the following:
   * Directions: `right`, `left`, `down`, `up`
@@ -23,7 +23,7 @@ The rest of the internal buttons can be used for additional functionality by bin
 
 # Default mapping #
 
-By default all HID devices map to a gamepad with 4 directions and twelve buttons:
+By default all HID devices map to a gamepad with 4 directions and twelve buttons (DB9 devices have only 2 buttons):
 
 | **Hardware** | right | left | down | up | btn 1 | btn 2 | btn 3 | btn 4 | btn 5 | btn 6 | btn 7 | btn 8 | btn 9 | btn 10 | btn 11 | btn 12 |
 |:-------------|:------|:-----|:-----|:---|:------|:------|:------|:------|:------|:------|:------|:------|:------|:-------|:-------|:-------|
@@ -40,6 +40,8 @@ joystick_remap=0583,2060,1,2,4,8,10,20,20,8,400,800,40,80
 ```
 
 The first two numbers, 0584 and 2060 are the VID and PID hex codes that the devices report. These can be seen by plugging the USB controller in Windows and looking at hardware properties.
+
+DB9 joysticks have a virtual 00db VID and 0000 or 0001 PID codes (check in example mappings).
 
 The next four numbers are the mapping for the directional gamepad. These act like a digital gamepad ("POV hat"), overriding any analog joystick values if pressed. The mapping used in the example above is the default:
 
