@@ -7,9 +7,10 @@ This page has operating instructions for the Amiga core, which is a version of [
   * [Core Binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga)
   * Minimig AGA Source Code
     * [github.com/rkrajnc](https://github.com/rkrajnc/minimig-mist)
-    * [github.com/mist-devel](https://github.com/mist-devel/minimig-mist)
+    * [github.com/mist-devel](https://github.com/mist-devel/minimig-mist) (archived)
   * Minimig AGA+[RTG](https://en.wikipedia.org/wiki/Retargetable_graphics)+[Akiko](https://en.wikipedia.org/wiki/Amiga_custom_chips#Akiko) Source Code
-    * [github.com/robinsonb5](https://github.com/robinsonb5/MinimigAGA_TC64)
+    * [github.com/robinsonb5](https://github.com/robinsonb5/MinimigAGA_TC64) (archived)
+    * [github.com/minimig-dev](https://github.com/minimig-dev/MinimigAGA-MiST-TC64)
   * [INI file to disable scandoubler](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist.ini)
   * [MinimigUtils](https://github.com/mist-devel/mist-binaries/blob/master/cores/minimig-aga/MinimigUtils.adf), a floppy disk image with utilities & drivers:
     * wheel mouse support: _WheelDriver_, _FreeWheel_
