@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_ |  _News_ |
 |:----|:----------------------------------------------------------------------------------------------------------------------|
+|27-June-2021 | [QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) adds second microdrive and ROM selection support |
 |25-May-2021 | [Firmware update](https://github.com/mist-devel/mist-binaries/blob/master/firmware/firmware_210525.upg) supports exFAT with large(>4Gib) files.<br>[PCEngine/TurboGrafx16](https://github.com/mist-devel/mist-binaries/blob/master/cores/pcengine/) CD-ROM support!|
 |08-Mar-2021 | [ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn) core ported by Gyurco. |
 |19-Jan-2021 | Had to change the 100+ Arcade games to 200+ Arcade games. |
