@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_ |  _News_ |
 |:----|:----------------------------------------------------------------------------------------------------------------------|
+|04-July-2021 | Jotego releases [CPS2 arcade games](https://github.com/jotego/jtbin). <BR>[QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) speed selection and keyboard fixes. |
 |27-June-2021 | [QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) adds second microdrive and ROM selection support |
 |25-May-2021 | [Firmware update](https://github.com/mist-devel/mist-binaries/blob/master/firmware/firmware_210525.upg) supports exFAT with large(>4Gib) files.<br>[PCEngine/TurboGrafx16](https://github.com/mist-devel/mist-binaries/blob/master/cores/pcengine/) CD-ROM support!|
 |08-Mar-2021 | [ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn) core ported by Gyurco. |
@@ -42,13 +43,6 @@ Videos (click to view):
 |20-May-2019 | Finally the main 8-bit cores got native tape format support: TAP for [C64](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpga64), [C16](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16) and [VIC-20](https://github.com/gyurco/VIC20_MiST/releases), TZX for [ZX-Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) and CDT for [Sorgelig's Amstrad CPC](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) and [Renaud Helias' Amstrad](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad)
 |29-Apr-2019 | New [1943](https://github.com/jotego/jtbin) arcade game from Jose Tejada (Jotego).
 |19-Jan-2019 | New [Ghost'n Goblins](https://github.com/jotego/jtbin) arcade game from Jose Tejada (Jotego). 
-|04-Jan-2018 | New [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) core based on Apple II+ |
-|18-Nov-2018 | Updated Genesis/Mega Drive and Colecovision cores with cycle-perfect CPUs. |
-|24-Sep-2018 | Updated links to Amstrad CPC, C-16/Plus4, Sam Coupe, VIC-20, ZX-81 |
-|20-Aug-2018 | ZX81 core replaced with new [ZX80/ZX81](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) core. Adds instant loading and fixes the skewed top video lines. |
-|19-Aug-2018 | Alternative core [ZX Spectrum 48k](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) that loads SNA files |
-|19-Aug-2018 | Many new [Arcade cores](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) have been ported by Gehstock. |
-|20-Apr-2018 | Major improvements to the [Sega Genesis/Megadrive](http://www.atari-forum.com/viewtopic.php?f=115&t=31029&start=175#p343793) core. |
 
 These project pages contain the source code for the firmware of the MIST FPGA board as well as e.g. the Atari ST and Amiga FPGA cores.
 
