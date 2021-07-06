@@ -2,7 +2,7 @@
 
 For discussion, find us at [Atari-Forum](http://www.atari-forum.com/viewforum.php?f=115).
 
-Get your own MIST board e.g. from [Lotharek in Poland](https://lotharek.pl/productdetail.php?id=45), [Dragonbox shop in Germany](https://www.dragonbox.de/de/sonstige-konsolen?system=mist), [AMedia in France](https://www.amedia-computer.com/en/accueil/275-mist-midi-13-board-black-metal-case.html), [Amigastore in Spain](https://amigastore.eu/en/358-mist-midi-fpga-computer-with-midi-add-on.html) or [Retrolemon in UK](https://retrolemon.co.uk/fpga-computers/12-mist-14-metal-case.html)
+Get your own MIST board e.g. from [Lotharek in Poland](https://lotharek.pl/productdetail.php?id=45), [Dragonbox shop in Germany](https://www.dragonbox.de/konsolen/sonstige-konsolen/), [AMedia in France](https://www.amedia-computer.com/en/accueil/275-mist-midi-13-board-black-metal-case.html), [Amigastore in Spain](https://amigastore.eu/en/358-mist-midi-fpga-computer-with-midi-add-on.html) or [Retrolemon in UK](https://retrolemon.co.uk/fpga-computers/12-mist-14-metal-case.html)
 
 ![](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist-midi-13-board-black-metal-case.jpg)
 
