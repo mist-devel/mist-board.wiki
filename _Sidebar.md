@@ -50,7 +50,7 @@
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
 * [MSX](CoreDocMSX)
 * [Oric](https://github.com/rampa069/Oric_Mist_48K)
-* [PC](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
+* [PC (Next186)](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
 * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
 * [Sinclair ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
 * [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md)
