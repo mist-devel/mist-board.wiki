@@ -128,4 +128,4 @@ Alternally it's possible to mount such images directly on the MiST using the "ha
 
   * [FS-UAE home page](http://fs-uae.net/)
   * [Tutorial for setting up a harddisk inside minimig (PDF)](http://amiga.amedia-computer.com/document/Minimig/HDF_Creation_Minimig_English.pdf)
-  * [Directory Opus 5.5](http://www.amigafuture.de/downloads.php?view=detail&df_id=3614&sid=acf7382d5067cbdab656dd08a8418de6)
+  * [Directory Opus 5.5](https://www.amigafuture.de/app.php/dlext/details?df_id=3613)
