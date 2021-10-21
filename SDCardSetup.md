@@ -1,6 +1,6 @@
 Here are some examples how to organize a SD card for MiST.
 
-The SD card has to be FAT formatted. If in doubt use a Windows PC or even better a device like a digital camera to format the card.
+The SD card has to be FAT or exFAT formatted. exFAT's advantage is it can contain files bigger than 4GB. This can be useful for large hard disk images. If in doubt use a Windows PC or even better a device like a digital camera to format the card.
 
 # SD card with one FPGA core
 
