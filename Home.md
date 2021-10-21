@@ -67,6 +67,7 @@ Start with these; more pages and details are available inside the wiki.
   * 12+ Consoles
   * over 200 Arcade games!
 
+[Core changes](https://github.com/mist-devel/mist-binaries/blob/master/cores/Changes.md)
 
 ## Hardware ##
   * [MIDI expansion board](MidiAddon)
