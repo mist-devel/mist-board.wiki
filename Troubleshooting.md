@@ -21,6 +21,9 @@ The blink codes consist of a sequence of on-off events with a 1 second pause in 
   * Blinking three times: FPGA doesn't respond to configuration request. There's a problem with the FPGA or the connection between FPGA and IO controller
   * Blinking four times: No valid FPGA file found on card. Make sure there's a valid core.rbf on the card
   * Blinking five times: The FPGA did not respond properly to the initialization attempt. Make sure there's a valid core.rbf on the card
+  * Blinking six times: Kickstart upload failed for Minimig
+  * Blinking seven times: N/A
+  * Blinking eight times: Error during reading the RBF file
 
 # Troubleshooting the IO controller #
 
