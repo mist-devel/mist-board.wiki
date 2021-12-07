@@ -129,6 +129,8 @@ joystick_analog_offset=-108
 ```
 This will scale the analogue values to the range 0..40, with the center value of 20.
 
+Since firmware 211207.
+
 ## led_animation ##
 
 ```led_animation=<0|1>```
@@ -275,7 +277,12 @@ is not explicitely specified in the ini file but appended automatically. The exa
 ROMs are uploaded in the order they appear in the ini file. The ROM option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
 
 ## usb_storage ##
+
+Default: 0
+
 usb_storage=1 enables using MiST as a mass-storage device. Useful if you power your device from your computer. It's possible to mount the SD Card without removing it from MiST, makes more convenient to install new cores/updates and reduces connector/SD Card wear. The drawback is the USB port is Full Speed (12MBit/s) only, so it's not ideal for the initial installation and copying HDFs.
+
+Since firmware 211121.
 
 # Per core settings override #
 Each core may need some different settings like key remap or scandoubler enable/disable. Any option from ```[mist]``` section can be overridden for specific core. Just add another section with core name (case-insensitive) and new value for desired setting.
