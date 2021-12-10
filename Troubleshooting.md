@@ -3,6 +3,7 @@
 3. [VGA output](#vga-output)
 4. [FPGA debugging](#fpga-debugging)
 5. [MiST fails to power up](#mist-fails-to-power-up)
+6. [RAM test](#ram-test)
 
 # LEDs #
 
@@ -70,3 +71,13 @@ If your MiST fails to power up check up these items:
 You may need to leave the MiST off for a minute or two before powering it up again if the cause of the problem was 2 or 3.
 
 If the firmware is broken see [Installing firmware](HowToInstallTheFirmware) for different methods how to recover the firmware.
+
+# RAM test
+
+There's a memory test core by Jotego that tests the SDRAM module on MiST at 48MHz or 96 MHz. For more [see this thread](https://www.atari-forum.com/viewtopic.php?p=410653#p410653).
+
+Github repository: https://github.com/jotego/jtsdram
+
+Binaries:
+* [JTSDRAM test@48MHz](https://github.com/jotego/jtbin/tree/f71297f2cdf4410baad15f40f3b486a60d408e69/mist/sdram48)
+* [JTSDRAM test@96MHz](https://github.com/jotego/jtbin/tree/f71297f2cdf4410baad15f40f3b486a60d408e69/mist/sdram96)
