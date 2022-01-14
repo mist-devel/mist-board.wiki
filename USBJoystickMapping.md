@@ -64,6 +64,19 @@ This will result in the following mapping:
 
 This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
 
+# OSD mapping #
+
+From **firmware_220113**, it's possible to create a mapping interactively in the **Joystick Setup/Test** OSD page. You can simply "teach" MiST to a specific mapping by pressing the appropriate button when it's asked for.
+
+To use this feature, go to the **Input Devices** OSD page, then select the appropriate controller. By default, the actual mapping can be tested by pressing the buttons and check where it is mapped. Press **F1** to start the learning process. Just press the button which is asked for, use **F1** if there's no such button on the controller (or you don't want it to be mapped).
+
+After all buttons are programmed, you can save the new mapping via **F2** to all cores into **MISTCFG.INI** file. **Warning!** This will override all (even core-specific) mapping lines in **MIST.INI**. Alternatively you can choose to save the current mapping for the current core only into the **[CORENAME].CFG** file.
+
+The priority of the mapping configs from the lowest to highest:
+- MIST.INI
+- MISTCFG.INI
+- [CORENAME].CFG
+
 ***
 
 # Tutorial - creating your own mappings #
