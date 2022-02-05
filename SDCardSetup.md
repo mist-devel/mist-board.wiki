@@ -21,6 +21,7 @@ Common use case: small FPGA cores e.g. Arcade cores with corresponding ROMs.
 This is for users that want multiple systems on one SD card.
 
 To start one of the FPGA cores you need a startup menu:
+- [Startup menu with background image support](https://github.com/mist-devel/mist-binaries/tree/master/cores/menu)
 - [Sorgelig's startup menu](https://github.com/sorgelig/Menu_MIST)
 - [ManuFerHi's startup menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
 
