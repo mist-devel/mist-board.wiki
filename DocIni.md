@@ -131,6 +131,20 @@ This will scale the analogue values to the range 0..40, with the center value of
 
 Since firmware 211207.
 
+## joystick_autofire_combo ##
+
+```joystick_autofire_combo=<0|1|2>```
+
+Default: 0
+
+This option defines the keyboard shortcut for autofire toggle. Set to 0 for LCTRL+LALT+KP0, 1 for LCTRL+LALT+TAB, 2 for disable autofire toggle.
+
+When the keyboard shortcut is pressed it toggles autofire FAST - MEDIUM - SLOW - OFF. An OSD message shows the current autofire state.
+
+Since firmware 220220.
+
+NOTE: This option works for 8bit, MiSTery, Archie cores. For the Minimig core the keyboard shortcut is always LCTRL+LALT+KP0.
+
 ## led_animation ##
 
 ```led_animation=<0|1>```
