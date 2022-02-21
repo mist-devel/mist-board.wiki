@@ -98,7 +98,9 @@ The N64 gamepad replica can act as an analog joystick.
 
 ### Recognized USB joysticks and gamepads ###
 
-Firmware 201126:
+These joystick and gamepads are shown with its names in OSD Input Devices -> Joystick Setup/Test.
+
+Firmware 220220:
 
 | **VendorID:ProductID** | **Description** |
 |:-----------------------|:----------------|
@@ -119,6 +121,7 @@ Firmware 201126:
 | 1002:9000 | 8BitDo FC30 |
 | 040b:6533 | Speedlink Competition Pro |
 | 0738:2217 | Speedlink Competition Pro |
+| 045e:028e | Xbox360 Controller|
 
 ## USB vs. Atari style joysticks using more than two joysticks ##
 
