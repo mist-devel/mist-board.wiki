@@ -6,7 +6,7 @@ Get your own MIST board e.g. from [Lotharek in Poland](https://lotharek.pl/produ
 
 ![](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist-midi-13-board-black-metal-case.jpg)
 
-The MIST board was designed to implement classic 16 bit computers like the Amiga, Atari ST(E) or the Apple Macintosh (and even early 32 bit computers like the Acorn Archimedes) as a System-on-a-Chip using modern hardware. But it equally well supports 8 bit systems like the Atari 800/XL, ZX81, ZX Spectrum, C64, Atari VCS, Atari 5200, Colecovision, Apple II, Sega Master System, Nintendo Gameboy, Nintendo NES, Odyssey2 plus others and 16 bit consoles SNES, Genesis/Megadrive, PC Engine. It also supports over 200 Arcade games!
+The MIST board was designed to implement classic 16 bit computers like the Amiga, Atari ST(E) or the Apple Macintosh (and even early 32 bit computers like the Acorn Archimedes) as a System-on-a-Chip using modern hardware. But it equally well supports 8 bit systems like the Atari 800/XL, ZX81, ZX Spectrum, C64, Atari VCS, Atari 5200, Colecovision, Apple II, Sega Master System, Nintendo Gameboy, Nintendo NES, Odyssey2 plus others and 16 bit consoles SNES, Genesis/Megadrive, PC Engine. It also supports over 250 Arcade games!
 
 The MIST board is not about emulation. It's about the [re-implementation of the original hardware itself in so-called FPGAs](WhatIsThis).
 
@@ -65,7 +65,7 @@ Start with these; more pages and details are available inside the wiki.
 [Current Status](CoreStatus)
   * 25+ Computers
   * 12+ Consoles
-  * over 200 Arcade games!
+  * over 250 Arcade games!
 
 [Core changes](https://github.com/mist-devel/mist-binaries/blob/master/cores/Changes.md)
 
