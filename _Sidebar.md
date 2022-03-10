@@ -75,7 +75,7 @@
 * [Videopac/Odyssey²](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
 ### Arcade cores
 * [Arcade Core overview](CoreDocArcade)
-* [Gehstock's collection (200+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
+* [Gehstock's collection (250+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
 * [Jotego's Capcom Arcades](https://github.com/jotego/jtbin)
 ### Hardware add-ons
 * [Adding a power DC jack](PwrDcJack)
