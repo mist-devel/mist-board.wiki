@@ -34,6 +34,7 @@
 * [Amstrad](CoreDocAmstrad)
 * [Amstrad - alternative](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad_alt)
 * [Apogee/Radio86RK](https://github.com/sorgelig/Apogee_MIST)
+* [Apple I](https://github.com/mist-devel/mist-binaries/tree/master/cores/apple1)
 * [Apple II+](CoreDocApple2)
 * [Apple //e](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe)
 * [Apple Macintosh](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too)
