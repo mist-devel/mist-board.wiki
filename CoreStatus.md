@@ -11,6 +11,7 @@
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
 | Amstrad CPC (alternative) | [documentation](https://github.com/sorgelig/Amstrad_MiST/blob/master/README.md) | [binaries](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Amstrad_MiST) |
 | Apogee BK-01 / Radio-86RK  | [documentation](https://github.com/sorgelig/Apogee_MIST/blob/master/ReadMe.md) | [binaries](https://github.com/sorgelig/Apogee_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Apogee_MIST) |
+| Apple I    | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/apple1/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/apple1) | [nippur72](https://github.com/nippur72/Apple1_MiST)
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleii+) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
 | Apple II/e  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) |  [AppleII/e](https://github.com/gyurco/apple2efpga/) |
 | Apple Macintosh | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/plus_too/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) |  [PlusToo](http://www.bigmessowires.com/plus-too/) |
