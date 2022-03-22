@@ -22,7 +22,7 @@ Most cores support this configuration. Some cores such as Plus Too (Mac) don't s
 
 ## The cable ##
 
-Matching cables can be bought e.g. from - [WOLFSOFT/Germany](https://www.wolfsoft.de/shop/product_info.php/products_id/15401//mister-premium-rgb-kabel-2m.html) or from [Lotharek](https://lotharek.pl/productdetail.php?id=171) or from
+Matching cables can be bought e.g. from [WOLFSOFT/Germany](https://www.wolfsoft.de/shop/product_info.php/products_id/15401//mister-premium-rgb-kabel-2m.html) or from [Lotharek](https://lotharek.pl/productdetail.php?id=171) or from
 [AMedia Computer](https://www.amedia-computer.com/en/accessories/2-vga-to-scart-cable-for-minimig.html).
 
 SCART TVs expect at least five signals: The three analogue colour
