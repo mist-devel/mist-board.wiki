@@ -68,10 +68,12 @@ Fortunately these cables **can be fixed**. SCART connectors can usually easily b
 
 # Links #
 
-- [Compatible cables from Lotharek/Poland](https://lotharek.pl/productdetail.php?id=171)
-- [Compatible cables from Dragonbox/Germany](https://www.dragonbox.de/de/zubehoer/kabel/mist-scart-kabel-2m-kabel)
-- [Compatible cables from AMedia/France](https://www.amedia-computer.com/en/accessories/2-vga-to-scart-cable-for-minimig.html)
+- [Compatible cables from WOLFSOFT/Germany](https://www.wolfsoft.de/shop/product_info.php/products_id/15401//mister-premium-rgb-kabel-2m.html)
 - [Compatible cables from Amigastore/Spain](https://amigastore.eu/en/512-mist-scart-cable-mist-db15-f-to-scart-tv.html)
+- [Compatible cables from AMedia/France](https://www.amedia-computer.com/en/accessories/2-vga-to-scart-cable-for-minimig.html)
+- [Compatible cables from Dragonbox/Germany](https://www.dragonbox.de/de/zubehoer/kabel/mist-scart-kabel-2m-kabel)
+- [Compatible cables from Lotharek/Poland](https://lotharek.pl/productdetail.php?id=171)
+
 - [DIY instructions for the original Minimig SCART cable](https://web.archive.org/web/20180916151157/http://home.kpn.nl/bderogee1980/projects/minimig_scart_cable/minimig_scart_cable.html)
 - [Wikipedia: SCART](https://en.wikipedia.org/wiki/SCART)
 - [Wikipedia: VGA Connector](https://en.wikipedia.org/wiki/VGA_connector)
