@@ -68,6 +68,7 @@
 * [ColecoVision](CoreDocColeco)
 * [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy)
 * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
+* [Intellivision](http://github.com/mist-devel/mist-binaries/tree/master/cores/intellivision)
 * [Master System](CoreDocSMS)
 * [NES](CoreDocNES)
 * [SNES](CoreDocSNES)
