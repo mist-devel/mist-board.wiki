@@ -51,6 +51,7 @@
 | Bally Astrocade | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](https://web.archive.org/web/20140704025715/https://www.fpgaarcade.com/?q=node%2F20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
 | Colecovision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
+| Intellivision | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/intellivision/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/intellivision) | [Intv MiSTer](https://github.com/MiSTer-devel/Intv_MiSTer) |
 | Nintendo Game boy | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy) | MiST Original |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/), [2](https://github.com/strigeus/fpganes) |
 | NEC PC Engine  | [documentation](CoreDocPCE) | [binaries](https://github.com/gyurco/FPGAPCE/releases) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
