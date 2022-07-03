@@ -50,15 +50,21 @@
 | Atari 5200 | [documentation](CoreDocAtari5200) | [binaries](http://www.64kib.com/autobuild/)| [foft's thread in AtariAge](http://atariage.com/forums/topic/216991-5200-in-fpga/) |
 | Bally Astrocade | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](https://web.archive.org/web/20140704025715/https://www.fpgaarcade.com/?q=node%2F20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
-| Colecovision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
+| ColecoVision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
+| Emerson Arcadia 2001 | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Emerson%20Arcadia%202001_MiST/Readme.md) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Emerson%20Arcadia%202001_MiST) | [Arcadia_MiSTer](https://github.com/MiSTer-devel/Arcadia_MiSTer) |
+| Fairchild Channel F | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/ChannelF_MiST/ReadMe.txt) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Console_MiST/ChannelF_MiST) | [ChannelF_MiSTer](https://github.com/MiSTer-devel/ChannelF_MiSTer)
+| Gamate Handheld System | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Gamate_MiST/Readme.md) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Console_MiST/Gamate_MiST) | [Gamate_MiSTer](https://github.com/MiSTer-devel/Gamate_MiSTer) |
 | Intellivision | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/intellivision/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/intellivision) | [Intv MiSTer](https://github.com/MiSTer-devel/Intv_MiSTer) |
+| Interton VC4000 | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Interton%20VC4000_MiST/Readme.md) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Interton%20VC4000_MiST) | [VC4000_MiSTer](https://github.com/MiSTer-devel/VC4000_MiSTer) |
 | Nintendo Game boy | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy) | MiST Original |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/), [2](https://github.com/strigeus/fpganes) |
 | NEC PC Engine  | [documentation](CoreDocPCE) | [binaries](https://github.com/gyurco/FPGAPCE/releases) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
 | Sega Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
 | Sega Genesis / Megadrive | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpgagen/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)| [FPGAGEN](https://github.com/Torlus/fpgagen) |
 | SNES | [documentation](CoreDocSNES) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes) | gyurco/srg320 |
+| Vectrex | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/GCE%20-%20Vectrex_MiST/README.txt) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/GCE%20-%20Vectrex_MiST) | [Dar FPGA](https://sourceforge.net/projects/darfpga/files/Software%20VHDL/vectrex/) |
 | Videopac/Odyssey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | [Arcade Replay](https://web.archive.org/web/20140704030256/http://www.fpgaarcade.com/?q=node/14) |
+| Watara Supervision | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Supervision_MiST/Readme.md) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Supervision_MiST) | [SuperVision_MiSTer](https://github.com/MiSTer-devel/SuperVision_MiSTer) |
 
 # Arcade #
 
