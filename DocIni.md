@@ -119,7 +119,7 @@ Setting this to 1 will prefer DB9 joysticks over USB joysticks (since firmware 2
 ## joystick_analog_multiplier ##
 ## joystick_analog_offset ##
 
-Allow scaling the analogue joystick range from 0..255 (128 is the center). The formula used: scaled_value = value * joystick_analog_multiplier/128 + joystick_analog_offset. The defaults are 128 and 0, thus no scaling is applied.
+Allow scaling the analogue joystick range from -128..127 (0 is the center). The formula used: scaled_value = value * joystick_analog_multiplier/128 + joystick_analog_offset. The defaults are 128 and 0, thus no scaling is applied.
 
 Recommended for minimig to play Microprose simulators:
 ```
