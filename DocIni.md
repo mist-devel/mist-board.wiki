@@ -131,6 +131,18 @@ This will scale the analogue values to the range 0..40, with the center value of
 
 Since firmware 211207.
 
+## joystick_dead_range ##
+
+```joystick_dead_range=<0..255>```
+
+Default: 4
+
+This setting defines the joystick deadzone. This is the area around the center of a joystick that does not respond to movement.
+
+Set to 0 to disable analogue joystick dead range (useful for paddles).
+
+Since firmware 220805.
+
 ## joystick_autofire_combo ##
 
 ```joystick_autofire_combo=<0|1|2>```
@@ -291,6 +303,8 @@ is not explicitely specified in the ini file but appended automatically. The exa
 ROMs are uploaded in the order they appear in the ini file. The ROM option should always be used in the "per core settings" as described below since the ROMs are highly core specific.
 
 ## usb_storage ##
+
+```usb_storage=<0|1>```
 
 Default: 0
 
