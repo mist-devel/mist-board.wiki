@@ -39,7 +39,21 @@ joystick_disable_shortcuts=1
 ```
 
 # On-board Buttons #
+
+* Left button: Board reset
+* Middle button: Menu
+* Right button: User Button/Core defined
+
 Besides their main functions, middle and right buttons have additional functions:
 
 1. Switch between 15KHz(TV) and 31KHz(Scandoubler) video modes: Hold the middle button pressed for more than 2 seconds.
-1. Switch between RGB and YPbPr modes: While keeping middle button pressed press and release the right button. Right button should be pressed within 2 seconds interval, otherwise (1) will be triggered.
+2. Switch between RGB and YPbPr modes: While keeping middle button pressed press and release the right button. Right button should be pressed within 2 seconds interval, otherwise (1) will be triggered.
+3. Since firmware 220821: the User Button switches the boot order of SD/USB across resets when it is pressed and held during power on or reset:
+
+    * SD, fall back to USB (default)
+    * USB, fall back to SD
+
+    This is convenient when you want to test something on an USB stick without ejecting the SD card.
+    Connect USB stick, press and hold User Button, power on MiST -> USB stick is the primary device.
+
+    It's always possible to switch between the two boot priority settings by pressing and holding User Button and then reset MiST (Left Button).
