@@ -33,7 +33,7 @@ The easiest way to update the IO controller is via the OSD menu of the Minimig o
 
 # Updating the IO controller via SAM-BA under Windows #
 
-Alternally the SAM.BA self programming capabilities of the AT91SAM7 based IO controller can be used. This does not require a working Minimig setup and can even be used to flash an IO controller with broken firmware after e.g. a failed update attempt or the like.
+Alternally the SAM.BA self programming capabilities of the AT91SAM7 based IO controller can be used. This does not require a working Minimig setup and can even be used to flash an IO controller with broken firmware after e.g. a failed update attempt or the like. The MiST must be connected to a PC via the Micro USB port.
 
 The following steps are necessary to update the MIST firmware under Windows:
 
