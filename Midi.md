@@ -1,6 +1,6 @@
 # Introduction #
 
-The MIST board can be equipped with a physical MidiAddon interface or it can redirect MIDI OUT through its on-board USB device interface.
+The MIST board can be equipped with a physical [MidiAddon interface](https://github.com/mist-devel/mist-board/wiki/MidiAddon) or it can redirect MIDI OUT through its on-board USB device interface.
 
 In both cases the MIDI implementation looks like a genuine Atari ST MIDI port to the software and can be used without any further drivers.
 
