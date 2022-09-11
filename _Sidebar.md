@@ -42,7 +42,7 @@
 * [Atari 800](https://github.com/mist-devel/mist-binaries/tree/master/cores/atari800)
 * [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc)
 * [BK0011M](https://github.com/sorgelig/BK0011M)
-* [Commodore PET](https://github.com/sorgelig/PET2001_MIST/tree/master/releases)
+* [Commodore PET](https://github.com/mist-devel/mist-binaries/tree/master/cores/pet2001)
 * [Commodore VIC-20](https://github.com/gyurco/VIC20_MiST)
 * [Commodore 64](CoreDocC64)
 * [Commodore 16/Plus4](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16)
