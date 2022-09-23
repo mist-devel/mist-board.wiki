@@ -52,6 +52,7 @@
 * [MSX](CoreDocMSX)
 * [Oric](https://github.com/rampa069/Oric_Mist_48K)
 * [PC (Next186)](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
+* [Primo](http://joco.homeserver.hu/fpga/mist_primo_en.html)
 * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
 * [Sinclair ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
 * [Sinclair ZX Spectrum](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md)
@@ -61,6 +62,7 @@
 * [TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a)
 * [Vector06](https://github.com/sorgelig/Vector06_MIST)
 * [Video Technology Laser 350/500/700](https://github.com/nippur72/Laser500_MiST)
+* [Videoton TVC](http://joco.homeserver.hu/fpga/mist_tvc_en.html)
 ### Console cores
 * [Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade)
 * [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600)
