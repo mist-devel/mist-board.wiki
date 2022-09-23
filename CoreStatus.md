@@ -30,6 +30,7 @@
 | MSX | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) | [KdL OneChipMSX](https://gnogni.altervista.org/) |
 | Oric | [documentation](https://github.com/rampa069/Oric_Mist_48K/blob/master/ReadMe.md) | [binaries](https://github.com/rampa069/Oric_Mist_48K/tree/master/Release) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
 | PC Next186 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/next186/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186) | [Next186 SoC PC](https://opencores.org/projects/next186_soc_pc) |
+| Primo | [documentation](http://joco.homeserver.hu/fpga/mist_primo_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_primo_en.html) | joco |
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | Sinclair QL| [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ql/readme.md)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
 | Specialist/MX| (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
@@ -37,6 +38,7 @@
 | TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80/output_files) | sebdel |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
 | Video Technology Laser 500 | [documentation](https://github.com/nippur72/Laser500_MiST/blob/master/README.md)| [binaries](https://github.com/nippur72/Laser500_MiST/tree/master/releases) | [nippur72](https://github.com/nippur72/Laser500_MiST) |
+| Videoton TVC | [documentation](http://joco.homeserver.hu/fpga/mist_tvc_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_tvc_en.html) | joco |
 | ZX Spectrum | [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 | ZX Spectrum 48K (alternative) | [documentation](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | [binaries](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | joco |
 | ZX Spectrum Next | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/zxn/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn) | [gyurco](https://gitlab.com/gyurco/ZX_Spectrum_Next_FPGA/-/tree/altera_sdram_changes)
