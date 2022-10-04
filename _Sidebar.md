@@ -77,6 +77,7 @@
 * [PC Engine/TurboGrafx-16](https://github.com/mist-devel/mist-binaries/blob/master/cores/pcengine)
 * [Vectrex](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Console_MiST/GCE%20-%20Vectrex_MiST)
 * [Videopac/Odyssey²](https://github.com/mist-devel/mist-binaries/tree/master/cores/videopac)
+* [Videopac/Odyssey² - alternative](https://github.com/RW-FPGA-devel-Team/Videopac-G7000)
 ### Arcade cores
 * [Arcade Core overview](CoreDocArcade)
 * [Gehstock's collection (250+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
