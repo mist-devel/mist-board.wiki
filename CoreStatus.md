@@ -66,6 +66,7 @@
 | SNES | [documentation](CoreDocSNES) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes) | gyurco/srg320 |
 | Vectrex | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/GCE%20-%20Vectrex_MiST/README.txt) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/GCE%20-%20Vectrex_MiST) | [Dar FPGA](https://sourceforge.net/projects/darfpga/files/Software%20VHDL/vectrex/) |
 | Videopac/Odyssey2   | (tba)    | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/videopac) | [Arcade Replay](https://web.archive.org/web/20140704030256/http://www.fpgaarcade.com/?q=node/14) |
+| Videopac/Odyssey2 (alternative) | [documentation](https://github.com/RW-FPGA-devel-Team/Videopac-G7000/blob/main/README.md) | [binaries](https://github.com/RW-FPGA-devel-Team/Videopac-G7000/releases) | [Videopac-G7000](https://github.com/RW-FPGA-devel-Team/Videopac-G7000) |
 | Watara Supervision | [documentation](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Supervision_MiST/Readme.md) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/blob/master/Console_MiST/Supervision_MiST) | [SuperVision_MiSTer](https://github.com/MiSTer-devel/SuperVision_MiSTer) |
 
 # Arcade #
