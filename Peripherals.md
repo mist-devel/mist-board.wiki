@@ -147,6 +147,8 @@ Standard form factor classic SD cards (<= 2GB) as well as SDHC cards (> 2GB) are
 
 The card has to be FAT or exFAT formatted. exFAT is required if you want to use big (>4GiB) hardfiles. Otherwise FAT32 is good option. If in doubt use a windows PC or even better a device like a digital camera to format the card.
 
+The card must have a valid MS-DOS style partition table (even with exFAT). GPT is not supported! But the MS-DOS table's limit is 2TiB, so it's more than adequate.
+
 Known working SD cards:
 
 | **Brand** | **Description** | **Source** |
