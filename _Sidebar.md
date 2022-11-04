@@ -50,7 +50,7 @@
 * [LM80C](https://github.com/nippur72/LM80C_MiST)
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
 * [MSX](CoreDocMSX)
-* [Oric](https://github.com/rampa069/Oric_Mist_48K)
+* [Oric](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric)
 * [PC (Next186)](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
 * [Primo](http://joco.homeserver.hu/fpga/mist_primo_en.html)
 * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
