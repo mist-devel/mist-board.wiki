@@ -28,7 +28,7 @@
 | LM80C | [documentation](https://github.com/nippur72/LM80C_MiST/tree/master/docs) | [binaries](https://github.com/nippur72/LM80C_MiST/tree/master/releases) | [LM80C](https://www.leonardomiliani.com/en/lm80c/) |
 | Mattel Aquarius| (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) | [sebdel](https://github.com/sebdel/mist-cores/tree/master/aquarius) |
 | MSX | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) | [KdL OneChipMSX](https://gnogni.altervista.org/) |
-| Oric | [documentation](https://github.com/rampa069/Oric_Mist_48K/blob/master/ReadMe.md) | [binaries](https://github.com/rampa069/Oric_Mist_48K/tree/master/Release) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
+| Oric | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/oric/ReadMe.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
 | PC Next186 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/next186/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186) | [Next186 SoC PC](https://opencores.org/projects/next186_soc_pc) |
 | Primo | [documentation](http://joco.homeserver.hu/fpga/mist_primo_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_primo_en.html) | joco |
 | Sam Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
