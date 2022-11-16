@@ -46,6 +46,7 @@
 * [Commodore VIC-20](https://github.com/gyurco/VIC20_MiST)
 * [Commodore 64](CoreDocC64)
 * [Commodore 16/Plus4](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16)
+* [Enterprise](https://github.com/mist-devel/mist-binaries/tree/master/cores/enterprise)
 * [HT1080Z (TRS80 I clone)](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z)
 * [LM80C](https://github.com/nippur72/LM80C_MiST)
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
