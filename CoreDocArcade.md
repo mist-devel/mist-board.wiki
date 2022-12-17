@@ -1,6 +1,6 @@
 # Overview #
 
-This page documents how to setup the [arcade cores](CoreStatus#arcade).
+This page documents how to setup the [Arcade cores](CoreStatus#arcade).
 They are all quite similar, just vary slightly in supported features.
 
 Many new Arcade cores have been ported by Gehstock https://github.com/Gehstock/Mist_FPGA/tree/master/Arcade_MiST. Follow the [Discussions.](http://www.atari-forum.com/viewtopic.php?f=115&t=31112). These support VGA & 15kHz modes. 
@@ -13,7 +13,7 @@ Also Jotego's Arcade core collection https://github.com/jotego/jtbin
 
 Download the [MRA tool](https://github.com/mist-devel/mra-tools-c/tree/master/release)
 
-The arcade cores are normally self-contained in their own `*.rbf` file, so it is enough to copy them and a ROM file (if needed) to the root of an SD card.
+The Arcade cores are normally self-contained in their own `*.rbf` file, so it is enough to copy them and a ROM file (if needed) to the root of an SD card.
 
 # MRA and ARC files #
 
@@ -38,7 +38,7 @@ for %f in (*.mra) do (mra -A -z /path/to/mame/roms "%f")
 ```
 If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only. Although some games require DIP switch information present only in the ARC file so in case of malfunction when using the RBF directly, try generating the ARC and running from it.
 
-If you don't want to see the RBF file in the core list, you can set the hidden attribute on it (very handy if you created a separate [Arcade directory](https://github.com/mist-devel/mist-board/wiki/SDCardSetup#sd-card-with-multiple-fpga-cores):
+If you don't want to see the RBF file in the core list, you can set the hidden attribute on it (very handy if you created a separate [Arcade directory](SDCardSetup#sd-card-with-multiple-fpga-cores):
 
 ```
 fatattr +h Defender.rbf
