@@ -71,7 +71,7 @@
 
 # Arcade #
 
-Single-game arcade boards
+Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDocArcade).
 
 | **System** | **Docs** | **Binary URL** | **Core Project** | **All Cores Single File Download** |
 |:-----------|:---------|:---------------|:-----------------|------------------------------------|
