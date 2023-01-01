@@ -37,3 +37,6 @@ Although FPGAs can be used to implement nearly any type of hardware interface, s
 The only legacy devices currently supported by the MiST are ["C64 style" joysticks](Peripherals#classic-c64-style-joysticks). A [MIDI add-on board](MidiAddon) is also available. Support for other hardware (ROM cartridges, printers, Atari Mice, original Atari screens, ...) are not planned.
 
 It is often possible to implement the peripheral inside the FPGA. This is true for e.g. ROM cartridges and even dongles but also for graphic cards or memory expansion cards.
+
+# After configuring a gamepad USB mapping with the On Screen Display (OSD), the core doesn't seem to recognize my gamepad #
+Sometimes the MiST gets confused if the gamepad you plugged should be recognized as the first or second device. Try the `Swap joystick` option in the OSD menu.
