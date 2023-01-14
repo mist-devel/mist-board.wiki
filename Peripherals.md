@@ -143,19 +143,13 @@ If you plug more than two joysticks the additional ones behave like they were co
 
 # SD cards #
 
-Standard form factor classic SD cards (<= 2GB) as well as SDHC cards (> 2GB) are supported. The use of a 1GB card of a well-known brand is recommended.
+Standard form factor classic SD cards (<= 2GB) as well as SDHC cards (> 2GB) and SDXC cards (> 32GB) are supported. The use of a 1GB card of a well-known brand is recommended.
 
 The card has to be FAT or exFAT formatted. exFAT is required if you want to use big (>4GiB) hardfiles. Otherwise FAT32 is good option. If in doubt use a windows PC or even better a device like a digital camera to format the card.
 
 The card must have a valid MS-DOS style partition table (even with exFAT). GPT is not supported! But the MS-DOS table's limit is 2TiB, so it's more than adequate.
 
-Known working SD cards:
-
-| **Brand** | **Description** | **Source** |
-|:----------|:----------------|:-----------|
-| SanDisk   | Extreme PRO 32 GB SDHC | Retrofun |
-| SanDisk   | Ultra 32GB SDHC | [Forum](http://www.atari-forum.com/viewtopic.php?f=115&t=25341) |
-| SanDisk   | Ultra 128GB SDXC | [Forum](http://www.atari-forum.com/viewtopic.php?f=115&t=25341) |
+Reports of working SD cards on Atari-Forum [here](http://www.atari-forum.com/viewtopic.php?f=115&t=25341) and [here](https://www.atari-forum.com/viewtopic.php?t=42176).
 
 # VGA screens #
 
