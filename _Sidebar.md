@@ -53,6 +53,7 @@
 * [MSX](CoreDocMSX)
 * [Oric](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric)
 * [PC (Next186)](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
+* [PC (XT)](https://github.com/somhi/PCXT_DeMiSTify)
 * [Primo](http://joco.homeserver.hu/fpga/mist_primo_en.html)
 * [SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
 * [Sinclair ZX80/ZX81](https://github.com/gyurco/ZX8X_MiST)
