@@ -153,8 +153,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | Catacomb | Shooter | 1982 | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) |  |
 | Centipede | Shooter | 1980 | [Atari Centipede Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Atari%20Centipede%20Hardware) | [7299](https://www.arcade-museum.com/game_detail.php?game_id=7299) |
 | Checkmate | Skill | 1977 | [Midway / Taito 8080 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Midway-Taito%208080%20Hardware) | [7320](https://www.arcade-museum.com/game_detail.php?game_id=7320) |
-| [Chelnov - Atomic Runner](https://github.com/jotego/jtbin/blob/master/mra) | Platform | 1988 | [Data East](https://github.com/joteg
-o/jtbin/blob/master/mist/jtkarnov.rbf) | [7323](https://www.arcade-museum.com/game_detail.php?game_id=7323) |
+| [Chelnov - Atomic Runner](https://github.com/jotego/jtbin/blob/master/mra) | Platform | 1988 | [Data East](https://github.com/jotego/jtbin/blob/master/mist/jtkarnov.rbf) | [7323](https://www.arcade-museum.com/game_detail.php?game_id=7323) |
 | Chewing Gum | Gambling |  | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) |  |
 | Choplifter | Shooter | 1985 | [Sega System 1 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20System%201%20Hardware) | [7333](https://www.arcade-museum.com/game_detail.php?game_id=7333) |
 | CoMotion | Labyrinth/Maze | 1977 | [Gremlin Blockade Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Gremlin%20Blockade%20Hardware) | [7378](https://www.arcade-museum.com/game_detail.php?game_id=7378) |
