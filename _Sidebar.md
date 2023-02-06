@@ -51,6 +51,7 @@
 * [LM80C](https://github.com/nippur72/LM80C_MiST)
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
 * [MSX](CoreDocMSX)
+* [Ondra SPO 186](https://github.com/PetrM1/OndraSPO186_MiST)
 * [Oric](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric)
 * [PC (Next186)](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186)
 * [PC (XT)](https://github.com/somhi/PCXT_DeMiSTify)
