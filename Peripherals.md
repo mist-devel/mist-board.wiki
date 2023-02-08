@@ -54,7 +54,7 @@ These USB-to-ethernet adaptors are known to work:
 | 2001:1a02 | D-Link Corp. | DUB-E100 Fast Ethernet Adapter (**rev.C1**) |
 | 0b95:7720 | NoName | Wii Adapter |
 | 0b95:7720 | Plugable | USB2-E100 |
-| 0b95:7720 | UGREEN | CR110 |
+| 0b95:7720 | UGREEN | CR110 (20253: white, 20254: black) |
 | 0b95:772a | Asix | Fast Ethernet Adapter |
 | 0b95:772b | NoName | Adapter 88772B |
 
