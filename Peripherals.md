@@ -107,7 +107,7 @@ The N64 gamepad replica can act as an analog joystick.
 
 These joystick and gamepads are shown with its names in OSD Input Devices -> Joystick Setup/Test.
 
-Firmware 220220:
+Firmware 220629:
 
 | **VendorID:ProductID** | **Description** |
 |:-----------------------|:----------------|
@@ -129,6 +129,7 @@ Firmware 220220:
 | 040b:6533 | Speedlink Competition Pro |
 | 0738:2217 | Speedlink Competition Pro |
 | 045e:028e | Xbox360 Controller|
+| 1c59:0026 | Retro Games THEGAMEPAD |
 
 ## USB vs. Atari style joysticks using more than two joysticks ##
 
