@@ -20,6 +20,7 @@ Videos (click to view):
 
 | _Date_ |  _News_ |
 |:----|:----------------------------------------------------------------------------------------------------------------------|
+|21-Apr-2023 | Arcade news: [Irem M92](https://www.system16.com/hardware.php?id=747) released in [Gehstock's repo](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/IremM92%20Hardware).|
 |12-Sept-2022 | [Minimig-AGA](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) got ATAPI CD-ROM support with CD audio playing. Arcade news: [Irem M72](https://www.system16.com/hardware.php?id=738) by Martin Donlon is in [Gehstock's repo](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/IremM72%20Hardware).|
 |30-March-2022 | [MiSTery](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery) supports the Cubase dongle internally |
 |15-July-2021 | [PC Next186](https://github.com/mist-devel/mist-binaries/tree/master/cores/next186) core ported by Gyurco, PC MSDOS on the MiST!!! |
