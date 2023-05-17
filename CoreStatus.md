@@ -224,6 +224,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | [Flash Point](https://github.com/jotego/jtbin/tree/master/mra) | Puzzle | 1989 | [Sega System 16B](https://github.com/jotego/jtbin/tree/master/mist/jts16b.rbf) | [7823](https://www.arcade-museum.com/game_detail.php?game_id=7823) |
 | Flicky | Adventure | 1984 | [Sega System 1 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20System%201%20Hardware) | [7825](https://www.arcade-museum.com/game_detail.php?game_id=7825) |
 | [Forgotten Worlds](https://github.com/jotego/jtbin/tree/master/mra) | Scrolling Fighter | 1988 | [Capcom CPS 1](https://github.com/jotego/jtbin/tree/master/mist/jtcps1.rbf) | [7842](https://www.arcade-museum.com/game_detail.php?game_id=7842) |
+| Freeze | Puzzle | 1982 | [Noma Tri-Pool Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Noma%20Tri-Pool%20Hardware) | [7851](https://www.arcade-museum.com/game_detail.php?game_id=7851) |
 | Frenzy | Labyrinth/Maze | 1982 | [Berzerk Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Berzerk%20Hardware) | [7853](https://www.arcade-museum.com/game_detail.php?game_id=7853) |
 | Frogger | Platform | 1981 | [Konami Scramble Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Konami%20Scramble%20Hardware) | [7857](https://www.arcade-museum.com/game_detail.php?game_id=7857) |
 | Future Spy | Shooter | 1984 | [Sega Zaxxon Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20Zaxxon%20Hardware) | [7868](https://www.arcade-museum.com/game_detail.php?game_id=7868) |
@@ -263,6 +264,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | Inferno | Scrolling Fighter | 1984 | [Williams 6809 rev.2 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Williams%206809%20rev.2%20Hardware) | [8191](https://www.arcade-museum.com/game_detail.php?game_id=8191) |
 | Insector | Shooter | 1982 | [Gottlieb Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Gottlieb%20Qbert) | [8193](https://www.arcade-museum.com/game_detail.php?game_id=8193) |
 | Iron Horse | Scrolling Fighter | 1986 | [Konami Iron Horse](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Konami%20Iron%20Horse) | [8206](https://www.arcade-museum.com/game_detail.php?game_id=8206) |
+| Jack The Giantkiller | Labyrinth/Maze | 1982 | [Noma Tri-Pool Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Noma%20Tri-Pool%20Hardware) | [8217](https://www.arcade-museum.com/game_detail.php?game_id=8217) |
 | Jackal | Shooter | 1986 | [Konami Jackal](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Konami%20Jackal) | [8218](https://www.arcade-museum.com/game_detail.php?game_id=8218) |
 | Jailbreak | Scrolling Fighter | 1985 | [Konami Jailbreak Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Konami%20Jailbreak) | [8221](https://www.arcade-museum.com/game_detail.php?game_id=8221) |
 | [Janpai Puzzle Choukou](https://github.com/jotego/jtbin/tree/master/mra) (64MB required) | Puzzle | 2001 | [Capcom CPS 2](https://github.com/jotego/jtbin/tree/master/mist/jtcps2.rbf) |  |
@@ -472,6 +474,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | Super Bagman | Labyrinth/Maze | 1984 | [Bagman Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Bagman%20Hardware) | [9863](https://www.arcade-museum.com/game_detail.php?game_id=9863) |
 | [Super Basketball](https://github.com/jotego/jtbin/tree/master/mra) | Sports | 1984 | [Konami](https://github.com/jotego/jtbin/tree/master/mist/jtsbask1.rbf) | [9864](https://www.arcade-museum.com/game_detail.php?game_id=9864) |
 | Super Breakout | Ball and Paddle | 1978 | [Atari 6502 Black & White Raster Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Atari%20BW%20Raster%20Hardware) | [9873](https://www.arcade-museum.com/game_detail.php?game_id=9873) |
+| Super Casino | Gambling | 1982 | [Noma Tri-Pool Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Noma%20Tri-Pool%20Hardware) | [9879](https://www.arcade-museum.com/game_detail.php?game_id=9879) |
 | Super Champion Baseball | Baseball | 1989 | [Alpha Denshi M68000 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Alpha%20Densi%20M68000%20Hardware) | [9880](https://www.arcade-museum.com/game_detail.php?game_id=9880) |
 | Super Cobra | Shooter | 1981 | [Konami Scramble Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Konami%20Scramble%20Hardware) | [9883](https://www.arcade-museum.com/game_detail.php?game_id=9883) |
 | Super Earth Invasion | Space | 1980 | [Midway / Taito 8080 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Midway-Taito%208080%20Hardware) | [9894](https://www.arcade-museum.com/game_detail.php?game_id=9894) |
@@ -515,6 +518,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | [Tough Turf](https://github.com/jotego/jtbin/tree/master/mra) | Scrolling Fighter | 1989 | [Sega System 16B](https://github.com/jotego/jtbin/tree/master/mist/jts16b.rbf) | [10172](https://www.arcade-museum.com/game_detail.php?game_id=10172) |
 | [Track & Field](https://github.com/jotego/jtbin/tree/master/mra) | Sports | 1983 | [Konami](https://github.com/jotego/jtbin/tree/master/mist/jttrack.rbf) | [10180](https://www.arcade-museum.com/game_detail.php?game_id=10180) |
 | Traverse USA | Racing | 1983 | [Irem M52 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/IremM52%20Hardware) | [10185](https://www.arcade-museum.com/game_detail.php?game_id=10185) |
+| Tri-Pool | Other | 1981 | [Noma Tri-Pool Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Noma%20Tri-Pool%20Hardware) | [10994](https://www.arcade-museum.com/game_detail.php?game_id=10994) |
 | [Trick Trap](https://github.com/jotego/jtbin/tree/master/mra) | Labyrinth/Maze | 1987 | [Konami](https://github.com/jotego/jtbin/tree/master/mist/jtlabrun.rbf) | [10189](https://www.arcade-museum.com/game_detail.php?game_id=10189) |
 | Triple Draw Poker | Gambling | 1983 | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) |  |
 | [Trojan](https://github.com/jotego/jtbin/tree/master/mra) | Scrolling Fighter | 1986 | [Capcom](https://github.com/jotego/jtbin/tree/master/mist/jttrojan.rbf) | [10202](https://www.arcade-museum.com/game_detail.php?game_id=10202) |
@@ -562,6 +566,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | Youjyudn | Scrolling Shooter | 1986 | [Irem M62 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/IremM62%20Hardware) | [18628](https://www.arcade-museum.com/game_detail.php?game_id=18628) |
 | Zaxxon | Space | 1982 | [Sega Zaxxon Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20Zaxxon%20Hardware) | [12757](https://www.arcade-museum.com/game_detail.php?game_id=12757) |
 | Zig Zag | Labyrinth/Maze | 1982 | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) | [10532](https://www.arcade-museum.com/game_detail.php?game_id=10532) |
+| Zzyzzyxx | Platform | 1982 | [Noma Tri-Pool Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Noma%20Tri-Pool%20Hardware) | [10547](https://www.arcade-museum.com/game_detail.php?game_id=10547) |
 
 # Other stuff #
 
