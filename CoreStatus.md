@@ -63,6 +63,7 @@
 | Nintendo Game boy | TBA | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy) | MiST Original |
 | NES        | [documentation](CoreDocNES) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/nes) | [FPGANES](http://fpganes.blogspot.de/), [2](https://github.com/strigeus/fpganes) |
 | NEC PC Engine  | [documentation](CoreDocPCE) | [binaries](https://github.com/gyurco/FPGAPCE/releases) | [FPGAPCE](https://github.com/Torlus/FPGAPCE) |
+| Neo Geo MVS/AES | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/neogeo/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/neogeo) | [NeoGeo_MiSTer](https://github.com/gyurco/NeoGeo_MiSTer/tree/mist)
 | Sega Master System | [documentation](CoreDocSMS) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/sms) | [Project SMS](http://fpga-hacks.blogspot.de/) |
 | Sega Genesis / Megadrive | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/fpgagen/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)| [FPGAGEN](https://github.com/Torlus/fpgagen) |
 | SNES | [documentation](CoreDocSNES) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes) | gyurco/srg320 |
