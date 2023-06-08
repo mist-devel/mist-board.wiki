@@ -75,6 +75,7 @@
 * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
 * [Intellivision](http://github.com/mist-devel/mist-binaries/tree/master/cores/intellivision)
 * [Master System](CoreDocSMS)
+* [[Neo Geo MVS/AES](https://github.com/mist-devel/mist-binaries/tree/master/cores/neogeo)
 * [NES](CoreDocNES)
 * [SNES](CoreDocSNES)
 * [PC Engine/TurboGrafx-16](https://github.com/mist-devel/mist-binaries/blob/master/cores/pcengine)
