@@ -160,6 +160,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | [Chelnov - Atomic Runner](https://github.com/jotego/jtbin/tree/master/mra) | Platform | 1988 | [Data East](https://github.com/jotego/jtbin/blob/master/mist/jtkarnov.rbf) | [7323](https://www.arcade-museum.com/game_detail.php?game_id=7323) |
 | Chewing Gum | Gambling |  | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) |  |
 | Choplifter | Shooter | 1985 | [Sega System 1 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20System%201%20Hardware) | [7333](https://www.arcade-museum.com/game_detail.php?game_id=7333) |
+| Clean Sweep | Labyrinth/Maze | 1982 | [Namco Galaxian Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Namco%20Galaxian%20Hardware) |  |
 | CoMotion | Labyrinth/Maze | 1977 | [Gremlin Blockade Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Gremlin%20Blockade%20Hardware) | [7378](https://www.arcade-museum.com/game_detail.php?game_id=7378) |
 | Colony 7 | Shooter | 1981 | [Williams 6809 rev.1 Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Williams%206809%20rev.1%20Hardware) | [7367](https://www.arcade-museum.com/game_detail.php?game_id=7367) |
 | Combat Hawk | Shooter | 1987 | [Sega Bank Panic Hardware](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST/Sega%20Bank%20Panic%20Hardware) |  |
