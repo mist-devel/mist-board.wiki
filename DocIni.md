@@ -70,7 +70,11 @@ In 15 kHz mode, cores are producing composite sync signal on Pin 13 (Hsync), and
 
 Default: 0
 
-Set to 1 if your MiST/Mystica have a 64Mb SDRAM, 0 for Stock 32Mb
+Set to 1 if your MiST/Mystica has 64MB SDRAM, 0 for stock 32MB.
+
+Cores that support this option as of 2023-07: Minimig (Amiga).
+
+Other cores which need 64MB (CPS2 and NeoGeo only) simply assume 64MB SDRAM. If not present, then some previously written data will be overwritten during ROM loading.
 
 ## joystick0_prefer_db9 ##
 
