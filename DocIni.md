@@ -314,6 +314,8 @@ Default: 0
 
 usb_storage=1 enables using MiST as a mass-storage device. Useful if you power your device from your computer. It's possible to mount the SD Card without removing it from MiST, makes more convenient to install new cores/updates and reduces connector/SD Card wear. The drawback is the USB port is Full Speed (12MBit/s) only, so it's not ideal for the initial installation and copying HDFs.
 
+This feature works well with a Linux host (although a bit slow), on Windows you'll need a bit of luck: seems the MCU cannot answer fast enough, and the Windows USB stack marks it as broken. Sometimes it helps trying in another port (like on an EHCI instead of XHCI).
+
 Since firmware 211121.
 
 # Per core settings override #
