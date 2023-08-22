@@ -52,7 +52,7 @@ If set to 1, some cores will disable their scandoubler to produce a 15 kHz video
 
 Support is core specific; currently it is used by the ST, Amiga, Colecovision, Vic20 and Astrocade and several other cores. Cores not supporting this will ignore the setting.
 
-Holding the middle (OSD) button for some seconds toggles this setting, too. This can be used to temporary switch displays without the need to edit ```mist.ini```.
+Holding the [middle button](JoystickShortcuts#on-board-buttons) (OSD) for some seconds toggles this setting, too. This can be used to temporary switch displays without the need to edit ```mist.ini```.
 
 For more details see [Scart cable](ScartCable).
 
