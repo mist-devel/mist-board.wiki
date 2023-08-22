@@ -176,7 +176,7 @@ If set to 1, the four LEDs on the bottom side of the MiST V1.3+ boards (some sol
 Default: 0
 
 If set to 1, some cores will enable component (YPbPr) video output. For more details see [YPbPr/RGsB cable](YPbPr_Cable).
-Pressing the middle (OSD) button & the right button toggles this setting, too.
+Pressing the [middle button](JoystickShortcuts#on-board-buttons) (OSD) & the right button toggles this setting, too.
 
 ## keep_video_mode ##
 
