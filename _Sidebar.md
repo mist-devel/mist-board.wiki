@@ -85,7 +85,7 @@
 ### Arcade cores
 * [Arcade Core overview](CoreDocArcade)
 * [Gehstock's collection (250+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
-* [Jotego's Capcom Arcades](https://github.com/jotego/jtbin)
+* [Jotego's Arcade cores](https://github.com/jotego/jtbin)
 ### Hardware add-ons
 * [Adding a power DC jack](PwrDcJack)
 * [MIDI add-on board](MidiAddon)
