@@ -39,7 +39,7 @@ The mapping can be overidden by entering a line like the below in mist.ini, in t
 joystick_remap=0583,2060,1,2,4,8,10,20,20,8,400,800,40,80
 ```
 
-The first two numbers, 0584 and 2060 are the VID and PID hex codes that the devices report. These can be seen by plugging the USB controller in Windows and looking at hardware properties.
+The first two numbers, 0584 and 2060 are the VID (Vendor ID) and PID (Product ID) hex codes that the devices report. These can be seen by plugging the USB controller in Windows and looking at hardware properties, or on Linux using the `lsusb` command.
 
 DB9 joysticks have a virtual 00db VID and 0000 or 0001 PID codes (check in example mappings).
 
