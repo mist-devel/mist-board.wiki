@@ -57,7 +57,7 @@ This will result in the following mapping:
 
 <img src='https://raw.githubusercontent.com/wiki/mist-devel/mist-board/img_docs/gamepad_.jpg' title='OSD Menu' width='480px' />
 
-This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
+This provides two ways to hold the game pad for B, A buttons, and maps one extra button to "Up" for use as a jump button on several Amiga/ST games. L and R are usually not used by cores, but they're used by the OSD to activate "Pageup" and "Pagedown" when pressed with up/down while going through file selection.
 
 # OSD mapping #
 
