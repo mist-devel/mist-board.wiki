@@ -70,6 +70,7 @@
 * [Astrocade](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade)
 * [Atari 2600](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600)
 * [Atari 5200](CoreDocAtari5200)
+* [Atari 7800](https://github.com/mist-devel/mist-binaries/tree/master/cores/atari7800)
 * [ColecoVision](CoreDocColeco)
 * [Gameboy](https://github.com/mist-devel/mist-binaries/tree/master/cores/gameboy)
 * [Genesis/Megadrive](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpgagen)
