@@ -161,6 +161,16 @@ Since firmware 220220.
 
 NOTE: This option works for 8bit, MiSTery, Archie cores. For the Minimig core the keyboard shortcut is always LCTRL+LALT+KP0.
 
+## joystick_disable_swap ##
+
+```joystick_disable_swap=<0|1>```
+
+Default: 0
+
+Set to 1 to disable the automatic swapping of joystick 0 and joystick 1.
+
+Since firmware 240105.
+
 ## led_animation ##
 
 ```led_animation=<0|1>```
