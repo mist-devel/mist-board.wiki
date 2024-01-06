@@ -52,6 +52,7 @@
 |:-----------|:---------|:---------------|:-----------------|
 | Atari 2600 | [documentation](CoreDocAtari2600)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/a2600) | [A2601](http://retromaster.wordpress.com/a2601/) |
 | Atari 5200 | [documentation](CoreDocAtari5200) | [binaries](http://www.64kib.com/autobuild/)| [foft's thread in AtariAge](http://atariage.com/forums/topic/216991-5200-in-fpga/) |
+| Atari 7800 | [documentation](https://github.com/gyurco/Atari7800_FPGA/blob/mist/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/atari7800) | [Atari7800_MiSTer](https://github.com/MiSTer-devel/Atari7800_MiSTer) |
 | Bally Astrocade | (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/astrocade) | [Arcade Replay](https://web.archive.org/web/20140704025715/https://www.fpgaarcade.com/?q=node%2F20) |
 | Chip8      | [documentation](https://bitbucket.org/csoren/fpga-chip8/overview) | [binaries](https://bitbucket.org/csoren/fpga-chip8/overview) | [FPGA SuperChip](https://bitbucket.org/csoren/fpga-chip8/overview) |
 | ColecoVision | [documentation](CoreDocColeco) | [binaries](http://github.com/mist-devel/mist-binaries/tree/master/cores/colecovision) | [PACE Colecovision](http://ws0.org/tag/colecovision/) |
