@@ -8,7 +8,7 @@
 * [Peripherals](Peripherals)
 * [Projects it is based on](ContriButions)
 * [Rom Management](RomManagement)
-* [Setting up a mist.ini file](DocIni)
+* [Setting up a mist.ini file](Configuration-files-(.ini))
 * [Using a custom font](ChangingBootAndOSDFont)
 * [Tested Displays/Upscalers](Displays)
 * [Troubleshooting](Troubleshooting)
