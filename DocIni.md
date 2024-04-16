@@ -1,8 +1,8 @@
 # Using mist.ini #
 
-The MiST firmware has a few configuration options available, which can be set by adding a ```mist.ini``` file to the root of the SD card.
+The MiST firmware has a few configuration options available, which can be set by adding a ```mist.ini``` file to the root of the SD card. MiST itself may produce a `MISTCFG.INI` file under certain conditions, like saving the [joystick mapping](https://github.com/mist-devel/mist-board/wiki/USBJoystickMapping).
 
-Overall the file should contain a ```[mist]``` tag at the top:
+The _ini_ files are not case sensitive and can contain several sections. First of all, the file should contain a ```[mist]``` tag at the top. It may also have a `[cfg]` section for the core status word (created by the _Save Settings_ option in the system menu).
 
 ```
 [mist]
