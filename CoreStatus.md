@@ -80,7 +80,7 @@ Single-game Arcade boards. Setup of the Arcade cores is described [here](CoreDoc
 | **System** | **Docs** | **Binary URL** | **Core Project** | **All Cores Single File Download** |
 |:-----------|:---------|:---------------|:-----------------|------------------------------------|
 | Gehstock Collection | [documentation](https://github.com/mist-devel/mist-board/wiki/CoreDocArcade) | [binaries](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST) | Gehstock | [Mist_FPGA_Cores repo](https://codeload.github.com/Gehstock/Mist_FPGA_Cores/legacy.tar.gz/master) |
-| Capcom Arcades | [documentation](https://github.com/jotego/jtbin/blob/master/README.md) | [binaries](https://github.com/jotego/jtbin/tree/master/mist) | [Jotego](https://www.patreon.com/topapate) | [jtbin repo](https://codeload.github.com/jotego/jtbin/legacy.tar.gz/master) |
+| Capcom Arcades | [documentation](https://github.com/jotego/jtbin/blob/master/README.md) | [binaries](https://github.com/jotego/jtbin/tree/master/mist) | [Jotego](https://www.patreon.com/jotego) | [jtbin repo](https://codeload.github.com/jotego/jtbin/legacy.tar.gz/master) |
 
 | Arcade (mra link) | Genre | Year | Hardware (core [+ mra] link) | Arcade Museum |
 |------|------|------|------|------|
