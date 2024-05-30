@@ -1,4 +1,5 @@
-* Install the **`bossa-cli`** package, available on Debian and derivatives and verify it is working
+* Install the **`bossa-cli`** package, available on Debian and derivatives and verify it is working.
+Bossa is also available via homebrew on MacOS.
 ~~~
 $ sudo apt install bossa-cli
 $ bossac --info
