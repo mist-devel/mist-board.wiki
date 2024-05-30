@@ -1,6 +1,3 @@
-Updating the IO controller via Bossa under Linux
-===================================================
-
 * Install the **`bossa-cli`** package, available on Debian and derivatives and verify it is working
 ~~~
 $ sudo apt install bossa-cli
