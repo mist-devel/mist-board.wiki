@@ -66,7 +66,7 @@ The following steps are necessary to update the MIST firmware under Windows:
 6. Power the board on. The new firmware should load.
 
 # Updating the IO controller via Bossa under Linux & Mac OS #
-See [https://github.com/mist-devel/mist-board/wiki/Updating-the-IO-Controller-Via-Bossa-Under-Linux-&-MacOS](Updating the IO Controller Via Bossa Under Linux & MacOS)
+See [Updating the IO Controller Via Bossa Under Linux & MacOS](https://github.com/mist-devel/mist-board/wiki/Updating-the-IO-Controller-Via-Bossa-Under-Linux-&-MacOS)
 
 # Updating the IO controller in Windows 10 #
 
