@@ -65,9 +65,8 @@ The following steps are necessary to update the MIST firmware under Windows:
 5. Power the board off, disconnect the USB cable, insert the SD card
 6. Power the board on. The new firmware should load.
 
-# Updating the IO controller via SAM-BA under Linux #
-
-Some people have problems to get the Linux version of SAM-BA to work. Instead [Sam\_I\_Am](https://web.archive.org/web/20131005140705/http://claymore.engineer.gvsu.edu/~steriana/Software/index.html) under Linux works fine. The firmware source archive comes with a matching Makefile entry. Install the SAM-BA boot loader as explained above in the Windows section. Then just type make flash\_sam to flash the new firmware. The installation of Sam\_I\_Am on a recent Ubuntu machine required some moving around of files which I don't exactly remember. If in doubt use the windows installer as explained above. [See this post for more information on using Sam_I_Am](http://www.atari-forum.com/viewtopic.php?f=101&t=29957&p=295905#p295905).
+# Updating the IO controller via Bossa under Linux & Mac OS #
+See [https://github.com/mist-devel/mist-board/wiki/Updating-the-IO-Controller-Via-Bossa-Under-Linux-&-MacOS](Updating the IO Controller Via Bossa Under Linux & MacOS)
 
 # Updating the IO controller in Windows 10 #
 
