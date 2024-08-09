@@ -31,9 +31,21 @@ The easiest way to update the IO controller is via the OSD menu of the Minimig o
 6. The update will take about 5 seconds
 7. The new firmware will reboot automatically
 
+# Updating the IO controller via Bossa
+This does not require a working MIST setup and can even be used to flash an IO controller with broken firmware after e.g. a failed update attempt or the like.
+[BOSSA](https://github.com/shumatech/BOSSA) (Basic Open Source SAM-BA Application) is a simple, easy-to-use, open source flash programming utility for Atmel's SAM family of flash-based ARM microcontrollers.
+
+* Windows:
+
+    https://github.com/shumatech/BOSSA/releases
+
+* Linux & Mac OS:
+
+    See [Updating the IO Controller Via Bossa Under Linux & MacOS](https://github.com/mist-devel/mist-board/wiki/Updating-the-IO-Controller-Via-Bossa-Under-Linux-&-MacOS).
+
 # Updating the IO controller via SAM-BA under Windows #
 
-Alternally the SAM.BA self programming capabilities of the AT91SAM7 based IO controller can be used. This does not require a working Minimig setup and can even be used to flash an IO controller with broken firmware after e.g. a failed update attempt or the like.
+Alternally the SAM.BA self programming capabilities of the AT91SAM7 based IO controller can be used. 
 
 The following steps are necessary to update the MIST firmware under Windows:
 
@@ -68,18 +80,6 @@ The following steps are necessary to update the MIST firmware under Windows:
 # Updating the IO controller in Windows 10 #
 
 SAM-BA does not yet work with Win10, but the Linux method works by setting up a VirtualBox virtual machine and configuring it to access the physical USB port connected to the MiST. It should appear in the USB device list as "Atmel Corp. at91sam SAMBA bootloader". If successful the device should be visible in Linux; you can verify it by typing "dmesg | grep tty", and it should appear as something like "ttyACM0: USB ACM device". The rest of the process is identical to the Linux approach above.
-
-# Updating the IO controller via Bossa
-
-[BOSSA](https://github.com/shumatech/BOSSA) (Basic Open Source SAM-BA Application) is a simple, easy-to-use, open source flash programming utility for Atmel's SAM family of flash-based ARM microcontrollers.
-
-* Windows:
-
-    https://github.com/shumatech/BOSSA/releases
-
-* Linux & Mac OS:
-
-    See [Updating the IO Controller Via Bossa Under Linux & MacOS](https://github.com/mist-devel/mist-board/wiki/Updating-the-IO-Controller-Via-Bossa-Under-Linux-&-MacOS).
 
 # Updating the IO controller via JTAG #
 
