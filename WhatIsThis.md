@@ -10,7 +10,7 @@ They are essentially a custom microchip used to build a System-On-a-Chip on dema
 
 Normally creating microchips requires a large factory and schematics of the hardware. This led to the development languages to describe schematics (HDL) and tools to prototype chip designs before they are "baked" onto silicon of an ASIC (at which point they can no longer be changed). These prototyping tools are programmable chips such as FPGAs.
 
-Recently the price of FPGAs has gone down significantly, at which point it is cheaper to sell devices with an FPGA inside rather than producing dedicated chips. Each unit is more expensive, but they cost less to build and are upgradable. Also the availability of free HDL development tools -and HDL code for most cores being open source - means that each device can be its own development kit, allowing anybody to tinker.
+Recently the price of FPGAs has gone down significantly, at which point it is cheaper to sell devices with an FPGA inside rather than producing dedicated chips. Each unit is more expensive, but they cost less to build and are upgradable. Also the availability of free HDL development tools - and HDL code for most cores being open source - means that each device can be its own development kit, allowing anybody to tinker.
 
 Other examples of devices with FPGAs are the SD2SNES cartridge, the EverDrive N8 cartridge, and the XRGB-Mini upscaler (not all use open source cores).
 
@@ -19,7 +19,7 @@ Other examples of devices with FPGAs are the SD2SNES cartridge, the EverDrive N8
 
 ## So what exactly is an FPGA? (detailed) ##
 
-An FPGA is an integrated semiconductor. It consists of millions (sometimes even billions) of small logic elements just like any microprocessor, memory chip or I/O chip in a standard PC. In a microprocessor the logic elements are wired in a way that they finally show the behaviour that the microprocessor's vendor intended. In a memory chip the logic elements are wired in a way that data can be stored inside the chip. This is achieved by the manufacturers by selecting exactly the logic elements the intended chip type requires, and by wiring them up inside the chip to perform exactly the function the manufacturer wants them to do.
+An FPGA is an integrated semiconductor. It consists of millions (sometimes even billions) of small logic elements just like any microprocessor, memory chip or I/O chip in a standard PC. In a microprocessor, the logic elements are wired in a way that they finally show the behaviour that the microprocessor's vendor intended. In a memory chip, the logic elements are wired in a way that data can be stored inside the chip. This is achieved by the manufacturers by selecting exactly the logic elements the intended chip type requires, and by wiring them up inside the chip to perform exactly the function the manufacturer wants them to do.
 
 FPGAs are a little different. They also consist of a huge number of logic elements. But these aren't the logic elements required for a particular type of chip. Instead the logic elements are some kind of "useful selection". What exactly that means differs a little bit from FPGA to FPGA. Furthermore, these logic elements are not directly wired together. Instead all possible connections are there, but each wire includes a little switch allowing this connection to be made or not. Finally the FPGA contains some memory. Each of the aforementioned switches is connected to one bit of this memory.
 
