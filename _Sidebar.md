@@ -63,6 +63,7 @@
 * [Sinclair ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn)
 * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
 * [Texas Instruments TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a)
+* [TSConf](https://github.com/UzixLS/TSConf_MiST)
 * [Vector-06C](https://github.com/sorgelig/Vector06_MIST)
 * [Videoton TVC](https://github.com/mist-devel/mist-binaries/tree/master/cores/tvc)
 * [Vtech Video Technology Laser 350/500/700](https://github.com/nippur72/Laser500_MiST)
