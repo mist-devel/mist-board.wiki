@@ -27,7 +27,8 @@ The board is powered via micro USB. The board draws ca. 300mA/5V. Additional pow
 
 # USB keyboards #
 
-A USB keyboard to be used with the MiST needs to support the so-called "USB HID Boot mode". This is a simplified mode of communication with the keyboard mainly intended to be used when controlling the BIOS of a PC via USB keyboard. All USB keyboards tested so far support this and work properly on the MIST. This includes the keyboard part of all wireless keyboard mouse combos tested so far (incl. the Rii and the K400).
+A USB keyboard to be used with the MiST needs to support the so-called "USB HID Boot mode". This is a simplified mode of communication with the keyboard mainly intended to be used when controlling the BIOS of a PC via USB keyboard. All USB keyboards tested so far support this and work properly on the MIST. Wireless keyboards using a 2.4 Ghz dongle, like the Logitech Wave Keys, will also work.
+The keyboard part of all wireless keyboard mouse combos tested so far also work (see below *Wireless USB keyboard/mouse combos*).
 
 # USB mice #
 
