@@ -49,6 +49,7 @@
 * [Enterprise](https://github.com/mist-devel/mist-binaries/tree/master/cores/enterprise)
 * [HT1080Z (TRS80 I clone)](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z)
 * [LM80C](https://github.com/nippur72/LM80C_MiST)
+* [Luxor ABC 80](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80)
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
 * [Miles Gordon SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
 * [MSX](CoreDocMSX)
