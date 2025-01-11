@@ -11,13 +11,13 @@ Also Jotego's Arcade core collection: https://github.com/jotego/jtbin
 
 # Installation #
 
-Download the [MRA tool](https://github.com/mist-devel/mra-tools-c/tree/master/release)
+Download the [MRA tool](https://github.com/mist-devel/mra-tools-c/tree/master/release).
 
 The Arcade cores are normally self-contained in their own `*.rbf` file, so it is enough to copy them and a ROM file (if needed) to the root of an SD card.
 
 # MRA and ARC files #
 
-Newer updates contains the so-called MRA files (invented in the MiSTer project), which greatly simplifies the creation of the ROM files. Just get a collection of zipped MAME ROM files (e.g. archive.org) and use the MRA tool to process the MRA files which creates ARC files. An example how to use it:
+Newer updates contains the so-called [MRA files](https://mister-devel.github.io/MkDocs_MiSTer/developer/mra/) (invented in the MiSTer project), which greatly simplifies the creation of the ROM files. Just get a collection of zipped MAME ROM files (e.g. archive.org) and use the MRA tool to process the MRA files which creates ARC files. An example how to use it:
 
 ```
 mra -A -z /path/to/mame/roms Defender.mra
@@ -25,7 +25,7 @@ mra -A -z /path/to/mame/roms Defender.mra
 
 This will create DEFENDER.ROM and "Defender (Red label).arc" files. Copy both of them next to the core's RBF (Defender.rbf in this case). Why do you need an [ARC file](ARC-Files)? Some cores support more than one arcade machine, and the ARC file contains information about the hardware variant, and the ROM file to load. So instead of having 4 RBFs for the Defender-like hardware, there's only one RBF, and 4 ARC files.
 
-You can specify a number of mra files to process in a batch:
+You can specify a number of MRA files to process in a batch:
 
 In Linux/MacOS shell, you can create ROMs and ARCs from several MRAs easily:
 
@@ -38,7 +38,7 @@ for %f in (*.mra) do (mra -A -z /path/to/mame/roms "%f")
 ```
 If a core supports only one machine variant, you can omit the ARC file creation (-A switch), and create the ROM only. Although some games require DIP switch information present only in the ARC file so in case of malfunction when using the RBF directly, try generating the ARC and running from it.
 
-If you don't want to see the RBF file in the core list, you can set the hidden attribute on it (very handy if you created a separate [Arcade directory](SDCardSetup#sd-card-with-multiple-fpga-cores):
+If you don't want to see the RBF file in the core list, you can set the hidden attribute on it (very handy if you created a separate [Arcade directory](SDCardSetup#sd-card-with-multiple-fpga-cores)):
 
 ```
 fatattr +h Defender.rbf
