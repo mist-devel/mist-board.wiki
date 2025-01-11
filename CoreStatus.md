@@ -26,6 +26,7 @@
 | Commodore VIC-20 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/vic20/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](https://www.fpgaarcade.com/kb/commodore-vic-20/) |
 | HT 1080Z | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z) | joco (TRS-80 clone)|
 | LM80C | [documentation](https://github.com/nippur72/LM80C_MiST/tree/master/docs) | [binaries](https://github.com/nippur72/LM80C_MiST/tree/master/releases) | [LM80C](https://www.leonardomiliani.com/en/lm80c/) |
+| Luxor ABC 80 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/abc80/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80) | [gyurco](https://github.com/gyurco/ABC80-FPGA/) |
 | Mattel Aquarius| (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) | [sebdel](https://github.com/sebdel/mist-cores/tree/master/aquarius) |
 | Miles Gordon SAM Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
 | MSX | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) | [KdL OneChipMSX](https://gnogni.altervista.org/) |
