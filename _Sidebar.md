@@ -22,6 +22,7 @@
 * [SD card setup](SDCardSetup)
 * [Startup menu](https://github.com/sorgelig/Menu_MIST)
 ### Cores
+* [ABC80](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80)
 * [Atari ST](GettingStarted)
   * [Compatibility](AtariGameCompatibilityList)
   * [Feature Roadmap](AtariSTRoadmap)
@@ -63,6 +64,7 @@
 * [Sinclair ZX Spectrum - alternative](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html)
 * [Sinclair ZX Spectrum Next](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn)
 * [Sinclair QL](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql)
+* [Sorcerer](https://github.com/mist-devel/mist-binaries/tree/master/cores/sorcerer)
 * [Texas Instruments TI-99/4A](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a)
 * [TSConf](https://github.com/UzixLS/TSConf_MiST)
 * [Vector-06C](https://github.com/sorgelig/Vector06_MIST)
