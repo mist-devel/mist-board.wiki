@@ -7,7 +7,6 @@
 | **System** | **Docs** | **Binary URL** | **Core Project** |
 |:-----------|:---------|:---------------|:-----------------|
 | Acorn Archimedes | [documentation](CoreDocArchimedes)  | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes) |                  |
-| Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | [minimig-mist AGA](http://somuch.guru/minimig/minimig-mist/)          |
 | Amstrad CPC | [documentation](CoreDocAmstrad) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/amstrad) | [FPGAmstrad](http://www.cpcwiki.eu/index.php/FPGAmstrad) |
 | Amstrad CPC (alternative) | [documentation](https://github.com/sorgelig/Amstrad_MiST/blob/master/README.md) | [binaries](https://github.com/sorgelig/Amstrad_MiST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Amstrad_MiST) |
 | Apogee BK-01 / Radio-86RK  | [documentation](https://github.com/sorgelig/Apogee_MIST/blob/master/ReadMe.md) | [binaries](https://github.com/sorgelig/Apogee_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Apogee_MIST) |
@@ -15,16 +14,19 @@
 | Apple II+  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleii+) |  [Apple2FPGA](http://www1.cs.columbia.edu/~sedwards/apple2fpga/) |
 | Apple II/e  | [documentation](CoreDocApple2) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/appleIIe) |  [AppleII/e](https://github.com/gyurco/apple2efpga/) |
 | Apple Macintosh | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/plus_too/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/plus_too) | [PlusToo](http://www.bigmessowires.com/plus-too/) |
+| Atari 800  | [documentation](CoreDocAtari800) | [binaries](http://www.64kib.com/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | Atari ST | [documentation](GettingStarted), [2](https://github.com/mist-devel/mist-binaries/blob/master/cores/mist/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mist)| MiST original |
 | Atari ST (MiSTery) | [documentation](GettingStarted), [2](https://github.com/mist-devel/mist-binaries/blob/master/cores/mistery/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery)| [MiST original](https://github.com/gyurco/MiSTery) |
-| Atari 800  | [documentation](CoreDocAtari800) | [binaries](http://www.64kib.com/autobuild/) | [foft's thread in AtariAge](http://atariage.com/forums/topic/213827-potential-new-hardware/) |
 | BBC Micro | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/bbc/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc) | [BBC Micro on FPGA](http://www.mike-stirling.com/retro-fpga/bbc-micro-on-an-fpga/)|
 | BK0011M | [documentation](https://github.com/sorgelig/BK0011M_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/BK0011M/tree/master/releases)| [sorgelig](https://github.com/sorgelig/BK0011M_MIST) |
-| Commodore 16 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [FPGATED](https://hackaday.io/project/11460-fpgated) |
+| Commodore 16/Plus4 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/c16/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/c16) | [FPGATED](https://hackaday.io/project/11460-fpgated) |
 | Commodore 64 | [documentation](CoreDocC64) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/fpga64) | [FPGA64](http://www.syntiac.com/fpga64.html) |
+| Commodore Amiga (AGA)| [documentation](CoreDocAmiga) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/minimig-aga) | [minimig-mist AGA](http://somuch.guru/minimig/minimig-mist/)          |
 | Commodore PET| (tba) | [binaries](https://github.com/sorgelig/PET2001_MIST/tree/master/releases) | [PET2001](https://github.com/skibo/Pet2001_Nexys3) |
 | Commodore VIC-20 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/vic20/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/vic20) | [Arcade Replay](https://www.fpgaarcade.com/kb/commodore-vic-20/) |
-| HT 1080Z | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z) | joco (TRS-80 clone)|
+| Elan Enterprise | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/enterprise/readme.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/enterprise) | [ep](https://github.com/Kyp069/ep) |
+| Exidy Sorcerer | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/sorcerer/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/sorcerer) | [gyurco](https://github.com/gyurco/Sorcerer-FPGA) |
+| HT 1080Z (TRS80 I clone) | [documentation](http://joco.homeserver.hu/fpga/mist_ht1080z_en.html) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ht1080z) | joco (TRS-80 clone)|
 | LM80C | [documentation](https://github.com/nippur72/LM80C_MiST/tree/master/docs) | [binaries](https://github.com/nippur72/LM80C_MiST/tree/master/releases) | [LM80C](https://www.leonardomiliani.com/en/lm80c/) |
 | Luxor ABC 80 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/abc80/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80) | [gyurco](https://github.com/gyurco/ABC80-FPGA/) |
 | Mattel Aquarius| (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) | [sebdel](https://github.com/sebdel/mist-cores/tree/master/aquarius) |
@@ -36,17 +38,17 @@
 | PC (XT) | [documentation](https://github.com/somhi/PCXT_DeMiSTify/blob/main/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/pcxt), [2](https://github.com/somhi/PCXT_DeMiSTify/releases) | [PCXT_MiSTer](https://github.com/MiSTer-devel/PCXT_MiSTer) |
 | Primo | [documentation](http://joco.homeserver.hu/fpga/mist_primo_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_primo_en.html) | joco |
 | Sinclair QL| [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ql/readme.md)| [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ql) | MiST original |
+| Sinclair ZX80/ZX81 | [documentation](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZX8X](https://github.com/gyurco/ZX8X_MiST) |
 | Sinclair ZX Spectrum | [documentation](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/blob/master/README.md) | [binaries](https://github.com/sorgelig/ZX_Spectrum-128K_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/ZX_Spectrum-128K_MIST) |
 | Sinclair ZX Spectrum 48K (alternative) | [documentation](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | [binaries](http://www.joco.homeserver.hu/fpga/mist_zx48_en.html) | joco |
 | Sinclair ZX Spectrum Next | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/zxn/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zxn) | [gyurco](https://gitlab.com/gyurco/ZX_Spectrum_Next_FPGA/-/tree/altera_sdram_changes)
-| Sinclair ZX80/ZX81 | [documentation](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/zx01) | [ZX8X](https://github.com/gyurco/ZX8X_MiST) |
 | Specialist/MX | (tba)| [binaries](https://github.com/sorgelig/Specialist_MIST/tree/master/release) | [sorgelig](https://github.com/sorgelig/Specialist_MIST) |
-| TI-99/4A | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ti994a/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a) | [gyurco](https://github.com/gyurco/colecovision_fpga/)
-| TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80/output_files) | sebdel |
+| Tandy TRS-80 Model I | [documentation](https://github.com/sebdel/mist-cores/tree/master/trs80)| [binaries](https://github.com/sebdel/mist-cores/tree/master/trs80/output_files) | sebdel |
+| Texas Instruments TI-99/4A | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/ti994a/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/ti994a) | [gyurco](https://github.com/gyurco/colecovision_fpga/)
 | TSConf | [documentation](https://github.com/UzixLS/TSConf_MiST/blob/master/README.md) | [binaries](https://github.com/UzixLS/TSConf_MiST/tree/master/release) | [UzixLS](https://github.com/UzixLS/TSConf_MiST) |
 | Vector-06C | [documentation](https://github.com/sorgelig/Vector06_MIST/blob/master/ReadMe.md)| [binaries](https://github.com/sorgelig/Vector06_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/Vector06_MIST) |
-| Video Technology Laser 500 | [documentation](https://github.com/nippur72/Laser500_MiST/blob/master/README.md)| [binaries](https://github.com/nippur72/Laser500_MiST/tree/master/releases) | [nippur72](https://github.com/nippur72/Laser500_MiST) |
 | Videoton TVC | [documentation](http://joco.homeserver.hu/fpga/mist_tvc_en.html) | [binaries](http://joco.homeserver.hu/fpga/mist_tvc_en.html) | joco |
+| Vtech Video Technology Laser 350/500/700 | [documentation](https://github.com/nippur72/Laser500_MiST/blob/master/README.md)| [binaries](https://github.com/nippur72/Laser500_MiST/tree/master/releases) | [nippur72](https://github.com/nippur72/Laser500_MiST) |
 
 # Consoles #
 
