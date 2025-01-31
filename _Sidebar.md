@@ -20,7 +20,7 @@
 * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
 * [MIDI support](Midi)
 * [SD card setup](SDCardSetup)
-* [Startup menu](https://github.com/sorgelig/Menu_MIST)
+* [Startup menu](https://github.com/mist-devel/mist-binaries/tree/master/cores/menu)
 ### Cores
 * [Acorn Archimedes](CoreDocArchimedes)
 * [Amstrad CPC](CoreDocAmstrad)
