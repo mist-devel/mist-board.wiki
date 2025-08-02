@@ -5,15 +5,18 @@ This is a file that contains additional information to relate the core RBF file 
 
 The order of the elements is important.
 
-Element | Compulsory | Meaning
---------|------------|--------
-[ARC]   | Yes        | Header
-RBF     | Yes        | Name in capital letters of the RBF file without the extension
-NAME    | Yes        | Name of the .ROM file to load in capital letters, without the extension
-MOD     | Yes        | Configuration byte for the core. It can be hex if 0x is used
-DEFAULT | No         | Default value for the status word if DIP; is used in the config string
-DIR     | No         | Default directory to open files. If not specified, NAME is used.
-CONF    | No         | Config string. One entry per line.
+Element    | Compulsory | Meaning
+-----------|------------|--------
+[ARC]      | Yes        | Header
+RBF        | Yes        | Name in capital letters of the RBF file without the extension
+NAME       | Yes        | Name of the .ROM file to load in capital letters, without the extension
+MOD        | Yes        | Configuration byte for the core. It can be hex if 0x is used
+DEFAULT    | No         | Default value for the status word if DIP; is used in the config string
+DIR        | No         | Default directory to open files. If not specified, NAME is used.
+CONF       | No         | Config string. One entry per line.
+VHD        | No         | Default vhd file name.
+BUTTONS    | No         | Comma separated list of custom button names for [joystick button OSD mapping](USBJoystickMapping#osd-mapping).
+CFG_FILE_N | No         | Configuration file MINIMIG[n].CFG to use for Minimig core.
 
 The bit 0 of the status word cannot be defined as it used for reset. Names for rom and rbf files should be shorter than 8 letters.
 
