@@ -16,7 +16,7 @@ DIR        | No         | Default directory to open files. If not specified, NAM
 CONF       | No         | Config string. One entry per line.
 VHD        | No         | Default vhd file name.
 BUTTONS    | No         | Comma separated list of custom button names for [joystick button OSD mapping](USBJoystickMapping#osd-mapping).
-CFG_FILE_N | No         | Configuration file MINIMIG[n].CFG to use for Minimig core.
+CFG_FILE_N | No         | Configuration file MINIMIG[n].CFG to use for Minimig core. n = 0-99.
 
 The bit 0 of the status word cannot be defined as it used for reset. Names for rom and rbf files should be shorter than 8 letters.
 
