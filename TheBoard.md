@@ -19,7 +19,7 @@
   * 3 LEDs (Power, FPGA and IO Controller)
   * 3 [Pushbuttons](JoystickShortcuts#on-board-buttons) (Board Reset, Menu, Core defined)
   * Power Switch
-  * MiST V1.3+: [four LEDs](DocIni#led_animation) on the bottom side
+  * MiST V1.3+: [four LEDs](Configuration-files-(.ini)#led_animation) on the bottom side
 
 # Internal Connectors, switches and jumpers #
 
