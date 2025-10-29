@@ -9,6 +9,7 @@
 # Links #
   * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/snes) (Install .rbf file to SD card)
   * [Original source code](https://github.com/gyurco/SNES_MiSTer/tree/mist)
+  * [Atari-Forum thread](https://www.atari-forum.com/viewtopic.php?t=34948) (contains later .rbf updates)
 
 
 # Installation #
