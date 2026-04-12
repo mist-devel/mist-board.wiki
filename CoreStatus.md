@@ -31,6 +31,7 @@
 | Luxor ABC 80 | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/abc80/README.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80) | [gyurco](https://github.com/gyurco/ABC80-FPGA/) |
 | Mattel Aquarius| (tba) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius) | [sebdel](https://github.com/sebdel/mist-cores/tree/master/aquarius) |
 | Miles Gordon SAM Coupe | [documentation](https://github.com/sorgelig/SAMCoupe_MIST/blob/master/README.md)| [binaries](https://github.com/sorgelig/SAMCoupe_MIST/tree/master/releases) | [sorgelig](https://github.com/sorgelig/SAMCoupe_MIST) |
+| Multitech Microprofessor II / TK 2000 | [documentation](https://github.com/frubem/TK-2000/blob/main/binaries/readme.md) | [binaries](https://github.com/frubem/TK-2000/tree/main/binaries) | [frubem](https://github.com/frubem/TK-2000) |
 | MSX | [documentation](CoreDocMSX) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/msx) | [KdL OneChipMSX](https://gnogni.altervista.org/) |
 | Ondra SPO 186 | [documentation](https://github.com/PetrM1/OndraSPO186_MiST/blob/master/README.md) | [binaries](https://github.com/PetrM1/OndraSPO186_MiST/tree/master/releases) | [PetrM1](https://github.com/PetrM1/OndraSPO186_MiST)
 | Oric | [documentation](https://github.com/mist-devel/mist-binaries/blob/master/cores/oric/ReadMe.md) | [binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric) | [rampa069](https://github.com/rampa069/Oric_Mist_48K/) |
