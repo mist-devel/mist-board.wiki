@@ -53,6 +53,7 @@
 * [Luxor ABC 80](https://github.com/mist-devel/mist-binaries/tree/master/cores/abc80)
 * [Mattel Aquarius](https://github.com/mist-devel/mist-binaries/tree/master/cores/aquarius)
 * [Miles Gordon SAM Coupe](https://github.com/sorgelig/SAMCoupe_MIST)
+* [Multitech Microprofessor II / TK 2000](https://github.com/frubem/TK-2000)
 * [MSX](CoreDocMSX)
 * [Ondra SPO 186](https://github.com/PetrM1/OndraSPO186_MiST)
 * [Oric](https://github.com/mist-devel/mist-binaries/tree/master/cores/oric)
