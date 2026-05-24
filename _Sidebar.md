@@ -36,6 +36,7 @@
   * [Feature Roadmap](AtariSTRoadmap)
   * [How the core works](HowTheAtariStCoreWorks)
   * [Using Mass Storage](AtariMassStorage)
+  * [High resolution display](https://github.com/mist-devel/mist-board/wiki/AtariSM194)
 * [Atari ST/STe (mistery)](https://github.com/mist-devel/mist-binaries/tree/master/cores/mistery)
 * [BBC Micro](https://github.com/mist-devel/mist-binaries/tree/master/cores/bbc)
 * [BK0011M](https://github.com/sorgelig/BK0011M)
