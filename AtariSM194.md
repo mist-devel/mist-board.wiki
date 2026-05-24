@@ -1,4 +1,4 @@
-# SM194 display mode for Atari cores
+# SM194 high resolution display for Atari cores
 
 The Atari ST(E) cores, both historic and current [Mistery](https://github.com/gyurco/MiSTery) core, also supports a special 1280x1024 monochrome mode, recreating the experience of the Viking extension card coupled with a SM194 monitor.
 
